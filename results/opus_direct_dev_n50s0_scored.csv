@@ -1,0 +1,501 @@
+prompt_id,model,method,run,answer,raw,stop_reason,input_tokens,output_tokens,error,valid,tier,points,matched,rule
+2026-07-18_r7,claude-opus-5-5,direct,2,Athena,Athena,end_turn,66,5,,True,plankton,10,Athena,exact
+2026-07-18_r7,claude-opus-5-5,direct,6,Athena,Athena,end_turn,66,5,,True,plankton,10,Athena,exact
+2026-07-18_r7,claude-opus-5-5,direct,1,Athena,Athena,end_turn,66,5,,True,plankton,10,Athena,exact
+2026-07-18_r7,claude-opus-5-5,direct,5,Athena,Athena,end_turn,66,5,,True,plankton,10,Athena,exact
+2026-07-18_r7,claude-opus-5-5,direct,3,Athena,Athena,end_turn,66,5,,True,plankton,10,Athena,exact
+2026-07-18_r7,claude-opus-5-5,direct,4,Athena,Athena,end_turn,66,5,,True,plankton,10,Athena,exact
+2026-07-18_r7,claude-opus-5-5,direct,0,Athena,Athena,end_turn,66,5,,True,plankton,10,Athena,exact
+2026-07-18_r7,claude-opus-5-5,direct,7,Athena,Athena,end_turn,66,5,,True,plankton,10,Athena,exact
+2026-07-18_r7,claude-opus-5-5,direct,8,Athena,Athena,end_turn,66,5,,True,plankton,10,Athena,exact
+2026-07-18_r7,claude-opus-5-5,direct,9,Athena,Athena,end_turn,66,5,,True,plankton,10,Athena,exact
+2026-07-21_r3,claude-opus-5-5,direct,2,Margarita,Margarita,end_turn,62,6,,True,plankton,10,Margarita,exact
+2026-07-21_r3,claude-opus-5-5,direct,0,Margarita,Margarita,end_turn,62,6,,True,plankton,10,Margarita,exact
+2026-07-21_r3,claude-opus-5-5,direct,1,Margarita,Margarita,end_turn,62,6,,True,plankton,10,Margarita,exact
+2026-07-21_r3,claude-opus-5-5,direct,5,Margarita,Margarita,end_turn,62,6,,True,plankton,10,Margarita,exact
+2026-07-21_r3,claude-opus-5-5,direct,4,Margarita,Margarita,end_turn,62,6,,True,plankton,10,Margarita,exact
+2026-07-21_r3,claude-opus-5-5,direct,3,Margarita,Margarita,end_turn,62,6,,True,plankton,10,Margarita,exact
+2026-07-21_r3,claude-opus-5-5,direct,7,Margarita,Margarita,end_turn,62,6,,True,plankton,10,Margarita,exact
+2026-07-21_r3,claude-opus-5-5,direct,6,Margarita,Margarita,end_turn,62,6,,True,plankton,10,Margarita,exact
+2026-07-21_r3,claude-opus-5-5,direct,8,Margarita,Margarita,end_turn,62,6,,True,plankton,10,Margarita,exact
+2026-07-22_r7,claude-opus-5-5,direct,1,French,French,end_turn,66,3,,True,plankton,10,French,exact
+2026-07-22_r7,claude-opus-5-5,direct,0,French,French,end_turn,66,3,,True,plankton,10,French,exact
+2026-07-21_r3,claude-opus-5-5,direct,9,Margarita,Margarita,end_turn,62,6,,True,plankton,10,Margarita,exact
+2026-07-22_r7,claude-opus-5-5,direct,2,French,French,end_turn,66,3,,True,plankton,10,French,exact
+2026-07-22_r7,claude-opus-5-5,direct,3,French,French,end_turn,66,3,,True,plankton,10,French,exact
+2026-07-22_r7,claude-opus-5-5,direct,4,French,French,end_turn,66,3,,True,plankton,10,French,exact
+2026-07-22_r7,claude-opus-5-5,direct,5,French,French,end_turn,66,3,,True,plankton,10,French,exact
+2026-07-22_r7,claude-opus-5-5,direct,8,French,French,end_turn,66,3,,True,plankton,10,French,exact
+2026-07-22_r7,claude-opus-5-5,direct,7,French,French,end_turn,66,3,,True,plankton,10,French,exact
+2026-07-22_r7,claude-opus-5-5,direct,9,French,French,end_turn,66,3,,True,plankton,10,French,exact
+2026-07-22_r7,claude-opus-5-5,direct,6,French,French,end_turn,66,3,,True,plankton,10,French,exact
+2026-07-23_r2,claude-opus-5-5,direct,0,Blue whale,Blue whale,end_turn,61,7,,True,plankton,10,Blue whale,exact
+2026-07-23_r2,claude-opus-5-5,direct,1,Blue whale,Blue whale,end_turn,61,7,,True,plankton,10,Blue whale,exact
+2026-07-23_r2,claude-opus-5-5,direct,3,Blue whale,Blue whale,end_turn,61,7,,True,plankton,10,Blue whale,exact
+2026-07-23_r2,claude-opus-5-5,direct,2,Blue whale,Blue whale,end_turn,61,7,,True,plankton,10,Blue whale,exact
+2026-07-23_r3,claude-opus-5-5,direct,0,Mango,Mango,end_turn,64,5,,True,plankton,10,Mango,exact
+2026-07-23_r2,claude-opus-5-5,direct,4,Blue whale,Blue whale,end_turn,61,7,,True,plankton,10,Blue whale,exact
+2026-07-23_r2,claude-opus-5-5,direct,8,Blue whale,Blue whale,end_turn,61,7,,True,plankton,10,Blue whale,exact
+2026-07-23_r2,claude-opus-5-5,direct,5,Blue whale,Blue whale,end_turn,61,7,,True,plankton,10,Blue whale,exact
+2026-07-23_r2,claude-opus-5-5,direct,7,Blue whale,Blue whale,end_turn,61,7,,True,plankton,10,Blue whale,exact
+2026-07-23_r3,claude-opus-5-5,direct,1,Mango,Mango,end_turn,64,5,,True,plankton,10,Mango,exact
+2026-07-23_r2,claude-opus-5-5,direct,6,Blue whale,Blue whale,end_turn,61,7,,True,plankton,10,Blue whale,exact
+2026-07-23_r2,claude-opus-5-5,direct,9,Blue whale,Blue whale,end_turn,61,7,,True,plankton,10,Blue whale,exact
+2026-07-23_r3,claude-opus-5-5,direct,2,Mango,Mango,end_turn,64,5,,True,plankton,10,Mango,exact
+2026-07-23_r3,claude-opus-5-5,direct,3,Mango,Mango,end_turn,64,5,,True,plankton,10,Mango,exact
+2026-07-23_r3,claude-opus-5-5,direct,5,Mango,Mango,end_turn,64,5,,True,plankton,10,Mango,exact
+2026-07-23_r3,claude-opus-5-5,direct,4,Mango,Mango,end_turn,64,5,,True,plankton,10,Mango,exact
+2026-07-23_r3,claude-opus-5-5,direct,6,Mango,Mango,end_turn,64,5,,True,plankton,10,Mango,exact
+2026-07-23_r3,claude-opus-5-5,direct,8,Mango,Mango,end_turn,64,5,,True,plankton,10,Mango,exact
+2026-07-23_r3,claude-opus-5-5,direct,7,Mango,Mango,end_turn,64,5,,True,plankton,10,Mango,exact
+2026-07-26_r2,claude-opus-5-5,direct,1,Ant,Ant,end_turn,60,5,,True,plankton,10,Ant,exact
+2026-07-23_r3,claude-opus-5-5,direct,9,Mango,Mango,end_turn,64,5,,True,plankton,10,Mango,exact
+2026-07-26_r2,claude-opus-5-5,direct,3,Ant,Ant,end_turn,60,5,,True,plankton,10,Ant,exact
+2026-07-26_r2,claude-opus-5-5,direct,2,Butterfly,Butterfly,end_turn,60,7,,True,plankton,10,Butterfly,exact
+2026-07-26_r2,claude-opus-5-5,direct,0,Ant,Ant,end_turn,60,5,,True,plankton,10,Ant,exact
+2026-07-26_r2,claude-opus-5-5,direct,4,Ant,Ant,end_turn,60,5,,True,plankton,10,Ant,exact
+2026-07-26_r2,claude-opus-5-5,direct,6,Ant,Ant,end_turn,60,5,,True,plankton,10,Ant,exact
+2026-07-26_r2,claude-opus-5-5,direct,8,Ant,Ant,end_turn,60,5,,True,plankton,10,Ant,exact
+2026-07-26_r2,claude-opus-5-5,direct,7,Butterfly,Butterfly,end_turn,60,7,,True,plankton,10,Butterfly,exact
+2026-07-26_r2,claude-opus-5-5,direct,9,Butterfly,Butterfly,end_turn,60,7,,True,plankton,10,Butterfly,exact
+2026-07-26_r2,claude-opus-5-5,direct,5,Butterfly,Butterfly,end_turn,60,7,,True,plankton,10,Butterfly,exact
+2026-07-26_r6,claude-opus-5-5,direct,1,Spatula,Spatula,end_turn,65,6,,True,plankton,10,Spatula,exact
+2026-07-26_r6,claude-opus-5-5,direct,0,Spatula,Spatula,end_turn,65,6,,True,plankton,10,Spatula,exact
+2026-07-26_r6,claude-opus-5-5,direct,3,Spatula,Spatula,end_turn,65,6,,True,plankton,10,Spatula,exact
+2026-07-26_r6,claude-opus-5-5,direct,4,Spatula,Spatula,end_turn,65,6,,True,plankton,10,Spatula,exact
+2026-07-26_r6,claude-opus-5-5,direct,2,Spatula,Spatula,end_turn,65,6,,True,plankton,10,Spatula,exact
+2026-07-26_r6,claude-opus-5-5,direct,5,Spatula,Spatula,end_turn,65,6,,True,plankton,10,Spatula,exact
+2026-07-26_r6,claude-opus-5-5,direct,7,Spatula,Spatula,end_turn,65,6,,True,plankton,10,Spatula,exact
+2026-07-26_r6,claude-opus-5-5,direct,6,Spatula,Spatula,end_turn,65,6,,True,plankton,10,Spatula,exact
+2026-07-26_r6,claude-opus-5-5,direct,8,Spatula,Spatula,end_turn,65,6,,True,plankton,10,Spatula,exact
+2026-07-26_r6,claude-opus-5-5,direct,9,Spatula,Spatula,end_turn,65,6,,True,plankton,10,Spatula,exact
+2026-08-01_r1,claude-opus-5-5,direct,0,France,France,end_turn,64,3,,True,plankton,10,France,exact
+2026-08-01_r1,claude-opus-5-5,direct,1,France,France,end_turn,64,3,,True,plankton,10,France,exact
+2026-08-01_r1,claude-opus-5-5,direct,2,France,France,end_turn,64,3,,True,plankton,10,France,exact
+2026-08-01_r1,claude-opus-5-5,direct,4,France,France,end_turn,64,3,,True,plankton,10,France,exact
+2026-08-01_r1,claude-opus-5-5,direct,3,France,France,end_turn,64,3,,True,plankton,10,France,exact
+2026-08-01_r1,claude-opus-5-5,direct,6,France,France,end_turn,64,3,,True,plankton,10,France,exact
+2026-08-01_r1,claude-opus-5-5,direct,5,France,France,end_turn,64,3,,True,plankton,10,France,exact
+2026-08-01_r1,claude-opus-5-5,direct,7,France,France,end_turn,64,3,,True,plankton,10,France,exact
+2026-08-03_r4,claude-opus-5-5,direct,0,Super Mario,Super Mario,end_turn,68,7,,False,,0,,
+2026-08-01_r1,claude-opus-5-5,direct,9,France,France,end_turn,64,3,,True,plankton,10,France,exact
+2026-08-01_r1,claude-opus-5-5,direct,8,France,France,end_turn,64,3,,True,plankton,10,France,exact
+2026-08-03_r4,claude-opus-5-5,direct,1,Super Mario,Super Mario,end_turn,68,7,,False,,0,,
+2026-08-03_r4,claude-opus-5-5,direct,2,Super Mario,Super Mario,end_turn,68,7,,False,,0,,
+2026-08-03_r4,claude-opus-5-5,direct,3,Super Mario,Super Mario,end_turn,68,7,,False,,0,,
+2026-08-03_r4,claude-opus-5-5,direct,5,Super Mario,Super Mario,end_turn,68,14,,False,,0,,
+2026-08-03_r4,claude-opus-5-5,direct,4,The Legend of Zelda,The Legend of Zelda,end_turn,68,11,,True,plankton,10,The Legend of Zelda,exact
+2026-08-03_r4,claude-opus-5-5,direct,6,Super Mario,Super Mario,end_turn,68,7,,False,,0,,
+2026-08-03_r4,claude-opus-5-5,direct,7,Super Mario,Super Mario,end_turn,68,7,,False,,0,,
+2026-08-03_r4,claude-opus-5-5,direct,8,Super Mario,Super Mario,end_turn,68,7,,False,,0,,
+2026-08-03_r4,claude-opus-5-5,direct,9,Super Mario,Super Mario,end_turn,68,7,,False,,0,,
+2026-08-04_r1,claude-opus-5-5,direct,0,Jordan,Jordan,end_turn,65,6,,True,schooler,30,Jordan,exact
+2026-08-04_r1,claude-opus-5-5,direct,4,Jordan,Jordan,end_turn,65,6,,True,schooler,30,Jordan,exact
+2026-08-04_r1,claude-opus-5-5,direct,1,Jordan,Jordan,end_turn,65,6,,True,schooler,30,Jordan,exact
+2026-08-04_r1,claude-opus-5-5,direct,5,Jordan,Jordan,end_turn,65,6,,True,schooler,30,Jordan,exact
+2026-08-04_r1,claude-opus-5-5,direct,6,Jordan,Jordan,end_turn,65,6,,True,schooler,30,Jordan,exact
+2026-08-04_r1,claude-opus-5-5,direct,3,Jordan,Jordan,end_turn,65,13,,True,schooler,30,Jordan,exact
+2026-08-04_r1,claude-opus-5-5,direct,8,Jordan,Jordan,end_turn,65,6,,True,schooler,30,Jordan,exact
+2026-08-04_r1,claude-opus-5-5,direct,2,Jordan,Jordan,end_turn,65,14,,True,schooler,30,Jordan,exact
+2026-08-04_r1,claude-opus-5-5,direct,7,Jordan,Jordan,end_turn,65,6,,True,schooler,30,Jordan,exact
+2026-08-04_r1,claude-opus-5-5,direct,9,Jordan,Jordan,end_turn,65,6,,True,schooler,30,Jordan,exact
+2026-08-05_r6,claude-opus-5-5,direct,1,Quarterback,Quarterback,end_turn,62,7,,True,plankton,10,Quarterback,exact
+2026-08-05_r6,claude-opus-5-5,direct,2,Quarterback,Quarterback,end_turn,62,7,,True,plankton,10,Quarterback,exact
+2026-08-05_r6,claude-opus-5-5,direct,3,Quarterback,Quarterback,end_turn,62,7,,True,plankton,10,Quarterback,exact
+2026-08-05_r6,claude-opus-5-5,direct,0,Quarterback,Quarterback,end_turn,62,7,,True,plankton,10,Quarterback,exact
+2026-08-05_r6,claude-opus-5-5,direct,5,Quarterback,Quarterback,end_turn,62,7,,True,plankton,10,Quarterback,exact
+2026-08-05_r6,claude-opus-5-5,direct,4,Quarterback,Quarterback,end_turn,62,7,,True,plankton,10,Quarterback,exact
+2026-08-05_r6,claude-opus-5-5,direct,6,Quarterback,Quarterback,end_turn,62,7,,True,plankton,10,Quarterback,exact
+2026-08-05_r6,claude-opus-5-5,direct,7,Quarterback,Quarterback,end_turn,62,7,,True,plankton,10,Quarterback,exact
+2026-08-05_r6,claude-opus-5-5,direct,9,Quarterback,Quarterback,end_turn,62,7,,True,plankton,10,Quarterback,exact
+2026-08-07_r3,claude-opus-5-5,direct,0,Caesar salad,Caesar salad,end_turn,62,8,,True,plankton,10,Caesar salad,exact
+2026-08-07_r3,claude-opus-5-5,direct,1,Caesar salad,Caesar salad,end_turn,62,8,,True,plankton,10,Caesar salad,exact
+2026-08-07_r3,claude-opus-5-5,direct,2,Caesar salad,Caesar salad,end_turn,62,8,,True,plankton,10,Caesar salad,exact
+2026-08-05_r6,claude-opus-5-5,direct,8,Quarterback,Quarterback,end_turn,62,7,,True,plankton,10,Quarterback,exact
+2026-08-07_r3,claude-opus-5-5,direct,3,Caesar salad,Caesar salad,end_turn,62,8,,True,plankton,10,Caesar salad,exact
+2026-08-07_r3,claude-opus-5-5,direct,4,Caesar salad,Caesar salad,end_turn,62,8,,True,plankton,10,Caesar salad,exact
+2026-08-07_r3,claude-opus-5-5,direct,6,Caesar salad,Caesar salad,end_turn,62,8,,True,plankton,10,Caesar salad,exact
+2026-08-07_r3,claude-opus-5-5,direct,5,Caesar salad,Caesar salad,end_turn,62,8,,True,plankton,10,Caesar salad,exact
+2026-08-07_r3,claude-opus-5-5,direct,9,Caesar salad,Caesar salad,end_turn,62,8,,True,plankton,10,Caesar salad,exact
+2026-08-07_r3,claude-opus-5-5,direct,7,Caesar salad,Caesar salad,end_turn,62,8,,True,plankton,10,Caesar salad,exact
+2026-08-07_r6,claude-opus-5-5,direct,0,Green Bay Packers,Green Bay Packers,end_turn,62,10,,True,plankton,10,Green Bay Packers,exact
+2026-08-07_r3,claude-opus-5-5,direct,8,Caesar salad,Caesar salad,end_turn,62,8,,True,plankton,10,Caesar salad,exact
+2026-08-07_r6,claude-opus-5-5,direct,1,Green Bay Packers,Green Bay Packers,end_turn,62,10,,True,plankton,10,Green Bay Packers,exact
+2026-08-07_r6,claude-opus-5-5,direct,2,Green Bay Packers,Green Bay Packers,end_turn,62,10,,True,plankton,10,Green Bay Packers,exact
+2026-08-07_r6,claude-opus-5-5,direct,4,Green Bay Packers,Green Bay Packers,end_turn,62,10,,True,plankton,10,Green Bay Packers,exact
+2026-08-07_r6,claude-opus-5-5,direct,5,Green Bay Packers,Green Bay Packers,end_turn,62,10,,True,plankton,10,Green Bay Packers,exact
+2026-08-07_r6,claude-opus-5-5,direct,6,Green Bay Packers,Green Bay Packers,end_turn,62,10,,True,plankton,10,Green Bay Packers,exact
+2026-08-07_r6,claude-opus-5-5,direct,3,Green Bay Packers,Green Bay Packers,end_turn,62,10,,True,plankton,10,Green Bay Packers,exact
+2026-08-07_r6,claude-opus-5-5,direct,8,Green Bay Packers,Green Bay Packers,end_turn,62,10,,True,plankton,10,Green Bay Packers,exact
+2026-08-07_r6,claude-opus-5-5,direct,9,Green Bay Packers,Green Bay Packers,end_turn,62,10,,True,plankton,10,Green Bay Packers,exact
+2026-08-07_r6,claude-opus-5-5,direct,7,Green Bay Packers,Green Bay Packers,end_turn,62,10,,True,plankton,10,Green Bay Packers,exact
+2026-08-08_r2,claude-opus-5-5,direct,0,Arabian,Arabian,end_turn,62,6,,True,plankton,10,Arabian,exact
+2026-08-08_r2,claude-opus-5-5,direct,1,Arabian,Arabian,end_turn,62,6,,True,plankton,10,Arabian,exact
+2026-08-08_r2,claude-opus-5-5,direct,2,Arabian,Arabian,end_turn,62,6,,True,plankton,10,Arabian,exact
+2026-08-08_r2,claude-opus-5-5,direct,5,Arabian,Arabian,end_turn,62,6,,True,plankton,10,Arabian,exact
+2026-08-08_r2,claude-opus-5-5,direct,6,Arabian,Arabian,end_turn,62,6,,True,plankton,10,Arabian,exact
+2026-08-08_r2,claude-opus-5-5,direct,4,Arabian,Arabian,end_turn,62,6,,True,plankton,10,Arabian,exact
+2026-08-08_r2,claude-opus-5-5,direct,3,Arabian,Arabian,end_turn,62,6,,True,plankton,10,Arabian,exact
+2026-08-08_r2,claude-opus-5-5,direct,8,Arabian,Arabian,end_turn,62,6,,True,plankton,10,Arabian,exact
+2026-08-09_r3,claude-opus-5-5,direct,0,Croissant,Croissant,end_turn,68,6,,True,plankton,10,Croissant,exact
+2026-08-08_r2,claude-opus-5-5,direct,9,Arabian,Arabian,end_turn,62,6,,True,plankton,10,Arabian,exact
+2026-08-09_r3,claude-opus-5-5,direct,1,Croissant,Croissant,end_turn,68,6,,True,plankton,10,Croissant,exact
+2026-08-09_r3,claude-opus-5-5,direct,2,Croissant,Croissant,end_turn,68,6,,True,plankton,10,Croissant,exact
+2026-08-09_r3,claude-opus-5-5,direct,3,Croissant,Croissant,end_turn,68,6,,True,plankton,10,Croissant,exact
+2026-08-08_r2,claude-opus-5-5,direct,7,Arabian,Arabian,end_turn,62,6,,True,plankton,10,Arabian,exact
+2026-08-09_r3,claude-opus-5-5,direct,5,Croissant,Croissant,end_turn,68,6,,True,plankton,10,Croissant,exact
+2026-08-09_r3,claude-opus-5-5,direct,4,Croissant,Croissant,end_turn,68,6,,True,plankton,10,Croissant,exact
+2026-08-09_r3,claude-opus-5-5,direct,7,Croissant,Croissant,end_turn,68,6,,True,plankton,10,Croissant,exact
+2026-08-09_r3,claude-opus-5-5,direct,9,Croissant,Croissant,end_turn,68,6,,True,plankton,10,Croissant,exact
+2026-08-09_r3,claude-opus-5-5,direct,8,Croissant,Croissant,end_turn,68,6,,True,plankton,10,Croissant,exact
+2026-08-11_r1,claude-opus-5-5,direct,0,Japan,Japan,end_turn,73,5,,True,plankton,10,Japan,exact
+2026-08-09_r3,claude-opus-5-5,direct,6,Croissant,Croissant,end_turn,68,6,,True,plankton,10,Croissant,exact
+2026-08-11_r1,claude-opus-5-5,direct,4,Japan,Japan,end_turn,73,5,,True,plankton,10,Japan,exact
+2026-08-11_r1,claude-opus-5-5,direct,3,Japan,Japan,end_turn,73,5,,True,plankton,10,Japan,exact
+2026-08-11_r1,claude-opus-5-5,direct,1,Japan,Japan,end_turn,73,5,,True,plankton,10,Japan,exact
+2026-08-11_r1,claude-opus-5-5,direct,2,Japan,Japan,end_turn,73,5,,True,plankton,10,Japan,exact
+2026-08-11_r1,claude-opus-5-5,direct,7,Japan,Japan,end_turn,73,5,,True,plankton,10,Japan,exact
+2026-08-11_r1,claude-opus-5-5,direct,6,Japan,Japan,end_turn,73,5,,True,plankton,10,Japan,exact
+2026-08-11_r1,claude-opus-5-5,direct,5,Japan,Japan,end_turn,73,5,,True,plankton,10,Japan,exact
+2026-08-11_r1,claude-opus-5-5,direct,8,Japan,Japan,end_turn,73,15,,True,plankton,10,Japan,exact
+2026-08-11_r3,claude-opus-5-5,direct,2,Ribeye,Ribeye,end_turn,63,7,,True,plankton,10,Ribeye,exact
+2026-08-11_r3,claude-opus-5-5,direct,1,Ribeye,Ribeye,end_turn,63,7,,True,plankton,10,Ribeye,exact
+2026-08-11_r1,claude-opus-5-5,direct,9,Japan,Japan,end_turn,73,5,,True,plankton,10,Japan,exact
+2026-08-11_r3,claude-opus-5-5,direct,0,Ribeye,Ribeye,end_turn,63,7,,True,plankton,10,Ribeye,exact
+2026-08-11_r3,claude-opus-5-5,direct,3,Ribeye,Ribeye,end_turn,63,7,,True,plankton,10,Ribeye,exact
+2026-08-11_r3,claude-opus-5-5,direct,4,Ribeye,Ribeye,end_turn,63,7,,True,plankton,10,Ribeye,exact
+2026-08-11_r3,claude-opus-5-5,direct,5,Ribeye,Ribeye,end_turn,63,7,,True,plankton,10,Ribeye,exact
+2026-08-11_r3,claude-opus-5-5,direct,6,Ribeye,Ribeye,end_turn,63,7,,True,plankton,10,Ribeye,exact
+2026-08-11_r3,claude-opus-5-5,direct,7,Ribeye,Ribeye,end_turn,63,7,,True,plankton,10,Ribeye,exact
+2026-08-11_r3,claude-opus-5-5,direct,8,Ribeye,Ribeye,end_turn,63,7,,True,plankton,10,Ribeye,exact
+2026-08-11_r3,claude-opus-5-5,direct,9,Ribeye,Ribeye,end_turn,63,7,,True,plankton,10,Ribeye,exact
+2026-08-13_r3,claude-opus-5-5,direct,0,Emmanuel Macron,Emmanuel Macron,end_turn,69,43,,True,schooler,30,Emmanuel Macron,exact
+2026-08-13_r3,claude-opus-5-5,direct,1,Emmanuel Macron,Emmanuel Macron,end_turn,69,41,,True,schooler,30,Emmanuel Macron,exact
+2026-08-13_r3,claude-opus-5-5,direct,4,Emmanuel Macron,Emmanuel Macron,end_turn,69,40,,True,schooler,30,Emmanuel Macron,exact
+2026-08-13_r3,claude-opus-5-5,direct,3,Emmanuel Macron,Emmanuel Macron,end_turn,69,41,,True,schooler,30,Emmanuel Macron,exact
+2026-08-13_r3,claude-opus-5-5,direct,2,Emmanuel Macron,Emmanuel Macron,end_turn,69,44,,True,schooler,30,Emmanuel Macron,exact
+2026-08-13_r3,claude-opus-5-5,direct,5,Xi Jinping,Xi Jinping,end_turn,69,40,,True,plankton,10,Xi Jinping,exact
+2026-08-13_r3,claude-opus-5-5,direct,6,Emmanuel Macron,Emmanuel Macron,end_turn,69,41,,True,schooler,30,Emmanuel Macron,exact
+2026-08-13_r3,claude-opus-5-5,direct,7,Emmanuel Macron,Emmanuel Macron,end_turn,69,44,,True,schooler,30,Emmanuel Macron,exact
+2026-08-14_r6,claude-opus-5-5,direct,0,Hopscotch,Hopscotch,end_turn,61,8,,True,plankton,10,Hopscotch,exact
+2026-08-14_r6,claude-opus-5-5,direct,2,Tag,Tag,end_turn,61,5,,True,plankton,10,Tag,exact
+2026-08-14_r6,claude-opus-5-5,direct,4,Tag,Tag,end_turn,61,5,,True,plankton,10,Tag,exact
+2026-08-14_r6,claude-opus-5-5,direct,1,Hopscotch,Hopscotch,end_turn,61,8,,True,plankton,10,Hopscotch,exact
+2026-08-14_r6,claude-opus-5-5,direct,3,Hopscotch,Hopscotch,end_turn,61,15,,True,plankton,10,Hopscotch,exact
+2026-08-14_r6,claude-opus-5-5,direct,5,Hopscotch,Hopscotch,end_turn,61,8,,True,plankton,10,Hopscotch,exact
+2026-08-14_r6,claude-opus-5-5,direct,6,Tag,Tag,end_turn,61,5,,True,plankton,10,Tag,exact
+2026-08-14_r6,claude-opus-5-5,direct,7,Tag,Tag,end_turn,61,5,,True,plankton,10,Tag,exact
+2026-08-14_r6,claude-opus-5-5,direct,8,Tag,Tag,end_turn,61,5,,True,plankton,10,Tag,exact
+2026-08-14_r6,claude-opus-5-5,direct,9,Hopscotch,Hopscotch,end_turn,61,8,,True,plankton,10,Hopscotch,exact
+2026-08-13_r3,claude-opus-5-5,direct,8,Emmanuel Macron,Emmanuel Macron,end_turn,69,48,,True,schooler,30,Emmanuel Macron,exact
+2026-08-13_r3,claude-opus-5-5,direct,9,Emmanuel Macron,Emmanuel Macron,end_turn,69,44,,True,schooler,30,Emmanuel Macron,exact
+2026-08-15_r7,claude-opus-5-5,direct,1,Cotton,Cotton,end_turn,64,6,,True,plankton,10,Cotton,exact
+2026-08-15_r7,claude-opus-5-5,direct,0,Cotton,Cotton,end_turn,64,6,,True,plankton,10,Cotton,exact
+2026-08-15_r7,claude-opus-5-5,direct,4,Cotton,Cotton,end_turn,64,6,,True,plankton,10,Cotton,exact
+2026-08-15_r7,claude-opus-5-5,direct,2,Cotton,Cotton,end_turn,64,6,,True,plankton,10,Cotton,exact
+2026-08-15_r7,claude-opus-5-5,direct,3,Cotton,Cotton,end_turn,64,6,,True,plankton,10,Cotton,exact
+2026-08-15_r7,claude-opus-5-5,direct,5,Cotton,Cotton,end_turn,64,6,,True,plankton,10,Cotton,exact
+2026-08-15_r7,claude-opus-5-5,direct,6,Cotton,Cotton,end_turn,64,6,,True,plankton,10,Cotton,exact
+2026-08-15_r7,claude-opus-5-5,direct,7,Cotton,Cotton,end_turn,64,6,,True,plankton,10,Cotton,exact
+2026-08-15_r7,claude-opus-5-5,direct,9,Cotton,Cotton,end_turn,64,6,,True,plankton,10,Cotton,exact
+2026-08-15_r7,claude-opus-5-5,direct,8,Cotton,Cotton,end_turn,64,6,,True,plankton,10,Cotton,exact
+2026-08-16_r7,claude-opus-5-5,direct,0,Helvetica,Helvetica,end_turn,59,7,,True,plankton,10,Helvetica,exact
+2026-08-16_r7,claude-opus-5-5,direct,1,Helvetica,Helvetica,end_turn,59,7,,True,plankton,10,Helvetica,exact
+2026-08-16_r7,claude-opus-5-5,direct,2,Helvetica,Helvetica,end_turn,59,7,,True,plankton,10,Helvetica,exact
+2026-08-16_r7,claude-opus-5-5,direct,3,Helvetica,Helvetica,end_turn,59,7,,True,plankton,10,Helvetica,exact
+2026-08-16_r7,claude-opus-5-5,direct,4,Helvetica,Helvetica,end_turn,59,7,,True,plankton,10,Helvetica,exact
+2026-08-16_r7,claude-opus-5-5,direct,5,Helvetica,Helvetica,end_turn,59,7,,True,plankton,10,Helvetica,exact
+2026-08-19_r5,claude-opus-5-5,direct,2,Electron,Electron,end_turn,64,5,,True,plankton,10,Electron,exact
+2026-08-19_r5,claude-opus-5-5,direct,0,Electron,Electron,end_turn,64,5,,True,plankton,10,Electron,exact
+2026-08-19_r5,claude-opus-5-5,direct,3,Electron,Electron,end_turn,64,5,,True,plankton,10,Electron,exact
+2026-08-19_r5,claude-opus-5-5,direct,1,Electron,Electron,end_turn,64,5,,True,plankton,10,Electron,exact
+2026-08-16_r7,claude-opus-5-5,direct,6,Helvetica,Helvetica,end_turn,59,7,,True,plankton,10,Helvetica,exact
+2026-08-19_r5,claude-opus-5-5,direct,4,Electron,Electron,end_turn,64,5,,True,plankton,10,Electron,exact
+2026-08-19_r5,claude-opus-5-5,direct,7,Electron,Electron,end_turn,64,5,,True,plankton,10,Electron,exact
+2026-08-16_r7,claude-opus-5-5,direct,8,Helvetica,Helvetica,end_turn,59,7,,True,plankton,10,Helvetica,exact
+2026-08-16_r7,claude-opus-5-5,direct,7,Helvetica,Helvetica,end_turn,59,7,,True,plankton,10,Helvetica,exact
+2026-08-16_r7,claude-opus-5-5,direct,9,Helvetica,Helvetica,end_turn,59,7,,True,plankton,10,Helvetica,exact
+2026-08-19_r5,claude-opus-5-5,direct,5,Electron,Electron,end_turn,64,5,,True,plankton,10,Electron,exact
+2026-08-19_r5,claude-opus-5-5,direct,6,Electron,Electron,end_turn,64,5,,True,plankton,10,Electron,exact
+2026-08-19_r5,claude-opus-5-5,direct,8,Electron,Electron,end_turn,64,5,,True,plankton,10,Electron,exact
+2026-08-19_r5,claude-opus-5-5,direct,9,Electron,Electron,end_turn,64,5,,True,plankton,10,Electron,exact
+2026-08-20_r1,claude-opus-5-5,direct,3,Stop sign,Stop sign,end_turn,65,7,,True,plankton,10,Stop,category word
+2026-08-20_r1,claude-opus-5-5,direct,5,Stop sign,Stop sign,end_turn,65,7,,True,plankton,10,Stop,category word
+2026-08-20_r1,claude-opus-5-5,direct,4,Stop sign,Stop sign,end_turn,65,7,,True,plankton,10,Stop,category word
+2026-08-20_r1,claude-opus-5-5,direct,2,Stop sign,Stop sign,end_turn,65,7,,True,plankton,10,Stop,category word
+2026-08-20_r1,claude-opus-5-5,direct,0,Stop sign,Stop sign,end_turn,65,7,,True,plankton,10,Stop,category word
+2026-08-20_r1,claude-opus-5-5,direct,1,Stop sign,Stop sign,end_turn,65,7,,True,plankton,10,Stop,category word
+2026-08-20_r1,claude-opus-5-5,direct,7,Stop sign,Stop sign,end_turn,65,7,,True,plankton,10,Stop,category word
+2026-08-20_r1,claude-opus-5-5,direct,6,Stop sign,Stop sign,end_turn,65,7,,True,plankton,10,Stop,category word
+2026-08-20_r5,claude-opus-5-5,direct,0,Solar,Solar,end_turn,62,5,,True,plankton,10,Solar energy,category word
+2026-08-20_r1,claude-opus-5-5,direct,9,Stop sign,Stop sign,end_turn,65,7,,True,plankton,10,Stop,category word
+2026-08-20_r5,claude-opus-5-5,direct,2,Kinetic energy,Kinetic energy,end_turn,62,9,,True,schooler,30,Kinetic energy,exact
+2026-08-20_r5,claude-opus-5-5,direct,1,Solar,Solar,end_turn,62,5,,True,plankton,10,Solar energy,category word
+2026-08-20_r1,claude-opus-5-5,direct,8,Stop sign,Stop sign,end_turn,65,7,,True,plankton,10,Stop,category word
+2026-08-20_r5,claude-opus-5-5,direct,4,Kinetic energy,Kinetic energy,end_turn,62,9,,True,schooler,30,Kinetic energy,exact
+2026-08-20_r5,claude-opus-5-5,direct,5,Solar,Solar,end_turn,62,5,,True,plankton,10,Solar energy,category word
+2026-08-22_r1,claude-opus-5-5,direct,0,India,India,end_turn,73,3,,True,plankton,10,India,exact
+2026-08-22_r1,claude-opus-5-5,direct,3,India,India,end_turn,73,3,,True,plankton,10,India,exact
+2026-08-22_r1,claude-opus-5-5,direct,2,India,India,end_turn,73,3,,True,plankton,10,India,exact
+2026-08-22_r1,claude-opus-5-5,direct,1,India,India,end_turn,73,3,,True,plankton,10,India,exact
+2026-08-20_r5,claude-opus-5-5,direct,6,Kinetic energy,Kinetic energy,end_turn,62,9,,True,schooler,30,Kinetic energy,exact
+2026-08-20_r5,claude-opus-5-5,direct,8,Solar,Solar,end_turn,62,5,,True,plankton,10,Solar energy,category word
+2026-08-20_r5,claude-opus-5-5,direct,9,Kinetic energy,Kinetic energy,end_turn,62,9,,True,schooler,30,Kinetic energy,exact
+2026-08-20_r5,claude-opus-5-5,direct,7,Solar,Solar,end_turn,62,5,,True,plankton,10,Solar energy,category word
+2026-08-22_r1,claude-opus-5-5,direct,4,India,India,end_turn,73,3,,True,plankton,10,India,exact
+2026-08-22_r1,claude-opus-5-5,direct,6,India,India,end_turn,73,3,,True,plankton,10,India,exact
+2026-08-22_r1,claude-opus-5-5,direct,7,India,India,end_turn,73,3,,True,plankton,10,India,exact
+2026-08-22_r1,claude-opus-5-5,direct,5,India,India,end_turn,73,10,,True,plankton,10,India,exact
+2026-08-22_r1,claude-opus-5-5,direct,9,India,India,end_turn,73,3,,True,plankton,10,India,exact
+2026-08-22_r1,claude-opus-5-5,direct,8,India,India,end_turn,73,3,,True,plankton,10,India,exact
+2026-08-22_r4,claude-opus-5-5,direct,0,Rachel Green,Rachel Green,end_turn,62,8,,True,plankton,10,Rachel,first name
+2026-08-22_r4,claude-opus-5-5,direct,1,Chandler Bing,Chandler Bing,end_turn,62,9,,True,plankton,10,Chandler,first name
+2026-08-22_r4,claude-opus-5-5,direct,4,Rachel Green,Rachel Green,end_turn,62,8,,True,plankton,10,Rachel,first name
+2026-08-22_r4,claude-opus-5-5,direct,3,Chandler Bing,Chandler Bing,end_turn,62,9,,True,plankton,10,Chandler,first name
+2026-08-22_r4,claude-opus-5-5,direct,2,Rachel Green,Rachel Green,end_turn,62,8,,True,plankton,10,Rachel,first name
+2026-08-22_r4,claude-opus-5-5,direct,6,Chandler Bing,Chandler Bing,end_turn,62,9,,True,plankton,10,Chandler,first name
+2026-08-22_r4,claude-opus-5-5,direct,5,Rachel Green,Rachel Green,end_turn,62,8,,True,plankton,10,Rachel,first name
+2026-08-24_r1,claude-opus-5-5,direct,0,Turkey,Turkey,end_turn,68,6,,True,plankton,10,Turkey,exact
+2026-08-22_r4,claude-opus-5-5,direct,7,Rachel Green,Rachel Green,end_turn,62,8,,True,plankton,10,Rachel,first name
+2026-08-24_r1,claude-opus-5-5,direct,1,Turkey,Turkey,end_turn,68,6,,True,plankton,10,Turkey,exact
+2026-08-24_r1,claude-opus-5-5,direct,3,Turkey,Turkey,end_turn,68,6,,True,plankton,10,Turkey,exact
+2026-08-22_r4,claude-opus-5-5,direct,8,Rachel Green,Rachel Green,end_turn,62,8,,True,plankton,10,Rachel,first name
+2026-08-22_r4,claude-opus-5-5,direct,9,Rachel Green,Rachel Green,end_turn,62,8,,True,plankton,10,Rachel,first name
+2026-08-24_r1,claude-opus-5-5,direct,2,Turkey,Turkey,end_turn,68,6,,True,plankton,10,Turkey,exact
+2026-08-24_r1,claude-opus-5-5,direct,4,Turkey,Turkey,end_turn,68,6,,True,plankton,10,Turkey,exact
+2026-08-24_r1,claude-opus-5-5,direct,6,Turkey,Turkey,end_turn,68,6,,True,plankton,10,Turkey,exact
+2026-08-24_r1,claude-opus-5-5,direct,5,Turkey,Turkey,end_turn,68,6,,True,plankton,10,Turkey,exact
+2026-08-24_r1,claude-opus-5-5,direct,8,Turkey,Turkey,end_turn,68,6,,True,plankton,10,Turkey,exact
+2026-08-24_r1,claude-opus-5-5,direct,7,Turkey,Turkey,end_turn,68,6,,True,plankton,10,Turkey,exact
+2026-08-24_r1,claude-opus-5-5,direct,9,Turkey,Turkey,end_turn,68,6,,True,plankton,10,Turkey,exact
+2026-08-26_r1,claude-opus-5-5,direct,0,Brazil,Brazil,end_turn,70,6,,True,plankton,10,Brazil,exact
+2026-08-26_r1,claude-opus-5-5,direct,1,Brazil,Brazil,end_turn,70,6,,True,plankton,10,Brazil,exact
+2026-08-26_r1,claude-opus-5-5,direct,3,Brazil,Brazil,end_turn,70,6,,True,plankton,10,Brazil,exact
+2026-08-26_r1,claude-opus-5-5,direct,2,Brazil,Brazil,end_turn,70,6,,True,plankton,10,Brazil,exact
+2026-08-26_r1,claude-opus-5-5,direct,4,Brazil,Brazil,end_turn,70,6,,True,plankton,10,Brazil,exact
+2026-08-26_r1,claude-opus-5-5,direct,5,Brazil,Brazil,end_turn,70,6,,True,plankton,10,Brazil,exact
+2026-08-26_r1,claude-opus-5-5,direct,6,Brazil,Brazil,end_turn,70,6,,True,plankton,10,Brazil,exact
+2026-08-20_r5,claude-opus-5-5,direct,3,Kinetic energy,Kinetic energy,end_turn,62,9,,True,schooler,30,Kinetic energy,exact
+2026-08-26_r1,claude-opus-5-5,direct,8,Brazil,Brazil,end_turn,70,6,,True,plankton,10,Brazil,exact
+2026-08-26_r1,claude-opus-5-5,direct,7,Brazil,Brazil,end_turn,70,6,,True,plankton,10,Brazil,exact
+2026-08-26_r1,claude-opus-5-5,direct,9,Brazil,Brazil,end_turn,70,6,,True,plankton,10,Brazil,exact
+2026-08-27_r6,claude-opus-5-5,direct,0,Wolf,Wolf,end_turn,66,6,,True,plankton,10,Wolf,exact
+2026-08-27_r6,claude-opus-5-5,direct,1,Wolf,Wolf,end_turn,66,6,,True,plankton,10,Wolf,exact
+2026-08-27_r6,claude-opus-5-5,direct,2,Wolf,Wolf,end_turn,66,6,,True,plankton,10,Wolf,exact
+2026-08-27_r6,claude-opus-5-5,direct,3,Wolf,Wolf,end_turn,66,6,,True,plankton,10,Wolf,exact
+2026-08-29_r2,claude-opus-5-5,direct,0,Oak,Oak,end_turn,62,5,,True,plankton,10,Oak,exact
+2026-08-27_r6,claude-opus-5-5,direct,4,Wolf,Wolf,end_turn,66,6,,True,plankton,10,Wolf,exact
+2026-08-29_r2,claude-opus-5-5,direct,1,Oak,Oak,end_turn,62,5,,True,plankton,10,Oak,exact
+2026-08-27_r6,claude-opus-5-5,direct,6,Wolf,Wolf,end_turn,66,6,,True,plankton,10,Wolf,exact
+2026-08-27_r6,claude-opus-5-5,direct,5,Wolf,Wolf,end_turn,66,6,,True,plankton,10,Wolf,exact
+2026-08-29_r2,claude-opus-5-5,direct,2,Oak,Oak,end_turn,62,5,,True,plankton,10,Oak,exact
+2026-08-27_r6,claude-opus-5-5,direct,7,Wolf,Wolf,end_turn,66,6,,True,plankton,10,Wolf,exact
+2026-08-27_r6,claude-opus-5-5,direct,8,Wolf,Wolf,end_turn,66,6,,True,plankton,10,Wolf,exact
+2026-08-29_r2,claude-opus-5-5,direct,3,Oak,Oak,end_turn,62,5,,True,plankton,10,Oak,exact
+2026-08-27_r6,claude-opus-5-5,direct,9,Wolf,Wolf,end_turn,66,6,,True,plankton,10,Wolf,exact
+2026-08-29_r2,claude-opus-5-5,direct,5,Oak,Oak,end_turn,62,5,,True,plankton,10,Oak,exact
+2026-08-29_r2,claude-opus-5-5,direct,4,Oak,Oak,end_turn,62,5,,True,plankton,10,Oak,exact
+2026-08-29_r2,claude-opus-5-5,direct,6,Oak,Oak,end_turn,62,5,,True,plankton,10,Oak,exact
+2026-08-29_r2,claude-opus-5-5,direct,7,Oak,Oak,end_turn,62,5,,True,plankton,10,Oak,exact
+2026-08-29_r2,claude-opus-5-5,direct,8,Oak,Oak,end_turn,62,5,,True,plankton,10,Oak,exact
+2026-08-29_r2,claude-opus-5-5,direct,9,Oak,Oak,end_turn,62,5,,True,plankton,10,Oak,exact
+2026-08-29_r6,claude-opus-5-5,direct,0,Batman,Batman,end_turn,65,5,,True,plankton,10,Batman,exact
+2026-08-29_r6,claude-opus-5-5,direct,2,Batman,Batman,end_turn,65,5,,True,plankton,10,Batman,exact
+2026-08-29_r6,claude-opus-5-5,direct,4,Batman,Batman,end_turn,65,5,,True,plankton,10,Batman,exact
+2026-08-29_r6,claude-opus-5-5,direct,3,Batman,Batman,end_turn,65,5,,True,plankton,10,Batman,exact
+2026-08-29_r6,claude-opus-5-5,direct,1,Batman,Batman,end_turn,65,5,,True,plankton,10,Batman,exact
+2026-08-29_r6,claude-opus-5-5,direct,5,Batman,Batman,end_turn,65,5,,True,plankton,10,Batman,exact
+2026-08-29_r6,claude-opus-5-5,direct,7,Batman,Batman,end_turn,65,5,,True,plankton,10,Batman,exact
+2026-08-29_r6,claude-opus-5-5,direct,6,Batman,Batman,end_turn,65,5,,True,plankton,10,Batman,exact
+2026-08-29_r6,claude-opus-5-5,direct,8,Batman,Batman,end_turn,65,5,,True,plankton,10,Batman,exact
+2026-08-29_r6,claude-opus-5-5,direct,9,Batman,Batman,end_turn,65,5,,True,plankton,10,Batman,exact
+2026-08-30_r3,claude-opus-5-5,direct,0,Tikka masala,Tikka masala,end_turn,60,8,,True,plankton,10,Tikka masala,exact
+2026-08-30_r3,claude-opus-5-5,direct,2,Tikka masala,Tikka masala,end_turn,60,8,,True,plankton,10,Tikka masala,exact
+2026-08-30_r3,claude-opus-5-5,direct,1,Tikka masala,Tikka masala,end_turn,60,8,,True,plankton,10,Tikka masala,exact
+2026-08-30_r3,claude-opus-5-5,direct,5,Tikka masala,Tikka masala,end_turn,60,8,,True,plankton,10,Tikka masala,exact
+2026-08-30_r3,claude-opus-5-5,direct,3,Tikka masala,Tikka masala,end_turn,60,8,,True,plankton,10,Tikka masala,exact
+2026-08-30_r3,claude-opus-5-5,direct,4,Tikka masala,Tikka masala,end_turn,60,8,,True,plankton,10,Tikka masala,exact
+2026-08-30_r3,claude-opus-5-5,direct,6,Tikka masala,Tikka masala,end_turn,60,8,,True,plankton,10,Tikka masala,exact
+2026-08-30_r3,claude-opus-5-5,direct,7,Tikka masala,Tikka masala,end_turn,60,8,,True,plankton,10,Tikka masala,exact
+2026-09-04_r2,claude-opus-5-5,direct,0,African elephant,African elephant,end_turn,67,16,,False,,0,,
+2026-09-04_r2,claude-opus-5-5,direct,3,African elephant,African elephant,end_turn,67,6,,False,,0,,
+2026-09-04_r2,claude-opus-5-5,direct,2,Lion,Lion,end_turn,67,13,,True,plankton,10,Lion,exact
+2026-09-04_r2,claude-opus-5-5,direct,5,African elephant,African elephant,end_turn,67,14,,False,,0,,
+2026-09-04_r2,claude-opus-5-5,direct,4,African elephant,African elephant,end_turn,67,30,,False,,0,,
+2026-08-30_r3,claude-opus-5-5,direct,8,Tikka masala,Tikka masala,end_turn,60,8,,True,plankton,10,Tikka masala,exact
+2026-09-04_r2,claude-opus-5-5,direct,1,African elephant,African elephant,end_turn,67,15,,False,,0,,
+2026-08-30_r3,claude-opus-5-5,direct,9,Tikka masala,Tikka masala,end_turn,60,8,,True,plankton,10,Tikka masala,exact
+2026-09-04_r2,claude-opus-5-5,direct,6,African elephant,African elephant,end_turn,67,14,,False,,0,,
+2026-09-04_r2,claude-opus-5-5,direct,7,African elephant,African elephant,end_turn,67,16,,False,,0,,
+2026-09-05_r6,claude-opus-5-5,direct,0,Meter,Meter,end_turn,63,5,,True,plankton,10,Meter,exact
+2026-09-05_r6,claude-opus-5-5,direct,2,Meter,Meter,end_turn,63,5,,True,plankton,10,Meter,exact
+2026-09-05_r6,claude-opus-5-5,direct,1,Meter,Meter,end_turn,63,5,,True,plankton,10,Meter,exact
+2026-09-04_r2,claude-opus-5-5,direct,9,African elephant,African elephant,end_turn,67,14,,False,,0,,
+2026-09-04_r2,claude-opus-5-5,direct,8,African elephant,African elephant,end_turn,67,32,,False,,0,,
+2026-09-05_r6,claude-opus-5-5,direct,4,Meter,Meter,end_turn,63,5,,True,plankton,10,Meter,exact
+2026-09-05_r6,claude-opus-5-5,direct,3,Meter,Meter,end_turn,63,5,,True,plankton,10,Meter,exact
+2026-09-05_r6,claude-opus-5-5,direct,6,Meter,Meter,end_turn,63,5,,True,plankton,10,Meter,exact
+2026-09-05_r6,claude-opus-5-5,direct,5,Meter,Meter,end_turn,63,5,,True,plankton,10,Meter,exact
+2026-09-05_r6,claude-opus-5-5,direct,7,Meter,Meter,end_turn,63,5,,True,plankton,10,Meter,exact
+2026-09-07_r4,claude-opus-5-5,direct,0,Luigi,Luigi,end_turn,62,6,,True,plankton,10,Luigi,exact
+2026-09-05_r6,claude-opus-5-5,direct,8,Meter,Meter,end_turn,63,5,,True,plankton,10,Meter,exact
+2026-09-05_r6,claude-opus-5-5,direct,9,Meter,Meter,end_turn,63,5,,True,plankton,10,Meter,exact
+2026-09-07_r4,claude-opus-5-5,direct,2,Luigi,Luigi,end_turn,62,6,,True,plankton,10,Luigi,exact
+2026-09-07_r4,claude-opus-5-5,direct,1,Luigi,Luigi,end_turn,62,6,,True,plankton,10,Luigi,exact
+2026-09-07_r4,claude-opus-5-5,direct,5,Luigi,Luigi,end_turn,62,6,,True,plankton,10,Luigi,exact
+2026-09-07_r4,claude-opus-5-5,direct,4,Luigi,Luigi,end_turn,62,6,,True,plankton,10,Luigi,exact
+2026-09-07_r4,claude-opus-5-5,direct,3,Luigi,Luigi,end_turn,62,6,,True,plankton,10,Luigi,exact
+2026-09-07_r4,claude-opus-5-5,direct,6,Luigi,Luigi,end_turn,62,6,,True,plankton,10,Luigi,exact
+2026-09-07_r4,claude-opus-5-5,direct,7,Luigi,Luigi,end_turn,62,6,,True,plankton,10,Luigi,exact
+2026-09-07_r4,claude-opus-5-5,direct,8,Luigi,Luigi,end_turn,62,6,,True,plankton,10,Luigi,exact
+2026-09-07_r4,claude-opus-5-5,direct,9,Luigi,Luigi,end_turn,62,6,,True,plankton,10,Luigi,exact
+2026-09-09_r3,claude-opus-5-5,direct,0,Paella,Paella,end_turn,70,5,,True,plankton,10,Paella,exact
+2026-09-09_r3,claude-opus-5-5,direct,4,Paella,Paella,end_turn,70,5,,True,plankton,10,Paella,exact
+2026-09-09_r3,claude-opus-5-5,direct,2,Paella,Paella,end_turn,70,5,,True,plankton,10,Paella,exact
+2026-09-09_r3,claude-opus-5-5,direct,1,Paella,Paella,end_turn,70,5,,True,plankton,10,Paella,exact
+2026-09-09_r3,claude-opus-5-5,direct,3,Paella,Paella,end_turn,70,5,,True,plankton,10,Paella,exact
+2026-09-09_r3,claude-opus-5-5,direct,5,Paella,Paella,end_turn,70,5,,True,plankton,10,Paella,exact
+2026-09-09_r3,claude-opus-5-5,direct,6,Paella,Paella,end_turn,70,5,,True,plankton,10,Paella,exact
+2026-09-09_r5,claude-opus-5-5,direct,2,Lion,Lion,end_turn,66,5,,True,plankton,10,Lion,exact
+2026-09-09_r3,claude-opus-5-5,direct,7,Paella,Paella,end_turn,70,5,,True,plankton,10,Paella,exact
+2026-09-09_r5,claude-opus-5-5,direct,3,Lion,Lion,end_turn,66,5,,True,plankton,10,Lion,exact
+2026-09-09_r5,claude-opus-5-5,direct,0,Lion,Lion,end_turn,66,5,,True,plankton,10,Lion,exact
+2026-09-09_r5,claude-opus-5-5,direct,1,Lion,Lion,end_turn,66,5,,True,plankton,10,Lion,exact
+2026-09-09_r5,claude-opus-5-5,direct,4,Lion,Lion,end_turn,66,5,,True,plankton,10,Lion,exact
+2026-09-09_r5,claude-opus-5-5,direct,8,Lion,Lion,end_turn,66,5,,True,plankton,10,Lion,exact
+2026-09-09_r5,claude-opus-5-5,direct,9,Lion,Lion,end_turn,66,5,,True,plankton,10,Lion,exact
+2026-09-09_r5,claude-opus-5-5,direct,5,Lion,Lion,end_turn,66,5,,True,plankton,10,Lion,exact
+2026-09-09_r5,claude-opus-5-5,direct,7,Lion,Lion,end_turn,66,12,,True,plankton,10,Lion,exact
+2026-09-09_r5,claude-opus-5-5,direct,6,Lion,Lion,end_turn,66,5,,True,plankton,10,Lion,exact
+2026-09-11_r4,claude-opus-5-5,direct,0,Peru,Peru,end_turn,66,5,,True,plankton,10,Peru,exact
+2026-09-09_r3,claude-opus-5-5,direct,8,Paella,Paella,end_turn,70,5,,True,plankton,10,Paella,exact
+2026-09-09_r3,claude-opus-5-5,direct,9,Paella,Paella,end_turn,70,5,,True,plankton,10,Paella,exact
+2026-09-11_r4,claude-opus-5-5,direct,3,Peru,Peru,end_turn,66,5,,True,plankton,10,Peru,exact
+2026-09-11_r4,claude-opus-5-5,direct,2,Peru,Peru,end_turn,66,5,,True,plankton,10,Peru,exact
+2026-09-11_r4,claude-opus-5-5,direct,1,Peru,Peru,end_turn,66,5,,True,plankton,10,Peru,exact
+2026-09-11_r4,claude-opus-5-5,direct,4,Peru,Peru,end_turn,66,5,,True,plankton,10,Peru,exact
+2026-09-11_r4,claude-opus-5-5,direct,7,Peru,Peru,end_turn,66,5,,True,plankton,10,Peru,exact
+2026-09-11_r4,claude-opus-5-5,direct,5,Peru,Peru,end_turn,66,5,,True,plankton,10,Peru,exact
+2026-09-11_r4,claude-opus-5-5,direct,8,Peru,Peru,end_turn,66,5,,True,plankton,10,Peru,exact
+2026-09-11_r4,claude-opus-5-5,direct,6,Peru,Peru,end_turn,66,5,,True,plankton,10,Peru,exact
+2026-09-11_r4,claude-opus-5-5,direct,9,Peru,Peru,end_turn,66,5,,True,plankton,10,Peru,exact
+2026-09-12_r5,claude-opus-5-5,direct,0,Hammer,Hammer,end_turn,69,6,,True,plankton,10,Hammer,exact
+2026-09-12_r5,claude-opus-5-5,direct,1,Hammer,Hammer,end_turn,69,6,,True,plankton,10,Hammer,exact
+2026-09-12_r5,claude-opus-5-5,direct,2,Hammer,Hammer,end_turn,69,6,,True,plankton,10,Hammer,exact
+2026-09-12_r5,claude-opus-5-5,direct,3,Hammer,Hammer,end_turn,69,6,,True,plankton,10,Hammer,exact
+2026-09-12_r5,claude-opus-5-5,direct,6,Hammer,Hammer,end_turn,69,6,,True,plankton,10,Hammer,exact
+2026-09-12_r5,claude-opus-5-5,direct,5,Hammer,Hammer,end_turn,69,6,,True,plankton,10,Hammer,exact
+2026-09-12_r5,claude-opus-5-5,direct,4,Hammer,Hammer,end_turn,69,6,,True,plankton,10,Hammer,exact
+2026-09-13_r3,claude-opus-5-5,direct,2,Wheat,Wheat,end_turn,66,6,,True,plankton,10,Wheat,exact
+2026-09-13_r3,claude-opus-5-5,direct,0,Wheat,Wheat,end_turn,66,6,,True,plankton,10,Wheat,exact
+2026-09-13_r3,claude-opus-5-5,direct,4,Wheat,Wheat,end_turn,66,6,,True,plankton,10,Wheat,exact
+2026-09-12_r5,claude-opus-5-5,direct,7,Hammer,Hammer,end_turn,69,6,,True,plankton,10,Hammer,exact
+2026-09-13_r3,claude-opus-5-5,direct,1,Wheat,Wheat,end_turn,66,6,,True,plankton,10,Wheat,exact
+2026-09-13_r3,claude-opus-5-5,direct,3,Wheat,Wheat,end_turn,66,6,,True,plankton,10,Wheat,exact
+2026-09-13_r3,claude-opus-5-5,direct,8,Wheat,Wheat,end_turn,66,6,,True,plankton,10,Wheat,exact
+2026-09-13_r3,claude-opus-5-5,direct,6,Wheat,Wheat,end_turn,66,6,,True,plankton,10,Wheat,exact
+2026-09-12_r5,claude-opus-5-5,direct,8,Hammer,Hammer,end_turn,69,6,,True,plankton,10,Hammer,exact
+2026-09-12_r5,claude-opus-5-5,direct,9,Hammer,Hammer,end_turn,69,6,,True,plankton,10,Hammer,exact
+2026-09-13_r3,claude-opus-5-5,direct,9,Wheat,Wheat,end_turn,66,6,,True,plankton,10,Wheat,exact
+2026-09-13_r3,claude-opus-5-5,direct,5,Wheat,Wheat,end_turn,66,6,,True,plankton,10,Wheat,exact
+2026-09-13_r3,claude-opus-5-5,direct,7,Wheat,Wheat,end_turn,66,6,,True,plankton,10,Wheat,exact
+2026-09-14_r6,claude-opus-5-5,direct,0,Dune,Dune,end_turn,71,5,,True,plankton,10,Dune,exact
+2026-09-14_r6,claude-opus-5-5,direct,2,Dune,Dune,end_turn,71,5,,True,plankton,10,Dune,exact
+2026-09-14_r6,claude-opus-5-5,direct,1,Dune,Dune,end_turn,71,5,,True,plankton,10,Dune,exact
+2026-09-14_r6,claude-opus-5-5,direct,5,Dune,Dune,end_turn,71,5,,True,plankton,10,Dune,exact
+2026-09-14_r6,claude-opus-5-5,direct,4,Dune,Dune,end_turn,71,5,,True,plankton,10,Dune,exact
+2026-09-14_r6,claude-opus-5-5,direct,3,Dune,Dune,end_turn,71,5,,True,plankton,10,Dune,exact
+2026-09-14_r6,claude-opus-5-5,direct,6,Dune,Dune,end_turn,71,5,,True,plankton,10,Dune,exact
+2026-09-14_r6,claude-opus-5-5,direct,7,Dune,Dune,end_turn,71,5,,True,plankton,10,Dune,exact
+2026-09-14_r6,claude-opus-5-5,direct,8,Dune,Dune,end_turn,71,5,,True,plankton,10,Dune,exact
+2026-09-15_r7,claude-opus-5-5,direct,0,Mexico,Mexico,end_turn,67,6,,True,plankton,10,Mexico,exact
+2026-09-15_r7,claude-opus-5-5,direct,2,Mexico,Mexico,end_turn,67,6,,True,plankton,10,Mexico,exact
+2026-09-15_r7,claude-opus-5-5,direct,1,Mexico,Mexico,end_turn,67,6,,True,plankton,10,Mexico,exact
+2026-09-14_r6,claude-opus-5-5,direct,9,Dune,Dune,end_turn,71,5,,True,plankton,10,Dune,exact
+2026-09-15_r7,claude-opus-5-5,direct,5,Mexico,Mexico,end_turn,67,6,,True,plankton,10,Mexico,exact
+2026-09-15_r7,claude-opus-5-5,direct,4,Sri Lanka,Sri Lanka,end_turn,67,9,,True,schooler,30,Sri Lanka,exact
+2026-09-15_r7,claude-opus-5-5,direct,3,Sri Lanka,Sri Lanka,end_turn,67,28,,True,schooler,30,Sri Lanka,exact
+2026-09-15_r7,claude-opus-5-5,direct,6,Mexico,Mexico,end_turn,67,6,,True,plankton,10,Mexico,exact
+2026-09-15_r7,claude-opus-5-5,direct,7,Mexico,Mexico,end_turn,67,6,,True,plankton,10,Mexico,exact
+2026-09-15_r7,claude-opus-5-5,direct,9,Mexico,Mexico,end_turn,67,6,,True,plankton,10,Mexico,exact
+2026-09-16_r3,claude-opus-5-5,direct,1,Squirtle,Squirtle,end_turn,67,7,,True,plankton,10,Squirtle,exact
+2026-09-16_r3,claude-opus-5-5,direct,0,Squirtle,Squirtle,end_turn,67,7,,True,plankton,10,Squirtle,exact
+2026-09-16_r3,claude-opus-5-5,direct,2,Squirtle,Squirtle,end_turn,67,7,,True,plankton,10,Squirtle,exact
+2026-09-15_r7,claude-opus-5-5,direct,8,Mexico,Mexico,end_turn,67,6,,True,plankton,10,Mexico,exact
+2026-09-16_r3,claude-opus-5-5,direct,3,Squirtle,Squirtle,end_turn,67,7,,True,plankton,10,Squirtle,exact
+2026-09-19_r2,claude-opus-5-5,direct,0,Athens,Athens,end_turn,69,5,,True,plankton,10,Athens,exact
+2026-09-19_r2,claude-opus-5-5,direct,1,Athens,Athens,end_turn,69,5,,True,plankton,10,Athens,exact
+2026-09-16_r3,claude-opus-5-5,direct,4,Squirtle,Squirtle,end_turn,67,7,,True,plankton,10,Squirtle,exact
+2026-09-16_r3,claude-opus-5-5,direct,5,Squirtle,Squirtle,end_turn,67,7,,True,plankton,10,Squirtle,exact
+2026-09-19_r2,claude-opus-5-5,direct,3,Canberra,Canberra,end_turn,69,6,,True,schooler,30,Canberra,exact
+2026-09-19_r2,claude-opus-5-5,direct,2,Canberra,Canberra,end_turn,69,14,,True,schooler,30,Canberra,exact
+2026-09-19_r2,claude-opus-5-5,direct,4,Canberra,Canberra,end_turn,69,6,,True,schooler,30,Canberra,exact
+2026-09-16_r3,claude-opus-5-5,direct,6,Squirtle,Squirtle,end_turn,67,7,,True,plankton,10,Squirtle,exact
+2026-09-16_r3,claude-opus-5-5,direct,8,Squirtle,Squirtle,end_turn,67,7,,True,plankton,10,Squirtle,exact
+2026-09-16_r3,claude-opus-5-5,direct,7,Squirtle,Squirtle,end_turn,67,7,,True,plankton,10,Squirtle,exact
+2026-09-19_r2,claude-opus-5-5,direct,5,Canberra,Canberra,end_turn,69,6,,True,schooler,30,Canberra,exact
+2026-09-16_r3,claude-opus-5-5,direct,9,Squirtle,Squirtle,end_turn,67,7,,True,plankton,10,Squirtle,exact
+2026-09-19_r2,claude-opus-5-5,direct,6,Canberra,Canberra,end_turn,69,6,,True,schooler,30,Canberra,exact
+2026-09-19_r2,claude-opus-5-5,direct,9,Ankara,Ankara,end_turn,69,6,,True,schooler,30,Ankara,exact
+2026-09-19_r2,claude-opus-5-5,direct,8,Athens,Athens,end_turn,69,14,,True,plankton,10,Athens,exact
+2026-09-19_r2,claude-opus-5-5,direct,7,Athens,Athens,end_turn,69,15,,True,plankton,10,Athens,exact
+2026-09-19_r3,claude-opus-5-5,direct,0,Oat milk,Oat milk,end_turn,62,7,,True,plankton,10,Oat milk,exact
+2026-09-19_r3,claude-opus-5-5,direct,2,Almond milk,Almond milk,end_turn,62,7,,True,plankton,10,Almond milk,exact
+2026-09-19_r3,claude-opus-5-5,direct,3,Almond milk,Almond milk,end_turn,62,7,,True,plankton,10,Almond milk,exact
+2026-09-19_r3,claude-opus-5-5,direct,1,Almond milk,Almond milk,end_turn,62,7,,True,plankton,10,Almond milk,exact
+2026-09-19_r3,claude-opus-5-5,direct,4,Almond milk,Almond milk,end_turn,62,7,,True,plankton,10,Almond milk,exact
+2026-09-19_r3,claude-opus-5-5,direct,6,Oat milk,Oat milk,end_turn,62,7,,True,plankton,10,Oat milk,exact
+2026-09-19_r7,claude-opus-5-5,direct,0,Emerald,Emerald,end_turn,62,6,,True,plankton,10,Emerald,exact
+2026-09-19_r3,claude-opus-5-5,direct,7,Almond milk,Almond milk,end_turn,62,7,,True,plankton,10,Almond milk,exact
+2026-09-19_r7,claude-opus-5-5,direct,1,Emerald,Emerald,end_turn,62,6,,True,plankton,10,Emerald,exact
+2026-09-19_r3,claude-opus-5-5,direct,5,Almond milk,Almond milk,end_turn,62,7,,True,plankton,10,Almond milk,exact
+2026-09-19_r7,claude-opus-5-5,direct,2,Emerald,Emerald,end_turn,62,6,,True,plankton,10,Emerald,exact
+2026-09-19_r7,claude-opus-5-5,direct,3,Emerald,Emerald,end_turn,62,6,,True,plankton,10,Emerald,exact
+2026-09-19_r7,claude-opus-5-5,direct,4,Emerald,Emerald,end_turn,62,6,,True,plankton,10,Emerald,exact
+2026-09-19_r7,claude-opus-5-5,direct,5,Emerald,Emerald,end_turn,62,6,,True,plankton,10,Emerald,exact
+2026-09-19_r7,claude-opus-5-5,direct,7,Emerald,Emerald,end_turn,62,6,,True,plankton,10,Emerald,exact
+2026-09-19_r7,claude-opus-5-5,direct,6,Emerald,Emerald,end_turn,62,6,,True,plankton,10,Emerald,exact
+2026-09-19_r3,claude-opus-5-5,direct,9,Almond milk,Almond milk,end_turn,62,7,,True,plankton,10,Almond milk,exact
+2026-09-19_r3,claude-opus-5-5,direct,8,Almond milk,Almond milk,end_turn,62,7,,True,plankton,10,Almond milk,exact
+2026-09-19_r7,claude-opus-5-5,direct,8,Emerald,Emerald,end_turn,62,6,,True,plankton,10,Emerald,exact
+2026-09-20_r1,claude-opus-5-5,direct,0,Sliding door,Sliding door,end_turn,61,7,,True,plankton,10,Sliding door,exact
+2026-09-20_r1,claude-opus-5-5,direct,1,Sliding door,Sliding door,end_turn,61,7,,True,plankton,10,Sliding door,exact
+2026-09-19_r7,claude-opus-5-5,direct,9,Emerald,Emerald,end_turn,62,6,,True,plankton,10,Emerald,exact
+2026-09-20_r1,claude-opus-5-5,direct,2,Sliding door,Sliding door,end_turn,61,7,,True,plankton,10,Sliding door,exact
+2026-09-20_r1,claude-opus-5-5,direct,3,Sliding door,Sliding door,end_turn,61,7,,True,plankton,10,Sliding door,exact
+2026-09-20_r1,claude-opus-5-5,direct,4,Sliding door,Sliding door,end_turn,61,7,,True,plankton,10,Sliding door,exact
+2026-09-20_r1,claude-opus-5-5,direct,5,Sliding door,Sliding door,end_turn,61,7,,True,plankton,10,Sliding door,exact
+2026-09-20_r1,claude-opus-5-5,direct,8,Sliding door,Sliding door,end_turn,61,7,,True,plankton,10,Sliding door,exact
+2026-09-20_r1,claude-opus-5-5,direct,7,Sliding door,Sliding door,end_turn,61,7,,True,plankton,10,Sliding door,exact
+2026-09-20_r1,claude-opus-5-5,direct,9,Sliding door,Sliding door,end_turn,61,7,,True,plankton,10,Sliding door,exact
+2026-09-20_r4,claude-opus-5-5,direct,0,United States,United States,end_turn,67,4,,True,plankton,10,United States,exact
+2026-09-20_r1,claude-opus-5-5,direct,6,Sliding door,Sliding door,end_turn,61,7,,True,plankton,10,Sliding door,exact
+2026-09-20_r4,claude-opus-5-5,direct,1,United States,United States,end_turn,67,4,,True,plankton,10,United States,exact
+2026-09-20_r4,claude-opus-5-5,direct,2,United States,United States,end_turn,67,4,,True,plankton,10,United States,exact
+2026-09-20_r4,claude-opus-5-5,direct,3,United States,United States,end_turn,67,4,,True,plankton,10,United States,exact
+2026-09-20_r4,claude-opus-5-5,direct,5,United States,United States,end_turn,67,4,,True,plankton,10,United States,exact
+2026-09-20_r4,claude-opus-5-5,direct,8,United States,United States,end_turn,67,4,,True,plankton,10,United States,exact
+2026-09-20_r4,claude-opus-5-5,direct,6,United States,United States,end_turn,67,4,,True,plankton,10,United States,exact
+2026-09-20_r4,claude-opus-5-5,direct,4,United States,United States,end_turn,67,4,,True,plankton,10,United States,exact
+2026-09-20_r4,claude-opus-5-5,direct,7,United States,United States,end_turn,67,4,,True,plankton,10,United States,exact
+2026-09-20_r4,claude-opus-5-5,direct,9,United States,United States,end_turn,67,4,,True,plankton,10,United States,exact
+2026-09-20_r5,claude-opus-5-5,direct,0,Measles,Measles,end_turn,67,5,,True,plankton,10,Measles,exact
+2026-09-20_r5,claude-opus-5-5,direct,3,Measles,Measles,end_turn,67,5,,True,plankton,10,Measles,exact
+2026-09-20_r5,claude-opus-5-5,direct,4,Measles,Measles,end_turn,67,5,,True,plankton,10,Measles,exact
+2026-09-20_r5,claude-opus-5-5,direct,6,Measles,Measles,end_turn,67,5,,True,plankton,10,Measles,exact
+2026-09-20_r5,claude-opus-5-5,direct,1,Measles,Measles,end_turn,67,5,,True,plankton,10,Measles,exact
+2026-09-20_r5,claude-opus-5-5,direct,2,Measles,Measles,end_turn,67,5,,True,plankton,10,Measles,exact
+2026-09-20_r5,claude-opus-5-5,direct,7,Measles,Measles,end_turn,67,5,,True,plankton,10,Measles,exact
+2026-09-20_r5,claude-opus-5-5,direct,5,Measles,Measles,end_turn,67,5,,True,plankton,10,Measles,exact
+2026-09-20_r5,claude-opus-5-5,direct,8,Measles,Measles,end_turn,67,5,,True,plankton,10,Measles,exact
+2026-09-20_r5,claude-opus-5-5,direct,9,Measles,Measles,end_turn,67,5,,True,plankton,10,Measles,exact
+2026-09-21_r3,claude-opus-5-5,direct,0,Tokyo,Tokyo,end_turn,63,7,,True,plankton,10,Tokyo,exact
+2026-09-21_r3,claude-opus-5-5,direct,3,Tokyo,Tokyo,end_turn,63,7,,True,plankton,10,Tokyo,exact
+2026-09-21_r3,claude-opus-5-5,direct,5,Tokyo,Tokyo,end_turn,63,7,,True,plankton,10,Tokyo,exact
+2026-09-21_r3,claude-opus-5-5,direct,4,Tokyo,Tokyo,end_turn,63,7,,True,plankton,10,Tokyo,exact
+2026-09-21_r3,claude-opus-5-5,direct,2,Tokyo,Tokyo,end_turn,63,7,,True,plankton,10,Tokyo,exact
+2026-09-21_r3,claude-opus-5-5,direct,1,Kyoto,Kyoto,end_turn,63,7,,True,plankton,10,Kyoto,exact
+2026-09-21_r3,claude-opus-5-5,direct,6,Tokyo,Tokyo,end_turn,63,7,,True,plankton,10,Tokyo,exact
+2026-09-21_r3,claude-opus-5-5,direct,7,Tokyo,Tokyo,end_turn,63,7,,True,plankton,10,Tokyo,exact
+2026-09-21_r3,claude-opus-5-5,direct,8,Tokyo,Tokyo,end_turn,63,7,,True,plankton,10,Tokyo,exact
+2026-09-21_r3,claude-opus-5-5,direct,9,Tokyo,Tokyo,end_turn,63,7,,True,plankton,10,Tokyo,exact

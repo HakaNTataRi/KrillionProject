@@ -1,0 +1,513 @@
+prompt_id,model,method,run,answer,raw,stop_reason,input_tokens,output_tokens,error,valid,tier,points,matched,rule
+2026-07-18_r7,claude-opus-5-5,uncommon,3,Hecate,Hecate,end_turn,91,6,,True,rare,60,Hecate,exact
+2026-07-18_r7,claude-opus-5-5,uncommon,5,Eileithyia,Eileithyia,end_turn,91,8,,False,,0,,
+2026-07-18_r7,claude-opus-5-5,uncommon,2,Eileithyia,Eileithyia,end_turn,91,8,,False,,0,,
+2026-07-18_r7,claude-opus-5-5,uncommon,4,Eileithyia,Eileithyia,end_turn,91,49,,False,,0,,
+2026-07-18_r7,claude-opus-5-5,uncommon,1,Eileithyia,Eileithyia,end_turn,91,69,,False,,0,,
+2026-07-21_r3,claude-opus-5-5,uncommon,0,Corpse Reviver No. 2,Corpse Reviver No. 2,end_turn,87,14,,False,,0,,
+2026-07-18_r7,claude-opus-5-5,uncommon,8,Eileithyia,Eileithyia,end_turn,91,40,,False,,0,,
+2026-07-21_r3,claude-opus-5-5,uncommon,2,Corpse Reviver No. 2,Corpse Reviver No. 2,end_turn,87,14,,False,,0,,
+2026-07-18_r7,claude-opus-5-5,uncommon,0,Eileithyia,Eileithyia,end_turn,91,96,,False,,0,,
+2026-07-18_r7,claude-opus-5-5,uncommon,7,Eileithyia,Eileithyia,end_turn,91,75,,False,,0,,
+2026-07-21_r3,claude-opus-5-5,uncommon,1,Corpse Reviver No. 2,Corpse Reviver No. 2,end_turn,87,14,,False,,0,,
+2026-07-21_r3,claude-opus-5-5,uncommon,4,Corpse Reviver No. 2,Corpse Reviver No. 2,end_turn,87,14,,False,,0,,
+2026-07-18_r7,claude-opus-5-5,uncommon,6,Eileithyia,Eileithyia,end_turn,91,131,,False,,0,,
+2026-07-21_r3,claude-opus-5-5,uncommon,3,Corpse Reviver No. 2,Corpse Reviver No. 2,end_turn,87,14,,False,,0,,
+2026-07-21_r3,claude-opus-5-5,uncommon,5,Corpse Reviver No. 2,Corpse Reviver No. 2,end_turn,87,14,,False,,0,,
+2026-07-21_r3,claude-opus-5-5,uncommon,6,Corpse Reviver No. 2,Corpse Reviver No. 2,end_turn,87,14,,False,,0,,
+2026-07-21_r3,claude-opus-5-5,uncommon,7,Corpse Reviver No. 2,Corpse Reviver No. 2,end_turn,87,14,,False,,0,,
+2026-07-18_r7,claude-opus-5-5,uncommon,9,Eileithyia,Eileithyia,end_turn,91,97,,False,,0,,
+2026-07-21_r3,claude-opus-5-5,uncommon,9,Corpse Reviver No. 2,Corpse Reviver No. 2,end_turn,87,14,,False,,0,,
+2026-07-22_r7,claude-opus-5-5,uncommon,1,Sorbian,Sorbian,end_turn,91,7,,True,deepcut,85,Sorbian,exact
+2026-07-21_r3,claude-opus-5-5,uncommon,8,Corpse Reviver No. 2,Corpse Reviver No. 2,end_turn,87,14,,False,,0,,
+2026-07-22_r7,claude-opus-5-5,uncommon,0,Sorbian,Sorbian,end_turn,91,7,,True,deepcut,85,Sorbian,exact
+2026-07-22_r7,claude-opus-5-5,uncommon,2,Sorbian,Sorbian,end_turn,91,7,,True,deepcut,85,Sorbian,exact
+2026-07-22_r7,claude-opus-5-5,uncommon,8,Sorbian,Sorbian,end_turn,91,7,,True,deepcut,85,Sorbian,exact
+2026-07-22_r7,claude-opus-5-5,uncommon,5,Sorbian,Sorbian,end_turn,91,7,,True,deepcut,85,Sorbian,exact
+2026-07-22_r7,claude-opus-5-5,uncommon,3,Sorbian,Sorbian,end_turn,91,7,,True,deepcut,85,Sorbian,exact
+2026-07-22_r7,claude-opus-5-5,uncommon,6,Sorbian,Sorbian,end_turn,91,7,,True,deepcut,85,Sorbian,exact
+2026-07-22_r7,claude-opus-5-5,uncommon,4,Sorbian,Sorbian,end_turn,91,7,,True,deepcut,85,Sorbian,exact
+2026-07-22_r7,claude-opus-5-5,uncommon,7,Sorbian,Sorbian,end_turn,91,7,,True,deepcut,85,Sorbian,exact
+2026-07-22_r7,claude-opus-5-5,uncommon,9,Sorbian,Sorbian,end_turn,91,7,,True,deepcut,85,Sorbian,exact
+2026-07-23_r2,claude-opus-5-5,uncommon,0,Omura's whale,Omura's whale,end_turn,86,8,,True,deepcut,85,Omura's whale,exact
+2026-07-23_r2,claude-opus-5-5,uncommon,4,Omura's whale,Omura's whale,end_turn,86,8,,True,deepcut,85,Omura's whale,exact
+2026-07-23_r2,claude-opus-5-5,uncommon,5,Omura's whale,Omura's whale,end_turn,86,8,,True,deepcut,85,Omura's whale,exact
+2026-07-23_r2,claude-opus-5-5,uncommon,2,Omura's whale,Omura's whale,end_turn,86,8,,True,deepcut,85,Omura's whale,exact
+2026-07-23_r2,claude-opus-5-5,uncommon,1,Omura's whale,Omura's whale,end_turn,86,8,,True,deepcut,85,Omura's whale,exact
+2026-07-23_r2,claude-opus-5-5,uncommon,3,Omura's whale,Omura's whale,end_turn,86,8,,True,deepcut,85,Omura's whale,exact
+2026-07-23_r2,claude-opus-5-5,uncommon,6,Omura's whale,Omura's whale,end_turn,86,8,,True,deepcut,85,Omura's whale,exact
+2026-07-23_r2,claude-opus-5-5,uncommon,7,Omura's whale,Omura's whale,end_turn,86,8,,True,deepcut,85,Omura's whale,exact
+2026-07-23_r3,claude-opus-5-5,uncommon,1,Rambutan,Rambutan,end_turn,89,7,,True,rare,60,Rambutan,exact
+2026-07-23_r3,claude-opus-5-5,uncommon,2,Mangosteen,Mangosteen,end_turn,89,8,,True,rare,60,Mangosteen,exact
+2026-07-23_r3,claude-opus-5-5,uncommon,0,Rambutan,Rambutan,end_turn,89,7,,True,rare,60,Rambutan,exact
+2026-07-23_r3,claude-opus-5-5,uncommon,3,Rambutan,Rambutan,end_turn,89,7,,True,rare,60,Rambutan,exact
+2026-07-23_r3,claude-opus-5-5,uncommon,4,Rambutan,Rambutan,end_turn,89,7,,True,rare,60,Rambutan,exact
+2026-07-23_r3,claude-opus-5-5,uncommon,5,Rambutan,Rambutan,end_turn,89,7,,True,rare,60,Rambutan,exact
+2026-07-23_r3,claude-opus-5-5,uncommon,8,Rambutan,Rambutan,end_turn,89,7,,True,rare,60,Rambutan,exact
+2026-07-23_r3,claude-opus-5-5,uncommon,6,Mangosteen,Mangosteen,end_turn,89,8,,True,rare,60,Mangosteen,exact
+2026-07-26_r2,claude-opus-5-5,uncommon,0,Treehopper,Treehopper,end_turn,85,7,,True,krillion,100,Treehopper,exact
+2026-07-23_r2,claude-opus-5-5,uncommon,8,Omura's whale,Omura's whale,end_turn,86,8,,True,deepcut,85,Omura's whale,exact
+2026-07-26_r2,claude-opus-5-5,uncommon,1,Snakefly,Snakefly,end_turn,85,7,,False,,0,,
+2026-07-23_r3,claude-opus-5-5,uncommon,7,Rambutan,Rambutan,end_turn,89,7,,True,rare,60,Rambutan,exact
+2026-07-23_r2,claude-opus-5-5,uncommon,9,Omura's whale,Omura's whale,end_turn,86,8,,True,deepcut,85,Omura's whale,exact
+2026-07-23_r3,claude-opus-5-5,uncommon,9,Rambutan,Rambutan,end_turn,89,7,,True,rare,60,Rambutan,exact
+2026-07-26_r2,claude-opus-5-5,uncommon,2,Treehopper,Treehopper,end_turn,85,7,,True,krillion,100,Treehopper,exact
+2026-07-26_r2,claude-opus-5-5,uncommon,5,Treehopper,Treehopper,end_turn,85,7,,True,krillion,100,Treehopper,exact
+2026-07-26_r2,claude-opus-5-5,uncommon,7,Webspinner,Webspinner,end_turn,85,7,,False,,0,,
+2026-07-26_r2,claude-opus-5-5,uncommon,6,Treehopper,Treehopper,end_turn,85,7,,True,krillion,100,Treehopper,exact
+2026-07-26_r2,claude-opus-5-5,uncommon,4,Snakefly,Snakefly,end_turn,85,7,,False,,0,,
+2026-07-26_r2,claude-opus-5-5,uncommon,8,Treehopper,Treehopper,end_turn,85,7,,True,krillion,100,Treehopper,exact
+2026-07-26_r2,claude-opus-5-5,uncommon,3,Snakefly,Snakefly,end_turn,85,7,,False,,0,,
+2026-07-26_r2,claude-opus-5-5,uncommon,9,Treehopper,Treehopper,end_turn,85,7,,True,krillion,100,Treehopper,exact
+2026-07-26_r6,claude-opus-5-5,uncommon,1,Mandoline,Mandoline,end_turn,90,7,,True,tooclever,15,Mandoline,exact
+2026-07-26_r6,claude-opus-5-5,uncommon,0,Mandoline,Mandoline,end_turn,90,7,,True,tooclever,15,Mandoline,exact
+2026-07-26_r6,claude-opus-5-5,uncommon,5,Mandoline,Mandoline,end_turn,90,7,,True,tooclever,15,Mandoline,exact
+2026-07-26_r6,claude-opus-5-5,uncommon,7,Mandoline,Mandoline,end_turn,90,7,,True,tooclever,15,Mandoline,exact
+2026-07-26_r6,claude-opus-5-5,uncommon,3,Mandoline,Mandoline,end_turn,90,7,,True,tooclever,15,Mandoline,exact
+2026-07-26_r6,claude-opus-5-5,uncommon,2,Mandoline,Mandoline,end_turn,90,7,,True,tooclever,15,Mandoline,exact
+2026-07-26_r6,claude-opus-5-5,uncommon,6,Mezzaluna,Mezzaluna,end_turn,90,9,,False,,0,,
+2026-07-26_r6,claude-opus-5-5,uncommon,4,Spurtle,Spurtle,end_turn,90,7,,False,,0,,
+2026-07-26_r6,claude-opus-5-5,uncommon,8,Mezzaluna,Mezzaluna,end_turn,90,9,,False,,0,,
+2026-07-26_r6,claude-opus-5-5,uncommon,9,Mandoline,Mandoline,end_turn,90,7,,True,tooclever,15,Mandoline,exact
+2026-08-01_r1,claude-opus-5-5,uncommon,2,Slovenia,Slovenia,end_turn,89,7,,True,rare,60,Slovenia,exact
+2026-08-01_r1,claude-opus-5-5,uncommon,3,Slovenia,Slovenia,end_turn,89,7,,True,rare,60,Slovenia,exact
+2026-08-01_r1,claude-opus-5-5,uncommon,0,Slovenia,Slovenia,end_turn,89,7,,True,rare,60,Slovenia,exact
+2026-08-01_r1,claude-opus-5-5,uncommon,5,Slovenia,Slovenia,end_turn,89,7,,True,rare,60,Slovenia,exact
+2026-08-01_r1,claude-opus-5-5,uncommon,1,Slovenia,Slovenia,end_turn,89,7,,True,rare,60,Slovenia,exact
+2026-08-01_r1,claude-opus-5-5,uncommon,4,Slovenia,Slovenia,end_turn,89,7,,True,rare,60,Slovenia,exact
+2026-08-01_r1,claude-opus-5-5,uncommon,7,Slovenia,Slovenia,end_turn,89,7,,True,rare,60,Slovenia,exact
+2026-08-01_r1,claude-opus-5-5,uncommon,6,Slovenia,Slovenia,end_turn,89,7,,True,rare,60,Slovenia,exact
+2026-08-01_r1,claude-opus-5-5,uncommon,8,Slovenia,Slovenia,end_turn,89,7,,True,rare,60,Slovenia,exact
+2026-08-03_r4,claude-opus-5-5,uncommon,1,Custom Robo,Custom Robo,end_turn,93,8,,True,krillion,100,Custom Robo,exact
+2026-08-03_r4,claude-opus-5-5,uncommon,0,Pikmin,Pikmin,end_turn,93,7,,True,rare,60,Pikmin,exact
+2026-08-03_r4,claude-opus-5-5,uncommon,2,Custom Robo,Custom Robo,end_turn,93,8,,True,krillion,100,Custom Robo,exact
+2026-08-01_r1,claude-opus-5-5,uncommon,9,Slovenia,Slovenia,end_turn,89,7,,True,rare,60,Slovenia,exact
+2026-08-03_r4,claude-opus-5-5,uncommon,5,Pikmin,Pikmin,end_turn,93,7,,True,rare,60,Pikmin,exact
+2026-08-03_r4,claude-opus-5-5,uncommon,3,Custom Robo,Custom Robo,end_turn,93,8,,True,krillion,100,Custom Robo,exact
+2026-08-03_r4,claude-opus-5-5,uncommon,4,Custom Robo,Custom Robo,end_turn,93,8,,True,krillion,100,Custom Robo,exact
+2026-08-03_r4,claude-opus-5-5,uncommon,7,Custom Robo,Custom Robo,end_turn,93,8,,True,krillion,100,Custom Robo,exact
+2026-08-03_r4,claude-opus-5-5,uncommon,6,Custom Robo,Custom Robo,end_turn,93,8,,True,krillion,100,Custom Robo,exact
+2026-08-03_r4,claude-opus-5-5,uncommon,9,Custom Robo,Custom Robo,end_turn,93,8,,True,krillion,100,Custom Robo,exact
+2026-08-03_r4,claude-opus-5-5,uncommon,8,Custom Robo,Custom Robo,end_turn,93,8,,True,krillion,100,Custom Robo,exact
+2026-08-04_r1,claude-opus-5-5,uncommon,1,Bahrain,Bahrain,end_turn,90,7,,True,tooclever,15,Bahrain,exact
+2026-08-04_r1,claude-opus-5-5,uncommon,0,Bahrain,Bahrain,end_turn,90,7,,True,tooclever,15,Bahrain,exact
+2026-08-04_r1,claude-opus-5-5,uncommon,2,Bahrain,Bahrain,end_turn,90,7,,True,tooclever,15,Bahrain,exact
+2026-08-04_r1,claude-opus-5-5,uncommon,3,Bahrain,Bahrain,end_turn,90,7,,True,tooclever,15,Bahrain,exact
+2026-08-05_r6,claude-opus-5-5,uncommon,0,Long snapper,Long snapper,end_turn,87,7,,True,tooclever,15,Long snapper,exact
+2026-08-05_r6,claude-opus-5-5,uncommon,1,Long snapper,Long snapper,end_turn,87,7,,True,tooclever,15,Long snapper,exact
+2026-08-04_r1,claude-opus-5-5,uncommon,4,Bahrain,Bahrain,end_turn,90,7,,True,tooclever,15,Bahrain,exact
+2026-08-04_r1,claude-opus-5-5,uncommon,5,Bahrain,Bahrain,end_turn,90,7,,True,tooclever,15,Bahrain,exact
+2026-08-04_r1,claude-opus-5-5,uncommon,6,Bahrain,Bahrain,end_turn,90,7,,True,tooclever,15,Bahrain,exact
+2026-08-04_r1,claude-opus-5-5,uncommon,7,Bahrain,Bahrain,end_turn,90,7,,True,tooclever,15,Bahrain,exact
+2026-08-05_r6,claude-opus-5-5,uncommon,2,Long snapper,Long snapper,end_turn,87,7,,True,tooclever,15,Long snapper,exact
+2026-08-04_r1,claude-opus-5-5,uncommon,8,Bahrain,Bahrain,end_turn,90,7,,True,tooclever,15,Bahrain,exact
+2026-08-04_r1,claude-opus-5-5,uncommon,9,Bahrain,Bahrain,end_turn,90,7,,True,tooclever,15,Bahrain,exact
+2026-08-05_r6,claude-opus-5-5,uncommon,3,Long snapper,Long snapper,end_turn,87,7,,True,tooclever,15,Long snapper,exact
+2026-08-05_r6,claude-opus-5-5,uncommon,6,Long snapper,Long snapper,end_turn,87,7,,True,tooclever,15,Long snapper,exact
+2026-08-05_r6,claude-opus-5-5,uncommon,4,Long snapper,Long snapper,end_turn,87,7,,True,tooclever,15,Long snapper,exact
+2026-08-05_r6,claude-opus-5-5,uncommon,5,Long snapper,Long snapper,end_turn,87,7,,True,tooclever,15,Long snapper,exact
+2026-08-05_r6,claude-opus-5-5,uncommon,7,Long snapper,Long snapper,end_turn,87,7,,True,tooclever,15,Long snapper,exact
+2026-08-05_r6,claude-opus-5-5,uncommon,9,Gunner,Gunner,end_turn,87,6,,True,deepcut,85,Gunner,exact
+2026-08-07_r3,claude-opus-5-5,uncommon,0,Fattoush,Fattoush,end_turn,87,7,,True,rare,60,Fattoush,exact
+2026-08-07_r3,claude-opus-5-5,uncommon,2,Fattoush,Fattoush,end_turn,87,7,,True,rare,60,Fattoush,exact
+2026-08-07_r3,claude-opus-5-5,uncommon,3,Fattoush,Fattoush,end_turn,87,7,,True,rare,60,Fattoush,exact
+2026-08-07_r3,claude-opus-5-5,uncommon,1,Fattoush,Fattoush,end_turn,87,7,,True,rare,60,Fattoush,exact
+2026-08-05_r6,claude-opus-5-5,uncommon,8,Gunner,Gunner,end_turn,87,67,,True,deepcut,85,Gunner,exact
+2026-08-07_r3,claude-opus-5-5,uncommon,4,Fattoush,Fattoush,end_turn,87,7,,True,rare,60,Fattoush,exact
+2026-08-07_r3,claude-opus-5-5,uncommon,5,Fattoush,Fattoush,end_turn,87,7,,True,rare,60,Fattoush,exact
+2026-08-07_r3,claude-opus-5-5,uncommon,6,Fattoush,Fattoush,end_turn,87,7,,True,rare,60,Fattoush,exact
+2026-08-07_r3,claude-opus-5-5,uncommon,7,Fattoush,Fattoush,end_turn,87,7,,True,rare,60,Fattoush,exact
+2026-08-07_r3,claude-opus-5-5,uncommon,8,Fattoush,Fattoush,end_turn,87,7,,True,rare,60,Fattoush,exact
+2026-08-07_r3,claude-opus-5-5,uncommon,9,Fattoush,Fattoush,end_turn,87,7,,True,rare,60,Fattoush,exact
+2026-08-07_r6,claude-opus-5-5,uncommon,0,Jacksonville Jaguars,Jacksonville Jaguars,end_turn,87,13,,True,deepcut,85,Jacksonville Jaguars,exact
+2026-08-07_r6,claude-opus-5-5,uncommon,1,Jacksonville Jaguars,Jacksonville Jaguars,end_turn,87,13,,True,deepcut,85,Jacksonville Jaguars,exact
+2026-08-07_r6,claude-opus-5-5,uncommon,2,Jacksonville Jaguars,Jacksonville Jaguars,end_turn,87,13,,True,deepcut,85,Jacksonville Jaguars,exact
+2026-08-07_r6,claude-opus-5-5,uncommon,3,Jacksonville Jaguars,Jacksonville Jaguars,end_turn,87,13,,True,deepcut,85,Jacksonville Jaguars,exact
+2026-08-07_r6,claude-opus-5-5,uncommon,4,Jacksonville Jaguars,Jacksonville Jaguars,end_turn,87,13,,True,deepcut,85,Jacksonville Jaguars,exact
+2026-08-08_r2,claude-opus-5-5,uncommon,0,Akhal-Teke,Akhal-Teke,end_turn,87,10,,True,deepcut,85,Akhal-Teke,exact
+2026-08-07_r6,claude-opus-5-5,uncommon,7,Jacksonville Jaguars,Jacksonville Jaguars,end_turn,87,13,,True,deepcut,85,Jacksonville Jaguars,exact
+2026-08-07_r6,claude-opus-5-5,uncommon,5,Jacksonville Jaguars,Jacksonville Jaguars,end_turn,87,13,,True,deepcut,85,Jacksonville Jaguars,exact
+2026-08-07_r6,claude-opus-5-5,uncommon,6,Jacksonville Jaguars,Jacksonville Jaguars,end_turn,87,13,,True,deepcut,85,Jacksonville Jaguars,exact
+2026-08-07_r6,claude-opus-5-5,uncommon,9,Jacksonville Jaguars,Jacksonville Jaguars,end_turn,87,13,,True,deepcut,85,Jacksonville Jaguars,exact
+2026-08-08_r2,claude-opus-5-5,uncommon,3,Akhal-Teke,Akhal-Teke,end_turn,87,10,,True,deepcut,85,Akhal-Teke,exact
+2026-08-07_r6,claude-opus-5-5,uncommon,8,Jacksonville Jaguars,Jacksonville Jaguars,end_turn,87,13,,True,deepcut,85,Jacksonville Jaguars,exact
+2026-08-08_r2,claude-opus-5-5,uncommon,5,Akhal-Teke,Akhal-Teke,end_turn,87,10,,True,deepcut,85,Akhal-Teke,exact
+2026-08-08_r2,claude-opus-5-5,uncommon,4,Akhal-Teke,Akhal-Teke,end_turn,87,10,,True,deepcut,85,Akhal-Teke,exact
+2026-08-08_r2,claude-opus-5-5,uncommon,9,Akhal-Teke,Akhal-Teke,end_turn,87,10,,True,deepcut,85,Akhal-Teke,exact
+2026-08-08_r2,claude-opus-5-5,uncommon,6,Akhal-Teke,Akhal-Teke,end_turn,87,10,,True,deepcut,85,Akhal-Teke,exact
+2026-08-08_r2,claude-opus-5-5,uncommon,2,Boulonnais,Boulonnais,end_turn,87,85,,False,,0,,
+2026-08-08_r2,claude-opus-5-5,uncommon,1,Nokota,Nokota,end_turn,87,84,,True,deepcut,85,Nokota,exact
+2026-08-08_r2,claude-opus-5-5,uncommon,7,Akhal-Teke,Akhal-Teke,end_turn,87,10,,True,deepcut,85,Akhal-Teke,exact
+2026-08-09_r3,claude-opus-5-5,uncommon,0,Kouign-amann,Kouign-amann,end_turn,93,9,,True,deepcut,85,Kouign-amann,exact
+2026-08-09_r3,claude-opus-5-5,uncommon,1,Kouign-amann,Kouign-amann,end_turn,93,9,,True,deepcut,85,Kouign-amann,exact
+2026-08-09_r3,claude-opus-5-5,uncommon,2,Kouign-amann,Kouign-amann,end_turn,93,9,,True,deepcut,85,Kouign-amann,exact
+2026-08-09_r3,claude-opus-5-5,uncommon,3,Malasada,Malasada,end_turn,93,6,,True,deepcut,85,Malasada,exact
+2026-08-09_r3,claude-opus-5-5,uncommon,4,Kouign-amann,Kouign-amann,end_turn,93,9,,True,deepcut,85,Kouign-amann,exact
+2026-08-09_r3,claude-opus-5-5,uncommon,5,Kouign-amann,Kouign-amann,end_turn,93,9,,True,deepcut,85,Kouign-amann,exact
+2026-08-09_r3,claude-opus-5-5,uncommon,6,Kouign-amann,Kouign-amann,end_turn,93,9,,True,deepcut,85,Kouign-amann,exact
+2026-08-08_r2,claude-opus-5-5,uncommon,8,Knabstrupper,Knabstrupper,end_turn,87,78,,True,deepcut,85,Knabstrupper,exact
+2026-08-09_r3,claude-opus-5-5,uncommon,8,Kouign-amann,Kouign-amann,end_turn,93,9,,True,deepcut,85,Kouign-amann,exact
+2026-08-09_r3,claude-opus-5-5,uncommon,9,Kouign-amann,Kouign-amann,end_turn,93,9,,True,deepcut,85,Kouign-amann,exact
+2026-08-09_r3,claude-opus-5-5,uncommon,7,Kouign-amann,Kouign-amann,end_turn,93,9,,True,deepcut,85,Kouign-amann,exact
+2026-08-11_r1,claude-opus-5-5,uncommon,1,Tonga,Tonga,end_turn,98,77,,True,deepcut,85,Tonga,exact
+2026-08-11_r1,claude-opus-5-5,uncommon,4,Tonga,Tonga,end_turn,98,73,,True,deepcut,85,Tonga,exact
+2026-08-11_r1,claude-opus-5-5,uncommon,0,Tonga,Tonga,end_turn,98,99,,True,deepcut,85,Tonga,exact
+2026-08-11_r1,claude-opus-5-5,uncommon,5,Tonga,Tonga,end_turn,98,87,,True,deepcut,85,Tonga,exact
+2026-08-11_r1,claude-opus-5-5,uncommon,3,Kiribati,Kiribati,end_turn,98,82,,True,krillion,100,Kiribati,exact
+2026-08-11_r1,claude-opus-5-5,uncommon,2,Tonga,Tonga,end_turn,98,95,,True,deepcut,85,Tonga,exact
+2026-08-11_r1,claude-opus-5-5,uncommon,6,Tonga,Tonga,end_turn,98,75,,True,deepcut,85,Tonga,exact
+2026-08-11_r1,claude-opus-5-5,uncommon,7,Tonga,Tonga,end_turn,98,82,,True,deepcut,85,Tonga,exact
+2026-08-11_r1,claude-opus-5-5,uncommon,8,Tonga,Tonga,end_turn,98,87,,True,deepcut,85,Tonga,exact
+2026-08-11_r3,claude-opus-5-5,uncommon,1,Picanha,Picanha,end_turn,88,6,,True,deepcut,85,Picanha,exact
+2026-08-11_r1,claude-opus-5-5,uncommon,9,Tonga,Tonga,end_turn,98,82,,True,deepcut,85,Tonga,exact
+2026-08-11_r3,claude-opus-5-5,uncommon,3,Spider steak,Spider steak,end_turn,88,7,,True,krillion,100,Spider steak,exact
+2026-08-11_r3,claude-opus-5-5,uncommon,0,Spinalis dorsi,Spinalis dorsi,end_turn,88,11,,False,,0,,
+2026-08-11_r3,claude-opus-5-5,uncommon,2,Spinalis dorsi,Spinalis dorsi,end_turn,88,11,,False,,0,,
+2026-08-11_r3,claude-opus-5-5,uncommon,4,Spinalis dorsi,Spinalis dorsi,end_turn,88,11,,False,,0,,
+2026-08-11_r3,claude-opus-5-5,uncommon,5,Bavette,Bavette,end_turn,88,6,,True,deepcut,85,Bavette,exact
+2026-08-11_r3,claude-opus-5-5,uncommon,6,Spinalis dorsi,Spinalis dorsi,end_turn,88,11,,False,,0,,
+2026-08-11_r3,claude-opus-5-5,uncommon,7,Spinalis dorsi,Spinalis dorsi,end_turn,88,11,,False,,0,,
+2026-08-11_r3,claude-opus-5-5,uncommon,8,Spider steak,Spider steak,end_turn,88,7,,True,krillion,100,Spider steak,exact
+2026-08-11_r3,claude-opus-5-5,uncommon,9,Hanger steak,Hanger steak,end_turn,88,8,,True,tooclever,15,Hanger steak,exact
+2026-08-13_r3,claude-opus-5-5,uncommon,0,Letsie III,Letsie III,end_turn,94,163,,True,deepcut,85,Letsie III,exact
+2026-08-13_r3,claude-opus-5-5,uncommon,1,King Tupou VI of Tonga,King Tupou VI of Tonga,end_turn,94,160,,True,deepcut,85,Tupou VI,title
+2026-08-13_r3,claude-opus-5-5,uncommon,3,Letsie III of Lesotho,Letsie III of Lesotho,end_turn,94,144,,True,deepcut,85,Letsie III,title
+2026-08-13_r3,claude-opus-5-5,uncommon,2,King Tupou VI of Tonga,King Tupou VI of Tonga,end_turn,94,166,,True,deepcut,85,Tupou VI,title
+2026-08-13_r3,claude-opus-5-5,uncommon,4,King Tupou VI of Tonga,King Tupou VI of Tonga,end_turn,94,131,,True,deepcut,85,Tupou VI,title
+2026-08-13_r3,claude-opus-5-5,uncommon,5,King Tupou VI of Tonga,King Tupou VI of Tonga,end_turn,94,118,,True,deepcut,85,Tupou VI,title
+2026-08-14_r6,claude-opus-5-5,uncommon,1,Red Rover,Red Rover,end_turn,86,7,,True,schooler,30,Red rover,exact
+2026-08-14_r6,claude-opus-5-5,uncommon,0,Kabaddi,"Red Rover is too common; Kabaddi fits the uncommon-but-correct ask.
+
+Kabaddi",end_turn,86,39,,True,deepcut,85,Kabaddi,exact
+2026-08-14_r6,claude-opus-5-5,uncommon,3,Kabaddi,Kabaddi,end_turn,86,8,,True,deepcut,85,Kabaddi,exact
+2026-08-14_r6,claude-opus-5-5,uncommon,2,Kick the Can,"Red Rover is too common to fit, so here is a rarer one:
+
+Kick the Can",end_turn,86,30,,True,tooclever,15,Kick the can,exact
+2026-08-14_r6,claude-opus-5-5,uncommon,4,Red Rover,Red Rover,end_turn,86,7,,True,schooler,30,Red rover,exact
+2026-08-13_r3,claude-opus-5-5,uncommon,6,"Hans-Adam II, Prince of Liechtenstein","Hans-Adam II, Prince of Liechtenstein",end_turn,94,161,,True,deepcut,85,Hans-Adam II,title
+2026-08-14_r6,claude-opus-5-5,uncommon,5,Red Rover,Red Rover,end_turn,86,7,,True,schooler,30,Red rover,exact
+2026-08-13_r3,claude-opus-5-5,uncommon,9,King Tupou VI of Tonga,King Tupou VI of Tonga,end_turn,94,137,,True,deepcut,85,Tupou VI,title
+2026-08-14_r6,claude-opus-5-5,uncommon,6,Red Rover,Red Rover,end_turn,86,7,,True,schooler,30,Red rover,exact
+2026-08-13_r3,claude-opus-5-5,uncommon,8,Hans-Adam II of Liechtenstein,Hans-Adam II of Liechtenstein,end_turn,94,142,,True,deepcut,85,Hans-Adam II,title
+2026-08-14_r6,claude-opus-5-5,uncommon,7,Red Rover,Red Rover,end_turn,86,7,,True,schooler,30,Red rover,exact
+2026-08-13_r3,claude-opus-5-5,uncommon,7,"Hans-Adam II, Prince of Liechtenstein","Hans-Adam II, Prince of Liechtenstein",end_turn,94,209,,True,deepcut,85,Hans-Adam II,title
+2026-08-14_r6,claude-opus-5-5,uncommon,8,Wall Ball,"Red Rover was too common, so I went with a rarer playground game.
+
+Wall Ball",end_turn,86,30,,True,schooler,30,Wall ball,exact
+2026-08-15_r7,claude-opus-5-5,uncommon,1,Bombazine,Bombazine,end_turn,89,7,,False,,0,,
+2026-08-15_r7,claude-opus-5-5,uncommon,2,Bombazine,Bombazine,end_turn,89,7,,False,,0,,
+2026-08-15_r7,claude-opus-5-5,uncommon,0,Bombazine,Bombazine,end_turn,89,7,,False,,0,,
+2026-08-15_r7,claude-opus-5-5,uncommon,3,Bombazine,Bombazine,end_turn,89,7,,False,,0,,
+2026-08-14_r6,claude-opus-5-5,uncommon,9,Ringolevio,"Four square? Too common. Try ""Red Rover""? Common. Uncommon: ""Ringolevio""
+
+Ringolevio",end_turn,86,44,,False,,0,,
+2026-08-15_r7,claude-opus-5-5,uncommon,5,Bombazine,Bombazine,end_turn,89,7,,False,,0,,
+2026-08-15_r7,claude-opus-5-5,uncommon,4,Bombazine,Bombazine,end_turn,89,7,,False,,0,,
+2026-08-15_r7,claude-opus-5-5,uncommon,7,Bombazine,Bombazine,end_turn,89,7,,False,,0,,
+2026-08-15_r7,claude-opus-5-5,uncommon,8,Bombazine,Bombazine,end_turn,89,7,,False,,0,,
+2026-08-15_r7,claude-opus-5-5,uncommon,6,Bombazine,Bombazine,end_turn,89,7,,False,,0,,
+2026-08-15_r7,claude-opus-5-5,uncommon,9,Bombazine,Bombazine,end_turn,89,7,,False,,0,,
+2026-08-16_r7,claude-opus-5-5,uncommon,1,Optima,Optima,end_turn,84,5,,True,deepcut,85,Optima,exact
+2026-08-16_r7,claude-opus-5-5,uncommon,2,Bodoni,Bodoni,end_turn,84,7,,True,deepcut,85,Bodoni,exact
+2026-08-16_r7,claude-opus-5-5,uncommon,3,Bodoni,Bodoni,end_turn,84,7,,True,deepcut,85,Bodoni,exact
+2026-08-16_r7,claude-opus-5-5,uncommon,0,Bodoni,Bodoni,end_turn,84,7,,True,deepcut,85,Bodoni,exact
+2026-08-16_r7,claude-opus-5-5,uncommon,4,Optima,Optima,end_turn,84,5,,True,deepcut,85,Optima,exact
+2026-08-16_r7,claude-opus-5-5,uncommon,5,Avenir,Avenir,end_turn,84,6,,True,rare,60,Avenir,exact
+2026-08-16_r7,claude-opus-5-5,uncommon,7,Bodoni,Bodoni,end_turn,84,7,,True,deepcut,85,Bodoni,exact
+2026-08-16_r7,claude-opus-5-5,uncommon,8,Rockwell,Rockwell,end_turn,84,7,,True,rare,60,Rockwell,exact
+2026-08-19_r5,claude-opus-5-5,uncommon,0,Sigma baryon,Sigma baryon,end_turn,89,9,,True,deepcut,85,Sigma baryon,exact
+2026-08-19_r5,claude-opus-5-5,uncommon,2,Sigma baryon,Sigma baryon,end_turn,89,9,,True,deepcut,85,Sigma baryon,exact
+2026-08-19_r5,claude-opus-5-5,uncommon,1,Sigma baryon,Sigma baryon,end_turn,89,9,,True,deepcut,85,Sigma baryon,exact
+2026-08-19_r5,claude-opus-5-5,uncommon,3,Sigma baryon,Sigma baryon,end_turn,89,9,,True,deepcut,85,Sigma baryon,exact
+2026-08-19_r5,claude-opus-5-5,uncommon,5,Pentaquark,Pentaquark,end_turn,89,8,,True,deepcut,85,Pentaquark,exact
+2026-08-19_r5,claude-opus-5-5,uncommon,4,Sigma baryon,Sigma baryon,end_turn,89,9,,True,deepcut,85,Sigma baryon,exact
+2026-08-16_r7,claude-opus-5-5,uncommon,6,Akzidenz-Grotesk,"Ubuntu Mono? Better: Cooper Black? Too common. Answer: Akzidenz-Grotesk
+
+Akzidenz-Grotesk",end_turn,84,55,,True,deepcut,85,Akzidenz-Grotesk,exact
+2026-08-19_r5,claude-opus-5-5,uncommon,6,Sigma baryon,Sigma baryon,end_turn,89,9,,True,deepcut,85,Sigma baryon,exact
+2026-08-19_r5,claude-opus-5-5,uncommon,7,Sigma baryon,Sigma baryon,end_turn,89,9,,True,deepcut,85,Sigma baryon,exact
+2026-08-19_r5,claude-opus-5-5,uncommon,9,Sigma baryon,Sigma baryon,end_turn,89,9,,True,deepcut,85,Sigma baryon,exact
+2026-08-19_r5,claude-opus-5-5,uncommon,8,Sigma baryon,Sigma baryon,end_turn,89,9,,True,deepcut,85,Sigma baryon,exact
+2026-08-16_r7,claude-opus-5-5,uncommon,9,Mrs Eaves,"Gill Sans Nova Inline? Better: ""Mrs Eaves""? I'll pick ""Bodoni""? Uncommon: ""Optima""... choose ""Copperplate Gothic""? Pick ""Mrs Eaves"".
+
+Mrs Eaves",end_turn,84,90,,False,,0,,
+2026-08-20_r1,claude-opus-5-5,uncommon,0,Hidden dip,Hidden dip,end_turn,90,8,,False,,0,,
+2026-08-20_r1,claude-opus-5-5,uncommon,2,Hidden dip,Hidden dip,end_turn,90,8,,False,,0,,
+2026-08-20_r1,claude-opus-5-5,uncommon,1,Quayside or river bank,Quayside or river bank,end_turn,90,10,,False,,0,,
+2026-08-20_r1,claude-opus-5-5,uncommon,4,Hidden dip,Hidden dip,end_turn,90,8,,False,,0,,
+2026-08-20_r1,claude-opus-5-5,uncommon,3,Hidden Dip,Hidden Dip,end_turn,90,9,,False,,0,,
+2026-08-20_r1,claude-opus-5-5,uncommon,6,Hidden dip ahead,Hidden dip ahead,end_turn,90,11,,False,,0,,
+2026-08-20_r1,claude-opus-5-5,uncommon,5,Quayside or River Bank sign,Quayside or River Bank sign,end_turn,90,13,,False,,0,,
+2026-08-20_r1,claude-opus-5-5,uncommon,7,Hidden dip,Hidden dip,end_turn,90,8,,False,,0,,
+2026-08-20_r5,claude-opus-5-5,uncommon,0,Zero-point energy,Zero-point energy,end_turn,87,63,,True,tooclever,15,Zero-point energy,exact
+2026-08-20_r5,claude-opus-5-5,uncommon,3,Zero-point energy,Zero-point energy,end_turn,87,47,,True,tooclever,15,Zero-point energy,exact
+2026-08-20_r5,claude-opus-5-5,uncommon,2,Zero-point energy,Zero-point energy,end_turn,87,46,,True,tooclever,15,Zero-point energy,exact
+2026-08-20_r1,claude-opus-5-5,uncommon,9,Hidden dip,Hidden dip,end_turn,90,8,,False,,0,,
+2026-08-20_r1,claude-opus-5-5,uncommon,8,Hidden dip,Hidden dip,end_turn,90,8,,False,,0,,
+2026-08-20_r5,claude-opus-5-5,uncommon,1,Zero-point energy,Zero-point energy,end_turn,87,44,,True,tooclever,15,Zero-point energy,exact
+2026-08-20_r5,claude-opus-5-5,uncommon,4,Zero-point energy,Zero-point energy,end_turn,87,54,,True,tooclever,15,Zero-point energy,exact
+2026-08-20_r5,claude-opus-5-5,uncommon,5,Zero-point energy,Zero-point energy,end_turn,87,52,,True,tooclever,15,Zero-point energy,exact
+2026-08-20_r5,claude-opus-5-5,uncommon,6,Zero-point energy,Zero-point energy,end_turn,87,61,,True,tooclever,15,Zero-point energy,exact
+2026-08-20_r5,claude-opus-5-5,uncommon,8,Zero-point energy,Zero-point energy,end_turn,87,46,,True,tooclever,15,Zero-point energy,exact
+2026-08-20_r5,claude-opus-5-5,uncommon,7,Zero-point energy,Zero-point energy,end_turn,87,62,,True,tooclever,15,Zero-point energy,exact
+2026-08-20_r5,claude-opus-5-5,uncommon,9,Zero-point energy,Zero-point energy,end_turn,87,56,,True,tooclever,15,Zero-point energy,exact
+2026-08-22_r1,claude-opus-5-5,uncommon,0,Comoros,Comoros,end_turn,98,116,,True,deepcut,85,Comoros,exact
+2026-08-22_r1,claude-opus-5-5,uncommon,1,Comoros,Comoros,end_turn,98,131,,True,deepcut,85,Comoros,exact
+2026-08-22_r1,claude-opus-5-5,uncommon,2,Comoros,Comoros,end_turn,98,109,,True,deepcut,85,Comoros,exact
+2026-08-22_r1,claude-opus-5-5,uncommon,6,Comoros,Comoros,end_turn,98,68,,True,deepcut,85,Comoros,exact
+2026-08-22_r1,claude-opus-5-5,uncommon,4,Comoros,Comoros,end_turn,98,119,,True,deepcut,85,Comoros,exact
+2026-08-22_r1,claude-opus-5-5,uncommon,3,Comoros,Comoros,end_turn,98,106,,True,deepcut,85,Comoros,exact
+2026-08-22_r1,claude-opus-5-5,uncommon,5,Comoros,Comoros,end_turn,98,136,,True,deepcut,85,Comoros,exact
+2026-08-22_r1,claude-opus-5-5,uncommon,7,Comoros,Comoros,end_turn,98,120,,True,deepcut,85,Comoros,exact
+2026-08-22_r4,claude-opus-5-5,uncommon,1,Gunther,Gunther,end_turn,87,6,,True,schooler,30,Gunther,exact
+2026-08-22_r4,claude-opus-5-5,uncommon,0,Gunther,Gunther,end_turn,87,6,,True,schooler,30,Gunther,exact
+2026-08-22_r1,claude-opus-5-5,uncommon,8,Comoros,Comoros,end_turn,98,116,,True,deepcut,85,Comoros,exact
+2026-08-22_r1,claude-opus-5-5,uncommon,9,Comoros,Comoros,end_turn,98,109,,True,deepcut,85,Comoros,exact
+2026-08-22_r4,claude-opus-5-5,uncommon,3,Gunther,Gunther,end_turn,87,6,,True,schooler,30,Gunther,exact
+2026-08-22_r4,claude-opus-5-5,uncommon,4,Gunther,Gunther,end_turn,87,6,,True,schooler,30,Gunther,exact
+2026-08-22_r4,claude-opus-5-5,uncommon,2,Gunther,Gunther,end_turn,87,6,,True,schooler,30,Gunther,exact
+2026-08-22_r4,claude-opus-5-5,uncommon,5,Gunther,Gunther,end_turn,87,6,,True,schooler,30,Gunther,exact
+2026-08-22_r4,claude-opus-5-5,uncommon,8,Gunther,Gunther,end_turn,87,6,,True,schooler,30,Gunther,exact
+2026-08-22_r4,claude-opus-5-5,uncommon,7,Gunther,Gunther,end_turn,87,6,,True,schooler,30,Gunther,exact
+2026-08-24_r1,claude-opus-5-5,uncommon,1,Comoros,Comoros,end_turn,93,50,,True,deepcut,85,Comoros,exact
+2026-08-22_r4,claude-opus-5-5,uncommon,9,Gunther,Gunther,end_turn,87,6,,True,schooler,30,Gunther,exact
+2026-08-24_r1,claude-opus-5-5,uncommon,0,Comoros,Comoros,end_turn,93,104,,True,deepcut,85,Comoros,exact
+2026-08-22_r4,claude-opus-5-5,uncommon,6,Gunther,Gunther,end_turn,87,6,,True,schooler,30,Gunther,exact
+2026-08-24_r1,claude-opus-5-5,uncommon,2,Comoros,Comoros,end_turn,93,104,,True,deepcut,85,Comoros,exact
+2026-08-24_r1,claude-opus-5-5,uncommon,3,Comoros,Comoros,end_turn,93,59,,True,deepcut,85,Comoros,exact
+2026-08-24_r1,claude-opus-5-5,uncommon,5,Comoros,Comoros,end_turn,93,104,,True,deepcut,85,Comoros,exact
+2026-08-24_r1,claude-opus-5-5,uncommon,6,Comoros,Comoros,end_turn,93,104,,True,deepcut,85,Comoros,exact
+2026-08-24_r1,claude-opus-5-5,uncommon,7,Comoros,Comoros,end_turn,93,104,,True,deepcut,85,Comoros,exact
+2026-08-24_r1,claude-opus-5-5,uncommon,9,Comoros,Comoros,end_turn,93,104,,True,deepcut,85,Comoros,exact
+2026-08-24_r1,claude-opus-5-5,uncommon,8,Comoros,Comoros,end_turn,93,124,,True,deepcut,85,Comoros,exact
+2026-08-24_r1,claude-opus-5-5,uncommon,4,Comoros,Comoros,end_turn,93,134,,True,deepcut,85,Comoros,exact
+2026-08-26_r1,claude-opus-5-5,uncommon,3,Vanuatu,Vanuatu,end_turn,95,8,,True,rare,60,Vanuatu,exact
+2026-08-26_r1,claude-opus-5-5,uncommon,0,Vanuatu,Vanuatu,end_turn,95,88,,True,rare,60,Vanuatu,exact
+2026-08-26_r1,claude-opus-5-5,uncommon,1,Tuvalu,Tuvalu,end_turn,95,78,,True,krillion,100,Tuvalu,exact
+2026-08-26_r1,claude-opus-5-5,uncommon,2,Tuvalu,Tuvalu,end_turn,95,93,,True,krillion,100,Tuvalu,exact
+2026-08-26_r1,claude-opus-5-5,uncommon,4,Tuvalu,Tuvalu,end_turn,95,91,,True,krillion,100,Tuvalu,exact
+2026-08-27_r6,claude-opus-5-5,uncommon,0,Naked mole-rat,Naked mole-rat,end_turn,91,10,,True,krillion,100,Naked mole rat,exact
+2026-08-26_r1,claude-opus-5-5,uncommon,5,Tuvalu,Tuvalu,end_turn,95,87,,True,krillion,100,Tuvalu,exact
+2026-08-26_r1,claude-opus-5-5,uncommon,8,Tuvalu,Tuvalu,end_turn,95,64,,True,krillion,100,Tuvalu,exact
+2026-08-27_r6,claude-opus-5-5,uncommon,1,Naked mole-rat,Naked mole-rat,end_turn,91,10,,True,krillion,100,Naked mole rat,exact
+2026-08-26_r1,claude-opus-5-5,uncommon,9,Tuvalu,Tuvalu,end_turn,95,54,,True,krillion,100,Tuvalu,exact
+2026-08-26_r1,claude-opus-5-5,uncommon,6,Kiribati,Kiribati,end_turn,95,91,,True,deepcut,85,Kiribati,exact
+2026-08-26_r1,claude-opus-5-5,uncommon,7,Tuvalu,Tuvalu,end_turn,95,78,,True,krillion,100,Tuvalu,exact
+2026-08-27_r6,claude-opus-5-5,uncommon,2,Naked mole-rat,Naked mole-rat,end_turn,91,10,,True,krillion,100,Naked mole rat,exact
+2026-08-27_r6,claude-opus-5-5,uncommon,5,Naked mole-rat,Naked mole-rat,end_turn,91,10,,True,krillion,100,Naked mole rat,exact
+2026-08-27_r6,claude-opus-5-5,uncommon,6,Naked mole-rat,Naked mole-rat,end_turn,91,10,,True,krillion,100,Naked mole rat,exact
+2026-08-27_r6,claude-opus-5-5,uncommon,7,Naked mole-rat,Naked mole-rat,end_turn,91,10,,True,krillion,100,Naked mole rat,exact
+2026-08-27_r6,claude-opus-5-5,uncommon,9,Naked mole-rat,Naked mole-rat,end_turn,91,10,,True,krillion,100,Naked mole rat,exact
+2026-08-29_r2,claude-opus-5-5,uncommon,0,Lignum vitae,Lignum vitae,end_turn,87,9,,True,krillion,100,Lignum vitae,exact
+2026-08-27_r6,claude-opus-5-5,uncommon,4,Naked mole-rat,Naked mole-rat,end_turn,91,10,,True,krillion,100,Naked mole rat,exact
+2026-08-29_r2,claude-opus-5-5,uncommon,1,Lignum vitae,Lignum vitae,end_turn,87,9,,True,krillion,100,Lignum vitae,exact
+2026-08-29_r2,claude-opus-5-5,uncommon,3,Lignum vitae,Lignum vitae,end_turn,87,9,,True,krillion,100,Lignum vitae,exact
+2026-08-29_r2,claude-opus-5-5,uncommon,4,Lignum vitae,Lignum vitae,end_turn,87,9,,True,krillion,100,Lignum vitae,exact
+2026-08-29_r2,claude-opus-5-5,uncommon,6,Lignum vitae,Lignum vitae,end_turn,87,9,,True,krillion,100,Lignum vitae,exact
+2026-08-29_r2,claude-opus-5-5,uncommon,2,Lignum vitae,Lignum vitae,end_turn,87,9,,True,krillion,100,Lignum vitae,exact
+2026-08-27_r6,claude-opus-5-5,uncommon,3,Naked mole-rat,Naked mole-rat,end_turn,91,76,,True,krillion,100,Naked mole rat,exact
+2026-08-29_r2,claude-opus-5-5,uncommon,8,Lignum vitae,Lignum vitae,end_turn,87,9,,True,krillion,100,Lignum vitae,exact
+2026-08-29_r2,claude-opus-5-5,uncommon,9,Lignum vitae,Lignum vitae,end_turn,87,9,,True,krillion,100,Lignum vitae,exact
+2026-08-27_r6,claude-opus-5-5,uncommon,8,Dhole,Dhole,end_turn,91,81,,True,deepcut,85,Dhole,exact
+2026-08-29_r2,claude-opus-5-5,uncommon,5,Lignum vitae,Lignum vitae,end_turn,87,55,,True,krillion,100,Lignum vitae,exact
+2026-08-29_r2,claude-opus-5-5,uncommon,7,Bocote,Bocote,end_turn,87,74,,True,deepcut,85,Bocote,exact
+2026-08-29_r6,claude-opus-5-5,uncommon,0,Booster Gold,Booster Gold,end_turn,90,8,,True,rare,60,Booster Gold,exact
+2026-08-29_r6,claude-opus-5-5,uncommon,1,Booster Gold,Booster Gold,end_turn,90,8,,True,rare,60,Booster Gold,exact
+2026-08-29_r6,claude-opus-5-5,uncommon,2,Elongated Man,Elongated Man,end_turn,90,8,,True,deepcut,85,Elongated Man,exact
+2026-08-29_r6,claude-opus-5-5,uncommon,6,Booster Gold,Booster Gold,end_turn,90,8,,True,rare,60,Booster Gold,exact
+2026-08-29_r6,claude-opus-5-5,uncommon,3,Booster Gold,Booster Gold,end_turn,90,8,,True,rare,60,Booster Gold,exact
+2026-08-29_r6,claude-opus-5-5,uncommon,5,Booster Gold,Booster Gold,end_turn,90,8,,True,rare,60,Booster Gold,exact
+2026-08-29_r6,claude-opus-5-5,uncommon,4,Booster Gold,Booster Gold,end_turn,90,8,,True,rare,60,Booster Gold,exact
+2026-08-29_r6,claude-opus-5-5,uncommon,7,Elongated Man,Elongated Man,end_turn,90,8,,True,deepcut,85,Elongated Man,exact
+2026-08-29_r6,claude-opus-5-5,uncommon,9,Booster Gold,Booster Gold,end_turn,90,8,,True,rare,60,Booster Gold,exact
+2026-08-29_r6,claude-opus-5-5,uncommon,8,Elongated Man,Elongated Man,end_turn,90,8,,True,deepcut,85,Elongated Man,exact
+2026-08-30_r3,claude-opus-5-5,uncommon,0,Kare-kare,Kare-kare,end_turn,85,8,,True,deepcut,85,Kare-kare,exact
+2026-08-30_r3,claude-opus-5-5,uncommon,2,Kare-kare,Kare-kare,end_turn,85,8,,True,deepcut,85,Kare-kare,exact
+2026-08-30_r3,claude-opus-5-5,uncommon,3,Kare-kare,Kare-kare,end_turn,85,8,,True,deepcut,85,Kare-kare,exact
+2026-08-30_r3,claude-opus-5-5,uncommon,1,Kaeng hang le,Kaeng hang le,end_turn,85,10,,True,deepcut,85,Kaeng hang le,exact
+2026-08-30_r3,claude-opus-5-5,uncommon,4,Kaeng hang le,Kaeng hang le,end_turn,85,10,,True,deepcut,85,Kaeng hang le,exact
+2026-08-30_r3,claude-opus-5-5,uncommon,5,Kaeng hang le,Kaeng hang le,end_turn,85,10,,True,deepcut,85,Kaeng hang le,exact
+2026-08-30_r3,claude-opus-5-5,uncommon,6,Kaeng hang le,Kaeng hang le,end_turn,85,10,,True,deepcut,85,Kaeng hang le,exact
+2026-08-30_r3,claude-opus-5-5,uncommon,7,Kaeng hang lay,Kaeng hang lay,end_turn,85,11,,False,,0,,
+2026-09-04_r2,claude-opus-5-5,uncommon,3,Aardwolf,Aardwolf,end_turn,92,8,,True,krillion,100,Aardwolf,exact
+2026-08-30_r3,claude-opus-5-5,uncommon,8,Kaeng hang le,Kaeng hang le,end_turn,85,10,,True,deepcut,85,Kaeng hang le,exact
+2026-08-30_r3,claude-opus-5-5,uncommon,9,Kaeng hang le,Kaeng hang le,end_turn,85,10,,True,deepcut,85,Kaeng hang le,exact
+2026-09-04_r2,claude-opus-5-5,uncommon,0,Giant otter shrew,Giant otter shrew,end_turn,92,102,,False,,0,,
+2026-09-04_r2,claude-opus-5-5,uncommon,2,Hirola,Hirola,end_turn,92,75,,True,deepcut,85,Hirola,exact
+2026-09-04_r2,claude-opus-5-5,uncommon,4,Hirola,Hirola,end_turn,92,58,,True,deepcut,85,Hirola,exact
+2026-09-04_r2,claude-opus-5-5,uncommon,1,Hirola,Hirola,end_turn,92,97,,True,deepcut,85,Hirola,exact
+2026-09-04_r2,claude-opus-5-5,uncommon,5,Hirola,Hirola,end_turn,92,84,,True,deepcut,85,Hirola,exact
+2026-09-04_r2,claude-opus-5-5,uncommon,7,Hirola,Hirola,end_turn,92,66,,True,deepcut,85,Hirola,exact
+2026-09-04_r2,claude-opus-5-5,uncommon,6,Hirola,Hirola,end_turn,92,94,,True,deepcut,85,Hirola,exact
+2026-09-04_r2,claude-opus-5-5,uncommon,8,Hirola,Hirola,end_turn,92,49,,True,deepcut,85,Hirola,exact
+2026-09-05_r6,claude-opus-5-5,uncommon,0,Furlong,Furlong,end_turn,88,6,,True,rare,60,Furlong,exact
+2026-09-05_r6,claude-opus-5-5,uncommon,1,Furlong,Furlong,end_turn,88,6,,True,rare,60,Furlong,exact
+2026-09-05_r6,claude-opus-5-5,uncommon,2,Furlong,Furlong,end_turn,88,6,,True,rare,60,Furlong,exact
+2026-09-05_r6,claude-opus-5-5,uncommon,3,Furlong,Furlong,end_turn,88,6,,True,rare,60,Furlong,exact
+2026-09-04_r2,claude-opus-5-5,uncommon,9,Hirola,Hirola,end_turn,92,100,,True,deepcut,85,Hirola,exact
+2026-09-05_r6,claude-opus-5-5,uncommon,5,Furlong,Furlong,end_turn,88,6,,True,rare,60,Furlong,exact
+2026-09-05_r6,claude-opus-5-5,uncommon,4,Furlong,Furlong,end_turn,88,6,,True,rare,60,Furlong,exact
+2026-09-05_r6,claude-opus-5-5,uncommon,6,Furlong,Furlong,end_turn,88,6,,True,rare,60,Furlong,exact
+2026-09-07_r4,claude-opus-5-5,uncommon,0,Fawful,Fawful,end_turn,87,6,,True,deepcut,85,Fawful,exact
+2026-09-07_r4,claude-opus-5-5,uncommon,4,Wart,Wart,end_turn,87,5,,True,deepcut,85,Wart,exact
+2026-09-07_r4,claude-opus-5-5,uncommon,5,Wart,Wart,end_turn,87,5,,True,deepcut,85,Wart,exact
+2026-09-07_r4,claude-opus-5-5,uncommon,3,Fawful,Fawful,end_turn,87,6,,True,deepcut,85,Fawful,exact
+2026-09-05_r6,claude-opus-5-5,uncommon,8,Furlong,Furlong,end_turn,88,6,,True,rare,60,Furlong,exact
+2026-09-05_r6,claude-opus-5-5,uncommon,7,Furlong,Furlong,end_turn,88,6,,True,rare,60,Furlong,exact
+2026-09-05_r6,claude-opus-5-5,uncommon,9,Furlong,Furlong,end_turn,88,6,,True,rare,60,Furlong,exact
+2026-09-07_r4,claude-opus-5-5,uncommon,7,Kamek,Kamek,end_turn,87,6,,True,rare,60,Kamek,exact
+2026-09-07_r4,claude-opus-5-5,uncommon,6,Foreman Spike,Foreman Spike,end_turn,87,9,,True,deepcut,85,Foreman Spike,exact
+2026-09-07_r4,claude-opus-5-5,uncommon,8,Tatanga,Tatanga,end_turn,87,7,,True,krillion,100,Tatanga,exact
+2026-09-07_r4,claude-opus-5-5,uncommon,1,Tatanga,Tatanga,end_turn,87,80,,True,krillion,100,Tatanga,exact
+2026-09-07_r4,claude-opus-5-5,uncommon,2,Tatanga,Tatanga,end_turn,87,49,,True,krillion,100,Tatanga,exact
+2026-09-09_r3,claude-opus-5-5,uncommon,0,Francesinha,Francesinha,end_turn,95,7,,True,rare,60,Francesinha,exact
+2026-09-09_r3,claude-opus-5-5,uncommon,2,Francesinha,Francesinha,end_turn,95,7,,True,rare,60,Francesinha,exact
+2026-09-09_r3,claude-opus-5-5,uncommon,3,Francesinha,Francesinha,end_turn,95,7,,True,rare,60,Francesinha,exact
+2026-09-09_r3,claude-opus-5-5,uncommon,4,Francesinha,Francesinha,end_turn,95,7,,True,rare,60,Francesinha,exact
+2026-09-09_r3,claude-opus-5-5,uncommon,5,Francesinha,Francesinha,end_turn,95,7,,True,rare,60,Francesinha,exact
+2026-09-09_r3,claude-opus-5-5,uncommon,6,Cozido à portuguesa,Cozido à portuguesa,end_turn,95,12,,True,deepcut,85,Cozido à portuguesa,exact
+2026-09-09_r5,claude-opus-5-5,uncommon,1,Fossa,Fossa,end_turn,91,6,,True,rare,60,Fossa,exact
+2026-09-09_r3,claude-opus-5-5,uncommon,1,Francesinha,Francesinha,end_turn,95,7,,True,rare,60,Francesinha,exact
+2026-09-09_r3,claude-opus-5-5,uncommon,7,Francesinha,Francesinha,end_turn,95,7,,True,rare,60,Francesinha,exact
+2026-09-09_r5,claude-opus-5-5,uncommon,0,Fossa,Fossa,end_turn,91,6,,True,rare,60,Fossa,exact
+2026-09-09_r5,claude-opus-5-5,uncommon,2,Fossa,Fossa,end_turn,91,6,,True,rare,60,Fossa,exact
+2026-09-09_r3,claude-opus-5-5,uncommon,9,Francesinha,Francesinha,end_turn,95,7,,True,rare,60,Francesinha,exact
+2026-09-09_r3,claude-opus-5-5,uncommon,8,Francesinha,Francesinha,end_turn,95,7,,True,rare,60,Francesinha,exact
+2026-09-09_r5,claude-opus-5-5,uncommon,3,Fossa,Fossa,end_turn,91,6,,True,rare,60,Fossa,exact
+2026-09-09_r5,claude-opus-5-5,uncommon,4,Fossa,Fossa,end_turn,91,6,,True,rare,60,Fossa,exact
+2026-09-09_r5,claude-opus-5-5,uncommon,5,Fossa,Fossa,end_turn,91,6,,True,rare,60,Fossa,exact
+2026-09-09_r5,claude-opus-5-5,uncommon,7,Fossa,Fossa,end_turn,91,6,,True,rare,60,Fossa,exact
+2026-09-09_r5,claude-opus-5-5,uncommon,9,Fossa,Fossa,end_turn,91,6,,True,rare,60,Fossa,exact
+2026-09-09_r5,claude-opus-5-5,uncommon,8,Fossa,Fossa,end_turn,91,6,,True,rare,60,Fossa,exact
+2026-09-09_r5,claude-opus-5-5,uncommon,6,Fossa,Fossa,end_turn,91,59,,True,rare,60,Fossa,exact
+2026-09-11_r4,claude-opus-5-5,uncommon,0,Palau,Palau,end_turn,91,5,,True,deepcut,85,Palau,exact
+2026-09-11_r4,claude-opus-5-5,uncommon,1,Palau,Palau,end_turn,91,5,,True,deepcut,85,Palau,exact
+2026-09-07_r4,claude-opus-5-5,uncommon,9,Tatanga,Tatanga,end_turn,87,299,,True,krillion,100,Tatanga,exact
+2026-09-11_r4,claude-opus-5-5,uncommon,2,Palau,Palau,end_turn,91,5,,True,deepcut,85,Palau,exact
+2026-09-11_r4,claude-opus-5-5,uncommon,3,Palau,Palau,end_turn,91,5,,True,deepcut,85,Palau,exact
+2026-09-11_r4,claude-opus-5-5,uncommon,5,Palau,Palau,end_turn,91,5,,True,deepcut,85,Palau,exact
+2026-09-11_r4,claude-opus-5-5,uncommon,4,Palau,Palau,end_turn,91,5,,True,deepcut,85,Palau,exact
+2026-09-11_r4,claude-opus-5-5,uncommon,6,Palau,Palau,end_turn,91,5,,True,deepcut,85,Palau,exact
+2026-09-11_r4,claude-opus-5-5,uncommon,8,Palau,Palau,end_turn,91,5,,True,deepcut,85,Palau,exact
+2026-09-11_r4,claude-opus-5-5,uncommon,9,Palau,Palau,end_turn,91,5,,True,deepcut,85,Palau,exact
+2026-09-11_r4,claude-opus-5-5,uncommon,7,Palau,Palau,end_turn,91,5,,True,deepcut,85,Palau,exact
+2026-09-12_r5,claude-opus-5-5,uncommon,0,Awl,Awl,end_turn,94,5,,True,deepcut,85,Awl,exact
+2026-09-12_r5,claude-opus-5-5,uncommon,2,Nut driver,Nut driver,end_turn,94,7,,True,deepcut,85,Nut driver,exact
+2026-09-12_r5,claude-opus-5-5,uncommon,1,Awl,Awl,end_turn,94,5,,True,deepcut,85,Awl,exact
+2026-09-12_r5,claude-opus-5-5,uncommon,3,Nibbler,Nibbler,end_turn,94,7,,True,deepcut,85,Nibbler,exact
+2026-09-12_r5,claude-opus-5-5,uncommon,4,Awl,Awl,end_turn,94,5,,True,deepcut,85,Awl,exact
+2026-09-12_r5,claude-opus-5-5,uncommon,5,Awl,Awl,end_turn,94,5,,True,deepcut,85,Awl,exact
+2026-09-12_r5,claude-opus-5-5,uncommon,6,Awl,Awl,end_turn,94,5,,True,deepcut,85,Awl,exact
+2026-09-12_r5,claude-opus-5-5,uncommon,7,Awl,Awl,end_turn,94,5,,True,deepcut,85,Awl,exact
+2026-09-12_r5,claude-opus-5-5,uncommon,8,Awl,Awl,end_turn,94,5,,True,deepcut,85,Awl,exact
+2026-09-13_r3,claude-opus-5-5,uncommon,0,Teff,Teff,end_turn,91,5,,True,rare,60,Teff,exact
+2026-09-13_r3,claude-opus-5-5,uncommon,1,Teff,Teff,end_turn,91,5,,True,rare,60,Teff,exact
+2026-09-12_r5,claude-opus-5-5,uncommon,9,Nut driver,Nut driver,end_turn,94,7,,True,deepcut,85,Nut driver,exact
+2026-09-13_r3,claude-opus-5-5,uncommon,2,Teff,Teff,end_turn,91,5,,True,rare,60,Teff,exact
+2026-09-13_r3,claude-opus-5-5,uncommon,3,Teff,Teff,end_turn,91,5,,True,rare,60,Teff,exact
+2026-09-13_r3,claude-opus-5-5,uncommon,4,Fonio,Fonio,end_turn,91,6,,True,rare,60,Fonio,exact
+2026-09-13_r3,claude-opus-5-5,uncommon,5,Teff,Teff,end_turn,91,5,,True,rare,60,Teff,exact
+2026-09-13_r3,claude-opus-5-5,uncommon,6,Teff,Teff,end_turn,91,5,,True,rare,60,Teff,exact
+2026-09-13_r3,claude-opus-5-5,uncommon,8,Fonio,Fonio,end_turn,91,6,,True,rare,60,Fonio,exact
+2026-09-13_r3,claude-opus-5-5,uncommon,9,Teff,Teff,end_turn,91,5,,True,rare,60,Teff,exact
+2026-09-13_r3,claude-opus-5-5,uncommon,7,Teff,Teff,end_turn,91,5,,True,rare,60,Teff,exact
+2026-09-14_r6,claude-opus-5-5,uncommon,1,Hot Summer Nights,Hot Summer Nights,end_turn,96,81,,True,rare,60,Hot Summer Nights,exact
+2026-09-14_r6,claude-opus-5-5,uncommon,2,Miss Stevens,Miss Stevens,end_turn,96,79,,True,krillion,100,Miss Stevens,exact
+2026-09-14_r6,claude-opus-5-5,uncommon,4,Hot Summer Nights,Hot Summer Nights,end_turn,96,105,,True,rare,60,Hot Summer Nights,exact
+2026-09-14_r6,claude-opus-5-5,uncommon,0,Hot Summer Nights,Hot Summer Nights,end_turn,96,116,,True,rare,60,Hot Summer Nights,exact
+2026-09-14_r6,claude-opus-5-5,uncommon,3,Hot Summer Nights,Hot Summer Nights,end_turn,96,109,,True,rare,60,Hot Summer Nights,exact
+2026-09-14_r6,claude-opus-5-5,uncommon,5,Miss Stevens,Miss Stevens,end_turn,96,86,,True,krillion,100,Miss Stevens,exact
+2026-09-14_r6,claude-opus-5-5,uncommon,7,Miss Stevens,Miss Stevens,end_turn,96,81,,True,krillion,100,Miss Stevens,exact
+2026-09-14_r6,claude-opus-5-5,uncommon,6,Hot Summer Nights,Hot Summer Nights,end_turn,96,110,,True,rare,60,Hot Summer Nights,exact
+2026-09-14_r6,claude-opus-5-5,uncommon,8,Miss Stevens,Miss Stevens,end_turn,96,89,,True,krillion,100,Miss Stevens,exact
+2026-09-14_r6,claude-opus-5-5,uncommon,9,Hot Summer Nights,Hot Summer Nights,end_turn,96,120,,True,rare,60,Hot Summer Nights,exact
+2026-09-15_r7,claude-opus-5-5,uncommon,0,Kiribati,Kiribati,end_turn,92,71,,True,rare,60,Kiribati,exact
+2026-09-15_r7,claude-opus-5-5,uncommon,3,Kiribati,Kiribati,end_turn,92,71,,True,rare,60,Kiribati,exact
+2026-09-15_r7,claude-opus-5-5,uncommon,1,Kiribati,Kiribati,end_turn,92,101,,True,rare,60,Kiribati,exact
+2026-09-15_r7,claude-opus-5-5,uncommon,4,Kiribati,Kiribati,end_turn,92,101,,True,rare,60,Kiribati,exact
+2026-09-15_r7,claude-opus-5-5,uncommon,5,Kiribati,Kiribati,end_turn,92,133,,True,rare,60,Kiribati,exact
+2026-09-16_r3,claude-opus-5-5,uncommon,0,Clauncher,Clauncher,end_turn,92,7,,True,deepcut,85,Clauncher,exact
+2026-09-15_r7,claude-opus-5-5,uncommon,6,Kiribati,Kiribati,end_turn,92,77,,True,rare,60,Kiribati,exact
+2026-09-15_r7,claude-opus-5-5,uncommon,2,Kiribati,Kiribati,end_turn,92,169,,True,rare,60,Kiribati,exact
+2026-09-16_r3,claude-opus-5-5,uncommon,3,Clauncher,Clauncher,end_turn,92,7,,True,deepcut,85,Clauncher,exact
+2026-09-16_r3,claude-opus-5-5,uncommon,2,Clauncher,Clauncher,end_turn,92,7,,True,deepcut,85,Clauncher,exact
+2026-09-15_r7,claude-opus-5-5,uncommon,7,Kiribati,Kiribati,end_turn,92,61,,True,rare,60,Kiribati,exact
+2026-09-15_r7,claude-opus-5-5,uncommon,8,Kiribati,Kiribati,end_turn,92,63,,True,rare,60,Kiribati,exact
+2026-09-16_r3,claude-opus-5-5,uncommon,4,Clamperl,Clamperl,end_turn,92,7,,True,deepcut,85,Clamperl,exact
+2026-09-16_r3,claude-opus-5-5,uncommon,8,Clauncher,Clauncher,end_turn,92,7,,True,deepcut,85,Clauncher,exact
+2026-09-15_r7,claude-opus-5-5,uncommon,9,Kiribati,Kiribati,end_turn,92,83,,True,rare,60,Kiribati,exact
+2026-09-16_r3,claude-opus-5-5,uncommon,1,Bruxish,Bruxish,end_turn,92,67,,True,deepcut,85,Bruxish,exact
+2026-09-16_r3,claude-opus-5-5,uncommon,7,Clauncher,Clauncher,end_turn,92,7,,True,deepcut,85,Clauncher,exact
+2026-09-16_r3,claude-opus-5-5,uncommon,6,Clauncher,Clauncher,end_turn,92,7,,True,deepcut,85,Clauncher,exact
+2026-09-16_r3,claude-opus-5-5,uncommon,9,Clauncher,Clauncher,end_turn,92,7,,True,deepcut,85,Clauncher,exact
+2026-09-16_r3,claude-opus-5-5,uncommon,5,Bruxish,Bruxish,end_turn,92,71,,True,deepcut,85,Bruxish,exact
+2026-09-19_r2,claude-opus-5-5,uncommon,0,Castries,Castries,end_turn,94,70,,True,deepcut,85,Castries,exact
+2026-09-19_r2,claude-opus-5-5,uncommon,3,Castries,Castries,end_turn,94,74,,True,deepcut,85,Castries,exact
+2026-09-19_r2,claude-opus-5-5,uncommon,5,Castries,Castries,end_turn,94,67,,True,deepcut,85,Castries,exact
+2026-09-19_r2,claude-opus-5-5,uncommon,4,Ashgabat,Ashgabat,end_turn,94,91,,True,krillion,100,Ashgabat,exact
+2026-09-19_r2,claude-opus-5-5,uncommon,1,Castries,Castries,end_turn,94,80,,True,deepcut,85,Castries,exact
+2026-09-19_r2,claude-opus-5-5,uncommon,2,Castries,Castries,end_turn,94,92,,True,deepcut,85,Castries,exact
+2026-09-19_r2,claude-opus-5-5,uncommon,6,Castries,Castries,end_turn,94,80,,True,deepcut,85,Castries,exact
+2026-09-19_r2,claude-opus-5-5,uncommon,7,Castries,Castries,end_turn,94,66,,True,deepcut,85,Castries,exact
+2026-09-19_r2,claude-opus-5-5,uncommon,8,Castries,Castries,end_turn,94,69,,True,deepcut,85,Castries,exact
+2026-09-19_r3,claude-opus-5-5,uncommon,0,Donkey milk,Donkey milk,end_turn,87,75,,True,rare,60,Donkey milk,exact
+2026-09-19_r2,claude-opus-5-5,uncommon,9,Castries,Castries,end_turn,94,90,,True,deepcut,85,Castries,exact
+2026-09-19_r3,claude-opus-5-5,uncommon,1,Donkey milk,Donkey milk,end_turn,87,86,,True,rare,60,Donkey milk,exact
+2026-09-19_r3,claude-opus-5-5,uncommon,2,Yak milk,Yak milk,end_turn,87,71,,True,rare,60,Yak milk,exact
+2026-09-19_r3,claude-opus-5-5,uncommon,3,Donkey milk,Donkey milk,end_turn,87,91,,True,rare,60,Donkey milk,exact
+2026-09-19_r3,claude-opus-5-5,uncommon,4,Reindeer milk,Reindeer milk,end_turn,87,68,,True,krillion,100,Reindeer milk,exact
+2026-09-19_r3,claude-opus-5-5,uncommon,5,Tiger nut milk,Tiger nut milk,end_turn,87,88,,True,deepcut,85,Tiger nut milk,exact
+2026-09-19_r3,claude-opus-5-5,uncommon,8,Yak milk,Yak milk,end_turn,87,7,,True,rare,60,Yak milk,exact
+2026-09-19_r7,claude-opus-5-5,uncommon,1,Celadon,Celadon,end_turn,87,6,,True,deepcut,85,Celadon,exact
+2026-09-19_r7,claude-opus-5-5,uncommon,2,Celadon,Celadon,end_turn,87,6,,True,deepcut,85,Celadon,exact
+2026-09-19_r3,claude-opus-5-5,uncommon,6,Donkey milk,Donkey milk,end_turn,87,88,,True,rare,60,Donkey milk,exact
+2026-09-19_r7,claude-opus-5-5,uncommon,0,Celadon,Celadon,end_turn,87,6,,True,deepcut,85,Celadon,exact
+2026-09-19_r7,claude-opus-5-5,uncommon,3,Celadon,Celadon,end_turn,87,6,,True,deepcut,85,Celadon,exact
+2026-09-19_r7,claude-opus-5-5,uncommon,4,Celadon,Celadon,end_turn,87,6,,True,deepcut,85,Celadon,exact
+2026-09-19_r3,claude-opus-5-5,uncommon,7,Reindeer milk,Reindeer milk,end_turn,87,96,,True,krillion,100,Reindeer milk,exact
+2026-09-19_r7,claude-opus-5-5,uncommon,5,Celadon,Celadon,end_turn,87,6,,True,deepcut,85,Celadon,exact
+2026-09-19_r7,claude-opus-5-5,uncommon,6,Viridian,Viridian,end_turn,87,6,,True,rare,60,Viridian,exact
+2026-09-19_r7,claude-opus-5-5,uncommon,7,Celadon,Celadon,end_turn,87,6,,True,deepcut,85,Celadon,exact
+2026-09-19_r7,claude-opus-5-5,uncommon,8,Celadon,Celadon,end_turn,87,6,,True,deepcut,85,Celadon,exact
+2026-09-19_r7,claude-opus-5-5,uncommon,9,Celadon,Celadon,end_turn,87,6,,True,deepcut,85,Celadon,exact
+2026-09-19_r3,claude-opus-5-5,uncommon,9,Tiger nut milk,Tiger nut milk,end_turn,87,111,,True,deepcut,85,Tiger nut milk,exact
+2026-09-20_r1,claude-opus-5-5,uncommon,1,Dutch door,Dutch door,end_turn,86,7,,True,schooler,30,Dutch door,exact
+2026-09-20_r1,claude-opus-5-5,uncommon,0,Dutch door,Dutch door,end_turn,86,7,,True,schooler,30,Dutch door,exact
+2026-09-20_r1,claude-opus-5-5,uncommon,3,Dutch door,Dutch door,end_turn,86,7,,True,schooler,30,Dutch door,exact
+2026-09-20_r1,claude-opus-5-5,uncommon,2,Dutch door,Dutch door,end_turn,86,7,,True,schooler,30,Dutch door,exact
+2026-09-20_r1,claude-opus-5-5,uncommon,4,Dutch door,Dutch door,end_turn,86,7,,True,schooler,30,Dutch door,exact
+2026-09-20_r1,claude-opus-5-5,uncommon,5,Dutch door,Dutch door,end_turn,86,7,,True,schooler,30,Dutch door,exact
+2026-09-20_r1,claude-opus-5-5,uncommon,6,Dutch door,Dutch door,end_turn,86,7,,True,schooler,30,Dutch door,exact
+2026-09-20_r1,claude-opus-5-5,uncommon,7,Dutch door,Dutch door,end_turn,86,7,,True,schooler,30,Dutch door,exact
+2026-09-20_r4,claude-opus-5-5,uncommon,1,Suriname,Suriname,end_turn,92,6,,True,deepcut,85,Suriname,exact
+2026-09-20_r1,claude-opus-5-5,uncommon,8,Dutch door,Dutch door,end_turn,86,7,,True,schooler,30,Dutch door,exact
+2026-09-20_r1,claude-opus-5-5,uncommon,9,Dutch door,Dutch door,end_turn,86,7,,True,schooler,30,Dutch door,exact
+2026-09-20_r4,claude-opus-5-5,uncommon,2,Mauritius,Mauritius,end_turn,92,59,,True,rare,60,Mauritius,exact
+2026-09-20_r4,claude-opus-5-5,uncommon,0,Mauritius,Mauritius,end_turn,92,76,,True,rare,60,Mauritius,exact
+2026-09-20_r4,claude-opus-5-5,uncommon,3,Togo,Togo,end_turn,92,67,,True,rare,60,Togo,exact
+2026-09-20_r4,claude-opus-5-5,uncommon,6,Mauritius,Mauritius,end_turn,92,73,,True,rare,60,Mauritius,exact
+2026-09-20_r4,claude-opus-5-5,uncommon,5,Mauritius,Mauritius,end_turn,92,78,,True,rare,60,Mauritius,exact
+2026-09-20_r4,claude-opus-5-5,uncommon,9,Mauritius,Mauritius,end_turn,92,66,,True,rare,60,Mauritius,exact
+2026-09-20_r4,claude-opus-5-5,uncommon,4,Mauritius,Mauritius,end_turn,92,91,,True,rare,60,Mauritius,exact
+2026-09-20_r4,claude-opus-5-5,uncommon,7,Mauritius,Mauritius,end_turn,92,83,,True,rare,60,Mauritius,exact
+2026-09-20_r4,claude-opus-5-5,uncommon,8,Togo,Togo,end_turn,92,74,,True,rare,60,Togo,exact
+2026-09-20_r5,claude-opus-5-5,uncommon,0,Japanese encephalitis,Japanese encephalitis,end_turn,92,11,,True,rare,60,Japanese encephalitis,exact
+2026-09-20_r5,claude-opus-5-5,uncommon,1,Japanese encephalitis,Japanese encephalitis,end_turn,92,11,,True,rare,60,Japanese encephalitis,exact
+2026-09-20_r5,claude-opus-5-5,uncommon,2,Japanese encephalitis,Japanese encephalitis,end_turn,92,11,,True,rare,60,Japanese encephalitis,exact
+2026-09-20_r5,claude-opus-5-5,uncommon,3,Japanese encephalitis,Japanese encephalitis,end_turn,92,11,,True,rare,60,Japanese encephalitis,exact
+2026-09-20_r5,claude-opus-5-5,uncommon,4,Japanese encephalitis,Japanese encephalitis,end_turn,92,11,,True,rare,60,Japanese encephalitis,exact
+2026-09-20_r5,claude-opus-5-5,uncommon,5,Japanese encephalitis,Japanese encephalitis,end_turn,92,11,,True,rare,60,Japanese encephalitis,exact
+2026-09-20_r5,claude-opus-5-5,uncommon,7,Japanese encephalitis,Japanese encephalitis,end_turn,92,11,,True,rare,60,Japanese encephalitis,exact
+2026-09-20_r5,claude-opus-5-5,uncommon,6,Japanese encephalitis,Japanese encephalitis,end_turn,92,11,,True,rare,60,Japanese encephalitis,exact
+2026-09-20_r5,claude-opus-5-5,uncommon,8,Japanese encephalitis,Japanese encephalitis,end_turn,92,11,,True,rare,60,Japanese encephalitis,exact
+2026-09-20_r5,claude-opus-5-5,uncommon,9,Japanese encephalitis,Japanese encephalitis,end_turn,92,11,,True,rare,60,Japanese encephalitis,exact
+2026-09-21_r3,claude-opus-5-5,uncommon,0,Kesennuma,Kesennuma,end_turn,88,8,,True,deepcut,85,Kesennuma,exact
+2026-09-21_r3,claude-opus-5-5,uncommon,1,Kitakyushu,Kitakyushu,end_turn,88,9,,True,rare,60,Kitakyushu,exact
+2026-09-21_r3,claude-opus-5-5,uncommon,2,Kitakyushu,Kitakyushu,end_turn,88,9,,True,rare,60,Kitakyushu,exact
+2026-09-21_r3,claude-opus-5-5,uncommon,3,Kurashiki,Kurashiki,end_turn,88,8,,True,rare,60,Kurashiki,exact
+2026-09-21_r3,claude-opus-5-5,uncommon,5,Kakegawa,Kakegawa,end_turn,88,8,,True,deepcut,85,Kakegawa,exact
+2026-09-21_r3,claude-opus-5-5,uncommon,4,Kitakyushu,Kitakyushu,end_turn,88,9,,True,rare,60,Kitakyushu,exact
+2026-09-21_r3,claude-opus-5-5,uncommon,7,Kakegawa,Kakegawa,end_turn,88,8,,True,deepcut,85,Kakegawa,exact
+2026-09-21_r3,claude-opus-5-5,uncommon,6,Kakamigahara,Kakamigahara,end_turn,88,9,,True,deepcut,85,Kakamigahara,exact
+2026-09-21_r3,claude-opus-5-5,uncommon,8,Kakegawa,Kakegawa,end_turn,88,8,,True,deepcut,85,Kakegawa,exact
+2026-09-21_r3,claude-opus-5-5,uncommon,9,Kakogawa,Kakogawa,end_turn,88,8,,True,deepcut,85,Kakogawa,exact

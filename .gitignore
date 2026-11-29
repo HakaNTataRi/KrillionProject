@@ -1,0 +1,3 @@
+# Krillion answer snapshots: game content owned by Krillion, not openly licensed. Fetch with scripts/update_snapshot.py.
+data/raw/krillion-answers_*
+__pycache__/

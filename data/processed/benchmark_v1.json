@@ -1,0 +1,13 @@
+{
+  "version": "v1",
+  "snapshot": "krillion-answers_20261128T084012Z_008cde3.csv.gz",
+  "snapshot_sha256": "1c6149c69405b9d27c37c1e51078305e0819722179a60dd406ff8084fb0f4e1f",
+  "test_cutoff_date": "2026-11-01",
+  "test_frac": 0.2,
+  "n_dives": 136,
+  "n_prompts": 951,
+  "n_dev": 755,
+  "n_test": 196,
+  "n_moved_to_dev_as_duplicates": 0,
+  "n_groups": 950
+}
