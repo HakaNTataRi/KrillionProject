@@ -1,67 +1,56 @@
-# Part 2 — Local Baselines, Decoding, and Part 3 Handoff
+# Part 2 — Results and Part 3 Handoff
 
-This contribution adds completed **Qwen3-8B MLX 4-bit** experiments to the team's Krillion benchmark. It contains the execution source, per-answer results, an English results report, and an integration guide for Part 3. The contribution is isolated under `part2_release/` so the team's existing `data/`, `scripts/`, `results/`, and root README can keep their current roles.
-
-**Main result:** the frozen temperature-1.3 setting raised test mean points by 1.26%, but the uncertainty interval included zero. Uncommon-answer prompting raised mean points substantially while reducing answer-sheet matching. A later development-only supplement did not establish a reliable score improvement from further decoding changes.
+**Part 2 is complete.** This folder contains the code, recorded results, and integration guide for our local **Qwen3-8B MLX 4-bit** experiments on the Krillion benchmark.
 
 ## Start here
 
-| You want to… | Read or use |
+| Looking for… | Open |
 | --- | --- |
-| Understand the findings | [English results report](RESULTS_EN.md) |
-| Implement Part 3 using the local backend | [Part 3 handoff](PART3_HANDOFF.md) |
-| Read a short update for the team | [Team update](TEAM_UPDATE_EN.md) |
-| Inspect small result tables | [Main test](reports/data/main_test_summary.csv), [supplement](reports/data/supplement_summary.csv), [five-repeat details](reports/data/supplement_per_run.csv) |
-| Compare final answers | [Development baseline CSV](handoff/baseline_dev.csv), [test baseline CSV](handoff/baseline_test.csv) |
-| Inspect raw answers and per-answer scores | [Evidence guide](evidence/README.md) |
-| Find source, environment, and run commands | [Runtime guide](runtime/README.md) |
-| Review the contribution in a pull request | [Suggested PR text](PR_DESCRIPTION_EN.md) |
+| Results, comparisons, and limitations | [RESULTS_EN.md](RESULTS_EN.md) |
+| How to connect Part 3 | [PART3_HANDOFF.md](PART3_HANDOFF.md) |
+| Code, environment, and run instructions | [runtime/README.md](runtime/README.md) |
+| Per-answer results and call records | [evidence/README.md](evidence/README.md) |
 
-## Fixed main test
+Small summary tables are available for the [main test](reports/data/main_test_summary.csv) and the [development supplement](reports/data/supplement_summary.csv).
 
-476 prompts, two repeats per method. This table preserves the configuration chosen on development data before the original test run.
+## Main test results
 
-| Method | Mean points, all answers | Answer-sheet matching |
+We used **475 development prompts** to select decoding settings, froze the configuration, and evaluated **476 test prompts**, with two repeats per method.
+
+| Method | Mean game points | Answer-sheet matching |
 | --- | ---: | ---: |
-| Direct, T=1.0 | 11.2868 | 73.424% |
-| Selected decoding, T=1.3 | 11.4286 | 72.164% |
-| Uncommon-answer prompt | 21.1502 | 49.580% |
+| Direct, temperature 1.0 | 11.2868 | 73.424% |
+| Selected decoding, temperature 1.3 | 11.4286 | 72.164% |
+| Uncommon-answer prompting | 21.1502 | 49.580% |
 
-The test contains 2,856 outcomes. The preceding development stage has 10,450 method outcomes from 9,500 unique generations because two equivalent method labels share the same reference calls. The main experiment therefore contains 12,356 unique generations, not 13,306.
+Temperature 1.3 gave a **1.26%** increase in mean points, but the confidence interval included zero, so the gain is not clearly established. Asking for uncommon answers produced a much higher score, with fewer answers matching the answer sheet.
 
-## Later exploratory development supplement
+Mean points include invalid and failed answers as zeros. Matching rate measures acceptance by the saved answer sheet; it is not independently verified factual accuracy.
 
-475 prompts × five repeats × eight conditions = **19,000 unique generations**. All planned outcomes are present. This study was run after the original test results had been viewed; it is not a second test evaluation.
+## Additional development experiment
 
-- Highest mean: T=1.3 with min-p=0.02, **11.4842**, versus the contemporaneous Direct mean of 11.4126. The increase is **0.63%**; the paired 95% interval for the score difference is **[-0.1688, +0.3207]**, so the advantage is uncertain.
-- Highest matching rate: T=0.7, top-p=0.8, top-k=20, **87.958%**, versus Direct's 86.147%. Mean points were nearly unchanged (11.4084 versus 11.4126).
-- Eleven truncated completions are retained as zero-score outcomes. They are not missing rows.
+We also completed **19,000 calls**: 475 development prompts × five repeats × eight decoding settings. The highest mean was only **0.63% above this experiment's Direct baseline**, with no clear score advantage after accounting for uncertainty.
 
-![Main test results and exploratory development score differences](reports/figures/results_overview.png)
+This supplement was run **after the original test results were viewed**. It is exploratory development work, not a new test result. The original test configuration and results remain fixed.
 
-Matching means acceptance by the captured answer sheet and retained matching rules. It is not independently verified factual accuracy. Invalid and failed outcomes stay in the mean-points denominator as zeros. Confidence intervals are exploratory and unadjusted for multiple comparisons. See the [full report](RESULTS_EN.md) for the tradeoffs and limitations.
+## For Part 3
 
-## Verify without running a model
+Start with [PART3_HANDOFF.md](PART3_HANDOFF.md). It explains the model interface, benchmark split, scoring rules, and baseline files.
 
-From the **repository root**, using Python 3.11 or newer:
+- Reuse the raw-generation interface in `runtime/` for candidate generation.
+- Use [baseline_dev.csv](handoff/baseline_dev.csv) and [baseline_test.csv](handoff/baseline_test.csv) for final-answer comparisons. These single-answer files are **not VS candidate pools**.
+- Part 3 still needs its own candidate parsing, verification, selection, and full call/token accounting.
+- Choose Part 3 settings on development data before evaluating them on test, and disclose that the shared test results have already been viewed.
+
+## Quick checks — no model calls
+
+From the **repository root**, with Python 3.11 or newer:
 
 ```bash
 python3 part2_release/tools/verify_release.py
 python3 part2_release/handoff/backend_contract_check.py
 ```
 
-These checks use the Python standard library. They do not install packages, load model weights, download data, or call a model/API. The first verifies release hashes, coverage, summary arithmetic, and handoff CSVs; it does not independently re-grade the answer sheet. The second checks the backend interface and pinned benchmark metadata without constructing a backend. Existing experiment scores are evidence from the supplied Mac runs, not generated by these checks.
+These check file integrity, saved-result consistency, and the backend interface. They do not load a model, download data, or call an API. They do not rerun the experiments.
 
-## Part 3 integration status
-
-The reusable interface is `part2.backends.build_backend(...).generate(messages, decoding, seed)`, loaded from the nested `runtime/` directory. It returns raw text, completion status, effective parameters, and usage. Part 3 still owns candidate parsing, VS, verification, selection, and method-level cost accounting. Its implementation and evaluation are not completed by this contribution.
-
-Use the original frozen baselines for the published main-test comparison. Use development data to design C's method. The later supplement winner must not replace the temperature-1.3 setting in the original test table. The [handoff](PART3_HANDOFF.md) explains how to keep these studies separate and disclose prior test exposure.
-
-## Contents and provenance
-
-`runtime/` holds isolated source and benchmark metadata. `evidence/` holds original scored CSVs and compact public call records. `reports/` holds summaries and the figure. `handoff/` holds the five-column CSV interface, schema, observed runtime, and a read-only projection of the original freeze.
-
-Source archive and member hashes are in [provenance.json](provenance.json); final release file hashes are in [CHECKSUMS.sha256](CHECKSUMS.sha256). Raw answer snapshots, model weights, environments, credentials, terminal logs, and per-call cache directories are excluded. Machine-local paths are removed from explicitly marked public metadata projections. These portable exports are not a resumable experiment cache.
-
-The benchmark and answer content retain their owners' rights. Keep the [data notice](runtime/data/raw/DATA-NOTICE.md) with the benchmark. No new license is asserted over teammate code or benchmark content by this packaging step.
+Source information is in [provenance.json](provenance.json), and file hashes are in [CHECKSUMS.sha256](CHECKSUMS.sha256). Please retain the [data notice](runtime/data/raw/DATA-NOTICE.md) with the benchmark.
