@@ -134,3 +134,7 @@ python scripts/score.py results/opus_direct_dev_n50s0.csv
   correct answers will score 0.
 - **No aliases** (see Matching). 2026-07-30 round 3 is missing from the source.
 - **Near-duplicate grouping is text-only.** Reworded repeats of the same question aren't caught yet.
+
+## Part 3: VS and verification
+
+See [Part 3 implementation and experiment instructions](part3/README.md) for matched-candidate VS, Wikidata and self-check methods. The implementation has offline tests; real Part 3 performance results are not yet available.
