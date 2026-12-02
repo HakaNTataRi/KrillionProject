@@ -1,0 +1,24 @@
+{
+  "version": "part3-v1",
+  "candidate_count": 5,
+  "repeats": 2,
+  "seed": 571,
+  "max_attempts": 2,
+  "decoding": {
+    "config_id": "part3-v1",
+    "family": "api_default",
+    "temperature": 1.0,
+    "top_p": 1.0,
+    "min_p": 0.0,
+    "top_k": 0,
+    "max_new_tokens": 512,
+    "do_sample": true,
+    "repetition_penalty": 1.0
+  },
+  "kb_rules": {
+    "Name a country in Africa": {
+      "relation": "country_in_continent",
+      "entity": "Q15"
+    }
+  }
+}

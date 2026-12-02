@@ -1,0 +1,140 @@
+{
+  "stage": "dev",
+  "pilot": true,
+  "runs": 5,
+  "seed": 20261130,
+  "limit": null,
+  "protocol": {
+    "schema_version": 1,
+    "name": "part2_dev_supplement_v1",
+    "benchmark_version": "v2",
+    "supplement_dev_only": true,
+    "repeats": 5,
+    "seed": 20261130,
+    "max_tokens": 64,
+    "decoding_grid": [
+      {
+        "config_id": "prior_t1_3",
+        "family": "supplement",
+        "temperature": 1.3,
+        "top_p": 1.0,
+        "min_p": 0.0,
+        "top_k": 0,
+        "max_new_tokens": 64,
+        "do_sample": true,
+        "repetition_penalty": 1.0
+      },
+      {
+        "config_id": "official_non_thinking",
+        "family": "supplement",
+        "temperature": 0.7,
+        "top_p": 0.8,
+        "min_p": 0.0,
+        "top_k": 20,
+        "max_new_tokens": 64,
+        "do_sample": true,
+        "repetition_penalty": 1.0
+      },
+      {
+        "config_id": "minp_005_t1",
+        "family": "supplement",
+        "temperature": 1.0,
+        "top_p": 1.0,
+        "min_p": 0.05,
+        "top_k": 0,
+        "max_new_tokens": 64,
+        "do_sample": true,
+        "repetition_penalty": 1.0
+      },
+      {
+        "config_id": "minp_005_t1_1",
+        "family": "supplement",
+        "temperature": 1.1,
+        "top_p": 1.0,
+        "min_p": 0.05,
+        "top_k": 0,
+        "max_new_tokens": 64,
+        "do_sample": true,
+        "repetition_penalty": 1.0
+      },
+      {
+        "config_id": "minp_002_t1_3",
+        "family": "supplement",
+        "temperature": 1.3,
+        "top_p": 1.0,
+        "min_p": 0.02,
+        "top_k": 0,
+        "max_new_tokens": 64,
+        "do_sample": true,
+        "repetition_penalty": 1.0
+      },
+      {
+        "config_id": "minp_005_t1_3",
+        "family": "supplement",
+        "temperature": 1.3,
+        "top_p": 1.0,
+        "min_p": 0.05,
+        "top_k": 0,
+        "max_new_tokens": 64,
+        "do_sample": true,
+        "repetition_penalty": 1.0
+      },
+      {
+        "config_id": "topp_095_t1_3",
+        "family": "supplement",
+        "temperature": 1.3,
+        "top_p": 0.95,
+        "min_p": 0.0,
+        "top_k": 0,
+        "max_new_tokens": 64,
+        "do_sample": true,
+        "repetition_penalty": 1.0
+      }
+    ],
+    "reference": {
+      "config_id": "direct_t1",
+      "family": "supplement",
+      "temperature": 1.0,
+      "top_p": 1.0,
+      "min_p": 0.0,
+      "top_k": 0,
+      "max_new_tokens": 64,
+      "do_sample": true,
+      "repetition_penalty": 1.0
+    },
+    "notes": [
+      "Exploratory dev-only supplement after the original full experiment; not a new confirmatory test.",
+      "Exact original benchmark v2 and scoring code retained. No uncommon prompt and no test/freeze route.",
+      "New matched seeds across methods; original full_mac results/cache are not imported."
+    ]
+  },
+  "models": [
+    {
+      "id": "open_mac",
+      "backend": "mlx",
+      "model": "Qwen/Qwen3-8B-MLX-4bit",
+      "revision": "383413e909f3bc5303ce195ebbdf0339c5a1a2a3",
+      "chat_template_kwargs": {
+        "enable_thinking": false
+      },
+      "supports_temperature": true,
+      "supports_top_p": true,
+      "supports_min_p": true,
+      "supports_seed": true
+    }
+  ],
+  "budget": {
+    "logical_calls": 19000,
+    "generation_call_upper_bound": 19000,
+    "unsupported_calls": 0,
+    "api_call_upper_bound": 0,
+    "attempt_upper_bound": 57000,
+    "api_attempt_upper_bound": 0,
+    "output_token_upper_bound": 1216000,
+    "output_token_attempt_upper_bound": 3648000,
+    "input_tokens": "unknown until tokenization/provider usage",
+    "money_cost": "not estimated"
+  },
+  "plan_id": "924b99b29f075ba872c7e8ec33d2cf2652e284d633c3b225e62e7f6843689df0",
+  "export_kind": "read-only plan summary; excludes prompts/calls/outcomes/path fields; not executable plan"
+}

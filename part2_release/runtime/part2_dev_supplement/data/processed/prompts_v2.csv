@@ -1,0 +1,952 @@
+prompt_id,date,round,prompt,category,n_answers,n_krillion,n_deepcut,n_rare,n_schooler,n_tooclever,n_plankton
+2026-07-16_r1,2026-07-16,1,Name an animal whose name starts with K,Animals & Nature,39,1,18,9,7,2,2
+2026-07-16_r2,2026-07-16,2,Name a country in Africa,Country / Geography / Places,55,1,14,17,16,2,5
+2026-07-16_r3,2026-07-16,3,Name a pasta shape,Food & Drink,57,1,22,14,14,3,3
+2026-07-16_r4,2026-07-16,4,Name a Pixar feature film,People & Entertainment,31,1,2,8,13,1,6
+2026-07-16_r5,2026-07-16,5,"Name a chemical element whose name ends in ""-ium""","Science, Space & Tech",79,1,38,17,13,2,8
+2026-07-16_r6,2026-07-16,6,Name a sport that has ever been part of the Summer Olympics,Sports & Games,55,1,11,10,21,5,7
+2026-07-16_r7,2026-07-16,7,Name an instrument found in a symphony orchestra,People & Entertainment,51,1,19,15,11,2,3
+2026-07-17_r1,2026-07-17,1,"Name a country in the Americas (North, Central, or South)",Country / Geography / Places,35,1,5,6,18,1,4
+2026-07-17_r2,2026-07-17,2,Name a bird of prey,Animals & Nature,66,1,34,14,11,2,4
+2026-07-17_r3,2026-07-17,3,Name a type of cheese,Food & Drink,61,1,20,16,17,2,5
+2026-07-17_r4,2026-07-17,4,Name a Beatles song,People & Entertainment,169,1,99,38,25,1,5
+2026-07-17_r5,2026-07-17,5,Name a letter of the Greek alphabet,"Words, Language & Numbers",29,1,4,2,15,1,6
+2026-07-17_r6,2026-07-17,6,Name a US state capital,Country / Geography / Places,50,1,8,23,13,1,4
+2026-07-17_r7,2026-07-17,7,Name a dog breed,Animals & Nature,113,1,42,34,29,2,5
+2026-07-18_r1,2026-07-18,1,Name the capital city of a European country,Country / Geography / Places,51,1,11,15,17,2,5
+2026-07-18_r2,2026-07-18,2,Name a citrus fruit,Food & Drink,35,1,10,13,5,2,4
+2026-07-18_r3,2026-07-18,3,Name a movie that won the Best Picture Oscar,People & Entertainment,97,1,31,26,33,1,5
+2026-07-18_r4,2026-07-18,4,Name an officially recognized constellation,"Science, Space & Tech",90,1,49,16,17,2,5
+2026-07-18_r5,2026-07-18,5,Name an NBA team,Sports & Games,68,2,35,12,13,1,5
+2026-07-18_r6,2026-07-18,6,Name a root vegetable,Food & Drink,40,1,14,12,8,1,4
+2026-07-18_r7,2026-07-18,7,Name a Greek god or goddess,People & Entertainment,80,1,39,21,12,1,6
+2026-07-19_r1,2026-07-19,1,Name an island country,Country / Geography / Places,48,1,13,14,14,1,5
+2026-07-19_r2,2026-07-19,2,Name a species of wild cat,Animals & Nature,40,1,13,11,10,1,4
+2026-07-19_r3,2026-07-19,3,Name a type of bread,Food & Drink,70,1,25,20,19,1,4
+2026-07-19_r4,2026-07-19,4,Name a Studio Ghibli film,People & Entertainment,27,1,3,6,11,1,5
+2026-07-19_r5,2026-07-19,5,Name a bone in the human body,"Body, Health & Medicine",58,1,22,18,12,1,4
+2026-07-19_r6,2026-07-19,6,Name a card game,Sports & Games,78,1,30,27,14,1,5
+2026-07-19_r7,2026-07-19,7,Name a US president,"Work, Money & Society",45,1,10,12,15,2,5
+2026-07-20_r1,2026-07-20,1,Name a country in Asia,Country / Geography / Places,52,1,10,16,19,1,5
+2026-07-20_r2,2026-07-20,2,Name a venomous or poisonous animal,Animals & Nature,61,1,23,17,15,1,4
+2026-07-20_r3,2026-07-20,3,Name an herb or spice,Food & Drink,71,1,22,21,21,1,5
+2026-07-20_r4,2026-07-20,4,Name a Walt Disney Animation Studios feature film,People & Entertainment,62,1,22,16,15,1,7
+2026-07-20_r5,2026-07-20,5,Name a unit of measurement,"Science, Space & Tech",96,1,37,26,25,1,6
+2026-07-20_r6,2026-07-20,6,Name a city that has hosted the Summer or Winter Olympics,Country / Geography / Places,46,1,8,14,16,1,6
+2026-07-20_r7,2026-07-20,7,Name a type of flower,Animals & Nature,87,1,26,32,22,1,5
+2026-07-21_r1,2026-07-21,1,Name a landlocked country,Country / Geography / Places,45,1,9,16,13,2,4
+2026-07-21_r2,2026-07-21,2,Name a shark species,Animals & Nature,53,1,28,10,9,1,4
+2026-07-21_r3,2026-07-21,3,Name a cocktail,Food & Drink,94,1,25,42,19,2,5
+2026-07-21_r4,2026-07-21,4,Name a Harry Potter character,People & Entertainment,110,1,49,38,16,1,5
+2026-07-21_r5,2026-07-21,5,Name a moon of a planet in our solar system,"Science, Space & Tech",87,1,57,18,9,1,1
+2026-07-21_r6,2026-07-21,6,Name a martial art,Sports & Games,58,1,32,8,11,1,5
+2026-07-21_r7,2026-07-21,7,Name a mythical creature,People & Entertainment,97,1,40,29,20,2,5
+2026-07-22_r1,2026-07-22,1,Name a river in Europe,Country / Geography / Places,84,1,48,20,10,1,4
+2026-07-22_r2,2026-07-22,2,Name a penguin species,Animals & Nature,20,1,4,3,8,1,3
+2026-07-22_r3,2026-07-22,3,Name a breakfast cereal brand,Food & Drink,65,1,19,27,12,1,5
+2026-07-22_r4,2026-07-22,4,Name a James Bond film,People & Entertainment,27,1,0,5,15,1,5
+2026-07-22_r5,2026-07-22,5,Name a gemstone,"Science, Space & Tech",64,1,25,20,12,2,4
+2026-07-22_r6,2026-07-22,6,Name a board game,Sports & Games,90,1,30,35,18,1,5
+2026-07-22_r7,2026-07-22,7,Name a language spoken in Europe,"Words, Language & Numbers",79,1,31,24,16,2,5
+2026-07-23_r1,2026-07-23,1,Name a country with a Mediterranean coastline,Country / Geography / Places,22,1,4,7,5,1,4
+2026-07-23_r2,2026-07-23,2,Name a whale species,Animals & Nature,39,1,20,6,7,1,4
+2026-07-23_r3,2026-07-23,3,Name a tropical fruit,Food & Drink,55,1,27,12,10,1,4
+2026-07-23_r4,2026-07-23,4,Name a Scooby-Doo character,People & Entertainment,25,1,15,3,0,1,5
+2026-07-23_r5,2026-07-23,5,Name a type of cloud,Animals & Nature,35,1,11,11,7,2,3
+2026-07-23_r6,2026-07-23,6,Name a style of dance,People & Entertainment,92,1,44,25,16,2,4
+2026-07-23_r7,2026-07-23,7,Name a Roman emperor,"Work, Money & Society",95,1,65,15,8,2,4
+2026-07-24_r1,2026-07-24,1,Name a desert,Country / Geography / Places,53,1,28,12,8,1,3
+2026-07-24_r2,2026-07-24,2,Name a snake species,Animals & Nature,71,1,29,22,13,2,4
+2026-07-24_r3,2026-07-24,3,Name a coffee drink,Food & Drink,67,1,31,19,10,2,4
+2026-07-24_r4,2026-07-24,4,Name a video game console,Brands / Companies / Apps,61,1,28,14,13,2,3
+2026-07-24_r5,2026-07-24,5,Name a muscle in the human body,"Body, Health & Medicine",69,1,39,12,11,2,4
+2026-07-24_r6,2026-07-24,6,Name a style of hat,"Objects, Tools & Materials",65,1,27,23,10,1,3
+2026-07-24_r7,2026-07-24,7,Name a Shakespeare play,People & Entertainment,44,1,10,17,11,1,4
+2026-07-25_r1,2026-07-25,1,Name a former republic of the Soviet Union,Country / Geography / Places,17,2,2,2,7,1,3
+2026-07-25_r2,2026-07-25,2,Name a dinosaur,Animals & Nature,76,2,33,24,8,3,6
+2026-07-25_r3,2026-07-25,3,Name a pizza topping,Food & Drink,58,1,18,21,13,1,4
+2026-07-25_r4,2026-07-25,4,Name a TV sitcom,People & Entertainment,119,1,43,50,20,2,3
+2026-07-25_r5,2026-07-25,5,Name a programming language,"Science, Space & Tech",78,1,34,25,13,2,3
+2026-07-25_r6,2026-07-25,6,Name an Olympic track and field event,Sports & Games,44,1,15,7,16,1,4
+2026-07-25_r7,2026-07-25,7,Name a nut,Food & Drink,39,2,12,12,8,1,4
+2026-07-26_r1,2026-07-26,1,Name a mountain range,Country / Geography / Places,85,1,44,26,9,1,4
+2026-07-26_r2,2026-07-26,2,Name an insect,Animals & Nature,52,1,17,15,13,1,5
+2026-07-26_r3,2026-07-26,3,Name a soup,Food & Drink,58,1,15,18,20,1,3
+2026-07-26_r4,2026-07-26,4,Name a movie starring Tom Hanks,People & Entertainment,55,1,21,14,14,1,4
+2026-07-26_r5,2026-07-26,5,Name a shade of blue,"Words, Language & Numbers",52,1,18,12,13,2,6
+2026-07-26_r6,2026-07-26,6,Name a kitchen utensil,"Objects, Tools & Materials",57,1,18,18,12,1,7
+2026-07-26_r7,2026-07-26,7,Name a Norse god or goddess,People & Entertainment,41,1,17,11,8,1,3
+2026-07-27_r1,2026-07-27,1,Name a country where Spanish is an official language,Country / Geography / Places,21,1,0,7,9,1,3
+2026-07-27_r2,2026-07-27,2,Name a primate species,Animals & Nature,49,1,22,11,8,4,3
+2026-07-27_r3,2026-07-27,3,Name a candy bar,Food & Drink,61,1,26,19,10,1,4
+2026-07-27_r4,2026-07-27,4,Name a boy band,People & Entertainment,58,1,24,18,11,1,3
+2026-07-27_r5,2026-07-27,5,Name an organ of the human body,"Body, Health & Medicine",39,1,9,14,10,2,3
+2026-07-27_r6,2026-07-27,6,Name a yoga pose,Sports & Games,58,1,24,16,13,1,3
+2026-07-27_r7,2026-07-27,7,Name a US national park,Country / Geography / Places,63,1,31,13,14,1,3
+2026-07-28_r1,2026-07-28,1,Name a country that drives on the left,Country / Geography / Places,68,1,38,16,9,1,3
+2026-07-28_r2,2026-07-28,2,Name an amphibian,Animals & Nature,41,1,19,12,5,1,3
+2026-07-28_r3,2026-07-28,3,Name an ice cream flavor,Food & Drink,92,1,40,34,13,1,3
+2026-07-28_r4,2026-07-28,4,Name a Star Wars character,People & Entertainment,170,1,124,22,16,2,5
+2026-07-28_r5,2026-07-28,5,Name a collective noun for a group of animals (like 'murder' for crows),"Words, Language & Numbers",81,1,38,26,12,1,3
+2026-07-28_r6,2026-07-28,6,Name a gym exercise,Sports & Games,71,1,25,22,18,1,4
+2026-07-28_r7,2026-07-28,7,Name a classic French dish,Food & Drink,59,1,20,18,15,1,4
+2026-07-29_r1,2026-07-29,1,Name the capital city of an Asian country,Country / Geography / Places,55,1,14,18,16,1,5
+2026-07-29_r2,2026-07-29,2,Name a species of spider,Animals & Nature,50,1,21,12,12,1,3
+2026-07-29_r3,2026-07-29,3,Name a type of sandwich,Food & Drink,73,1,21,23,19,3,6
+2026-07-29_r4,2026-07-29,4,Name a Toy Story character,People & Entertainment,60,1,31,16,9,1,2
+2026-07-29_r5,2026-07-29,5,Name a cryptid (a creature like Bigfoot whose existence is claimed but unproven),People & Entertainment,70,1,37,17,11,1,3
+2026-07-29_r6,2026-07-29,6,Name a sport played with a racquet or paddle,Sports & Games,31,1,11,7,6,3,3
+2026-07-29_r7,2026-07-29,7,Name a Renaissance artist,People & Entertainment,61,1,30,14,10,2,4
+2026-07-30_r1,2026-07-30,1,"Name a country whose flag uses all three of red, white, and blue, and no other colors",Country / Geography / Places,25,1,4,3,11,1,5
+2026-07-30_r2,2026-07-30,2,Name a rodent,Animals & Nature,5,1,4,0,0,0,0
+2026-07-30_r4,2026-07-30,4,Name a Broadway musical,People & Entertainment,130,1,36,38,49,1,5
+2026-07-30_r5,2026-07-30,5,Name a metric (SI) prefix,"Science, Space & Tech",24,1,6,4,7,1,5
+2026-07-30_r6,2026-07-30,6,Name a type of knot,"Objects, Tools & Materials",55,1,21,16,12,1,4
+2026-07-30_r7,2026-07-30,7,Name an ancient civilization,"Work, Money & Society",81,1,41,22,9,1,7
+2026-07-31_r1,2026-07-31,1,Name a strait (a narrow sea passage between two landmasses),Country / Geography / Places,58,2,27,17,9,1,2
+2026-07-31_r2,2026-07-31,2,Name a creature that lives in the deep sea,Animals & Nature,53,2,20,19,10,1,1
+2026-07-31_r3,2026-07-31,3,Name a variety of chili pepper,Food & Drink,50,1,20,14,10,2,3
+2026-07-31_r4,2026-07-31,4,Name a Pokémon from the original 151,Sports & Games,151,1,15,89,37,1,8
+2026-07-31_r5,2026-07-31,5,"Name a phobia (its formal name, like 'arachnophobia')","Body, Health & Medicine",71,1,35,18,11,2,4
+2026-07-31_r6,2026-07-31,6,Name a world chess champion,Sports & Games,29,1,9,11,6,1,1
+2026-07-31_r7,2026-07-31,7,Name a famous ship (real or fictional),"Objects, Tools & Materials",87,1,39,31,13,2,1
+2026-08-01_r1,2026-08-01,1,Name a country in the European Union,Country / Geography / Places,27,1,3,8,10,1,4
+2026-08-01_r2,2026-08-01,2,Name an owl species,Animals & Nature,44,1,25,9,6,1,2
+2026-08-01_r3,2026-08-01,3,Name a type of cake,Food & Drink,61,1,16,20,17,2,5
+2026-08-01_r4,2026-08-01,4,Name a DreamWorks Animation movie,People & Entertainment,54,1,17,19,11,2,4
+2026-08-01_r5,2026-08-01,5,Name a metal alloy,"Objects, Tools & Materials",61,1,36,11,7,3,3
+2026-08-01_r6,2026-08-01,6,Name a soccer club that has won the European Cup or Champions League,Sports & Games,24,1,2,7,8,2,4
+2026-08-01_r7,2026-08-01,7,Name a famous classical composer,People & Entertainment,118,2,63,39,9,2,3
+2026-08-02_r1,2026-08-02,1,Name a country with a monarchy,Country / Geography / Places,43,1,15,11,11,2,3
+2026-08-02_r2,2026-08-02,2,Name an animal whose name starts with H,Animals & Nature,46,1,20,13,7,2,3
+2026-08-02_r3,2026-08-02,3,Name a type of pie,Food & Drink,69,1,25,23,15,2,3
+2026-08-02_r4,2026-08-02,4,Name a Marvel Cinematic Universe movie,People & Entertainment,40,1,2,16,14,4,3
+2026-08-02_r5,2026-08-02,5,Name a species of tree,Animals & Nature,75,1,28,26,15,2,3
+2026-08-02_r6,2026-08-02,6,Name a tennis player who has won a Grand Slam singles title,Sports & Games,145,1,70,41,26,3,4
+2026-08-02_r7,2026-08-02,7,Name a famous painting,People & Entertainment,78,2,42,16,11,4,3
+2026-08-03_r1,2026-08-03,1,Name a US state,Country / Geography / Places,50,1,3,22,18,2,4
+2026-08-03_r2,2026-08-03,2,Name a freshwater fish,Animals & Nature,60,1,29,14,10,2,4
+2026-08-03_r3,2026-08-03,3,Name a type of dumpling,Food & Drink,46,1,20,11,9,2,3
+2026-08-03_r4,2026-08-03,4,Name a Nintendo video game franchise,Sports & Games,62,1,29,16,11,2,3
+2026-08-03_r5,2026-08-03,5,Name a weather phenomenon,Animals & Nature,50,1,19,12,11,2,5
+2026-08-03_r6,2026-08-03,6,Name a heavyweight boxing world champion,Sports & Games,77,1,52,10,11,1,2
+2026-08-03_r7,2026-08-03,7,Name a Dr. Seuss book,People & Entertainment,49,2,28,9,6,1,3
+2026-08-04_r1,2026-08-04,1,Name a country in the Middle East,Country / Geography / Places,17,1,2,1,8,1,4
+2026-08-04_r2,2026-08-04,2,Name a parrot species,Animals & Nature,41,1,19,10,6,2,3
+2026-08-04_r3,2026-08-04,3,Name a condiment,Food & Drink,68,1,16,27,19,2,3
+2026-08-04_r4,2026-08-04,4,Name a Batman villain,People & Entertainment,61,1,28,19,7,2,4
+2026-08-04_r5,2026-08-04,5,Name a part of the human eye,"Body, Health & Medicine",35,1,12,8,9,2,3
+2026-08-04_r6,2026-08-04,6,Name a Formula 1 world champion,Sports & Games,35,1,9,10,11,1,3
+2026-08-04_r7,2026-08-04,7,Name a Stephen King novel,People & Entertainment,63,1,22,25,10,2,3
+2026-08-05_r1,2026-08-05,1,Name a country whose name starts with S,Country / Geography / Places,28,1,6,8,8,2,3
+2026-08-05_r2,2026-08-05,2,Name a crab or other crustacean,Animals & Nature,40,1,19,7,8,2,3
+2026-08-05_r3,2026-08-05,3,Name a cooking method,Food & Drink,45,1,12,13,13,2,4
+2026-08-05_r4,2026-08-05,4,Name a Simpsons character,People & Entertainment,102,1,47,32,17,1,4
+2026-08-05_r5,2026-08-05,5,Name a state of matter,"Science, Space & Tech",12,1,6,1,0,1,3
+2026-08-05_r6,2026-08-05,6,Name a position in American football,Sports & Games,31,1,7,5,13,2,3
+2026-08-05_r7,2026-08-05,7,Name a Steven Spielberg movie,People & Entertainment,37,1,6,13,12,2,3
+2026-08-06_r1,2026-08-06,1,Name an African capital city,Country / Geography / Places,60,1,21,20,12,3,3
+2026-08-06_r2,2026-08-06,2,Name a type of waterfowl,Animals & Nature,52,1,19,21,4,2,5
+2026-08-06_r3,2026-08-06,3,Name a Mexican dish,Food & Drink,60,1,21,18,11,3,6
+2026-08-06_r4,2026-08-06,4,Name a Disney villain,People & Entertainment,88,1,51,21,7,2,6
+2026-08-06_r5,2026-08-06,5,Name a geometric shape,"Science, Space & Tech",73,1,26,26,14,1,5
+2026-08-06_r6,2026-08-06,6,Name a country that has hosted the FIFA World Cup,Country / Geography / Places,19,1,2,2,9,1,4
+2026-08-06_r7,2026-08-06,7,Name a famous poet,People & Entertainment,104,1,56,26,13,3,5
+2026-08-07_r1,2026-08-07,1,Name a Caribbean island,Country / Geography / Places,59,1,30,15,7,1,5
+2026-08-07_r2,2026-08-07,2,Name a beetle,Animals & Nature,48,1,24,14,5,2,2
+2026-08-07_r3,2026-08-07,3,Name a type of salad,Food & Drink,53,1,16,20,9,2,5
+2026-08-07_r4,2026-08-07,4,Name a Saturday Night Live cast member,People & Entertainment,99,1,31,44,15,3,5
+2026-08-07_r5,2026-08-07,5,Name a vitamin or dietary mineral,"Body, Health & Medicine",30,1,2,10,10,2,5
+2026-08-07_r6,2026-08-07,6,Name an NFL team,Sports & Games,32,1,2,3,21,0,5
+2026-08-07_r7,2026-08-07,7,Name a fairy tale,People & Entertainment,58,1,26,14,11,1,5
+2026-08-08_r1,2026-08-08,1,Name a country that no longer exists,Country / Geography / Places,74,1,40,22,6,2,3
+2026-08-08_r2,2026-08-08,2,Name a horse breed,Animals & Nature,65,1,38,14,5,2,5
+2026-08-08_r3,2026-08-08,3,Name a Japanese dish,Food & Drink,65,1,33,16,9,2,4
+2026-08-08_r4,2026-08-08,4,Name a Shrek character,People & Entertainment,45,1,16,19,5,1,3
+2026-08-08_r5,2026-08-08,5,Name a space mission or program,"Science, Space & Tech",88,1,56,19,8,1,3
+2026-08-08_r6,2026-08-08,6,Name a golfer who has won a major championship,Sports & Games,224,2,164,41,10,2,5
+2026-08-08_r7,2026-08-08,7,Name a Roald Dahl book,People & Entertainment,33,1,15,8,4,1,4
+2026-08-09_r1,2026-08-09,1,Name a world capital city south of the equator,Country / Geography / Places,44,1,19,13,6,3,2
+2026-08-09_r2,2026-08-09,2,Name a lizard species,Animals & Nature,46,1,16,19,4,2,4
+2026-08-09_r3,2026-08-09,3,Name a type of pastry or doughnut,Food & Drink,67,1,16,17,26,2,5
+2026-08-09_r4,2026-08-09,4,Name a Grammy Album of the Year winner,People & Entertainment,68,1,20,26,18,1,2
+2026-08-09_r5,2026-08-09,5,Name a human hormone,"Body, Health & Medicine",49,1,25,11,6,2,4
+2026-08-09_r6,2026-08-09,6,Name a sport or discipline ever contested or demonstrated at the Winter Olympics,Sports & Games,38,2,8,14,7,3,4
+2026-08-09_r7,2026-08-09,7,Name a 2026 movie that had grossed at least $200 million worldwide by August 8,People & Entertainment,24,2,3,6,7,1,5
+2026-08-10_r1,2026-08-10,1,Name a country that shares a land or maritime border with Russia,Country / Geography / Places,16,1,2,2,6,2,3
+2026-08-10_r2,2026-08-10,2,Name a farm animal,Animals & Nature,49,1,8,21,12,1,6
+2026-08-10_r3,2026-08-10,3,Name a rice dish,Food & Drink,50,1,15,16,12,2,4
+2026-08-10_r4,2026-08-10,4,Name a talk show host,People & Entertainment,62,1,18,22,13,3,5
+2026-08-10_r5,2026-08-10,5,Name a web browser,"Science, Space & Tech",46,1,24,11,3,3,4
+2026-08-10_r6,2026-08-10,6,Name a first-billed actor in a Christopher Nolan-directed feature film,People & Entertainment,11,0,2,2,4,0,3
+2026-08-10_r7,2026-08-10,7,"Name a movie James Cameron directed, wrote, or produced",People & Entertainment,22,1,6,7,5,1,2
+2026-08-11_r1,2026-08-11,1,Name a sovereign country whose flag contains both red and white,Country / Geography / Places,111,2,45,40,16,2,6
+2026-08-11_r2,2026-08-11,2,Name an animal threatened with extinction,Animals & Nature,105,1,46,29,22,2,5
+2026-08-11_r3,2026-08-11,3,Name a cut of beef,Food & Drink,47,1,12,16,13,1,4
+2026-08-11_r4,2026-08-11,4,Name a girl group,People & Entertainment,97,1,38,39,12,2,5
+2026-08-11_r5,2026-08-11,5,Name a famous scientist,People & Entertainment,102,1,34,35,23,2,7
+2026-08-11_r6,2026-08-11,6,Name an arcade game,Sports & Games,104,1,36,40,20,2,5
+2026-08-11_r7,2026-08-11,7,Name a team that played in the 2026 FIFA World Cup,Sports & Games,48,1,8,14,16,1,8
+2026-08-12_r1,2026-08-12,1,Name a language with more than 50 million total speakers,"Words, Language & Numbers",37,1,8,12,9,2,5
+2026-08-12_r2,2026-08-12,2,Name a nocturnal animal,Animals & Nature,107,2,33,43,23,2,4
+2026-08-12_r3,2026-08-12,3,Name a breakfast food or drink,Food & Drink,105,1,33,30,32,2,7
+2026-08-12_r4,2026-08-12,4,Name a member of the Avengers,People & Entertainment,87,1,40,27,14,1,4
+2026-08-12_r5,2026-08-12,5,Name a branch of science ending in -ology,"Science, Space & Tech",95,1,37,34,18,1,4
+2026-08-12_r6,2026-08-12,6,Name a religion with more than one million followers,"Work, Money & Society",58,2,31,12,7,1,5
+2026-08-12_r7,2026-08-12,7,Name a country whose name ends in the letter A,Country / Geography / Places,74,1,18,34,15,1,5
+2026-08-13_r1,2026-08-13,1,Name a country that has a G in its name,Country / Geography / Places,45,2,9,16,14,1,3
+2026-08-13_r2,2026-08-13,2,Name a piece of furniture,"Objects, Tools & Materials",69,2,22,21,19,1,4
+2026-08-13_r3,2026-08-13,3,Name a current world leader (head of state or government),"Work, Money & Society",338,2,254,62,14,1,5
+2026-08-13_r4,2026-08-13,4,Name a horror movie franchise,People & Entertainment,205,1,112,55,29,2,6
+2026-08-13_r5,2026-08-13,5,Name a country that uses the dollar,Country / Geography / Places,35,2,17,7,5,1,3
+2026-08-13_r6,2026-08-13,6,Name an extreme sport,Sports & Games,94,2,42,27,17,2,4
+2026-08-13_r7,2026-08-13,7,Name a Ryan Gosling movie,People & Entertainment,30,1,9,9,7,1,3
+2026-08-14_r1,2026-08-14,1,Name a country with a four-letter English name,Country / Geography / Places,11,0,4,3,2,0,2
+2026-08-14_r2,2026-08-14,2,Name a type of turtle or tortoise,Animals & Nature,69,1,34,19,10,2,3
+2026-08-14_r3,2026-08-14,3,Name a soda brand,Food & Drink,98,1,50,20,20,2,5
+2026-08-14_r4,2026-08-14,4,Name an ice cream brand,Food & Drink,130,1,74,34,15,2,4
+2026-08-14_r5,2026-08-14,5,"Name a geologic eon, era, period, or epoch","Science, Space & Tech",57,1,27,15,9,2,3
+2026-08-14_r6,2026-08-14,6,Name a playground game,Sports & Games,88,1,29,25,27,2,4
+2026-08-14_r7,2026-08-14,7,Name a current national or shared currency,"Work, Money & Society",79,1,26,33,13,2,4
+2026-08-15_r1,2026-08-15,1,Name a country whose name starts with B,Country / Geography / Places,18,1,3,6,5,1,2
+2026-08-15_r2,2026-08-15,2,Name a marsupial,Animals & Nature,53,1,28,16,5,1,2
+2026-08-15_r3,2026-08-15,3,Name an Italian dish,Food & Drink,149,1,54,56,33,2,3
+2026-08-15_r4,2026-08-15,4,Name an official Disney Princess,People & Entertainment,13,0,1,2,6,0,4
+2026-08-15_r5,2026-08-15,5,Name a famous physicist,People & Entertainment,109,2,53,30,18,2,4
+2026-08-15_r6,2026-08-15,6,Name a current or former MLB team,Sports & Games,48,1,10,22,11,1,3
+2026-08-15_r7,2026-08-15,7,Name a fabric or textile,"Objects, Tools & Materials",99,1,26,37,30,2,3
+2026-08-16_r1,2026-08-16,1,Name a country whose name ends in the letter O,Country / Geography / Places,12,0,3,5,3,0,1
+2026-08-16_r2,2026-08-16,2,Name a sea,Country / Geography / Places,67,1,37,17,7,2,3
+2026-08-16_r3,2026-08-16,3,Name a songbird,Animals & Nature,61,1,21,20,13,3,3
+2026-08-16_r4,2026-08-16,4,Name a Chinese dish,Food & Drink,105,1,53,32,15,2,2
+2026-08-16_r5,2026-08-16,5,Name a Star Trek character,People & Entertainment,101,1,68,16,11,2,3
+2026-08-16_r6,2026-08-16,6,Name a medical specialty,"Body, Health & Medicine",54,1,12,20,15,2,4
+2026-08-16_r7,2026-08-16,7,Name a font,"Science, Space & Tech",73,1,32,22,12,3,3
+2026-08-17_r1,2026-08-17,1,Name a country bigger than Mexico (by area),Country / Geography / Places,12,1,2,2,3,0,4
+2026-08-17_r2,2026-08-17,2,Name a river in the Americas,Country / Geography / Places,84,1,36,34,10,1,2
+2026-08-17_r3,2026-08-17,3,Name an Indian dish,Food & Drink,120,1,64,37,13,2,3
+2026-08-17_r4,2026-08-17,4,Name a Looney Tunes character,People & Entertainment,47,1,22,8,11,2,3
+2026-08-17_r5,2026-08-17,5,Name a rock or mineral,"Science, Space & Tech",81,1,31,27,16,2,4
+2026-08-17_r6,2026-08-17,6,Name a piece of armor,"Objects, Tools & Materials",31,1,17,4,5,2,2
+2026-08-17_r7,2026-08-17,7,Name a type of tape,"Objects, Tools & Materials",40,2,16,12,5,3,2
+2026-08-18_r1,2026-08-18,1,Name a country that starts with the letter L,Country / Geography / Places,9,1,0,1,4,1,2
+2026-08-18_r2,2026-08-18,2,Name an island in the Mediterranean,Country / Geography / Places,134,1,81,33,14,2,3
+2026-08-18_r3,2026-08-18,3,Name an animal that hibernates,Animals & Nature,34,1,9,14,6,1,3
+2026-08-18_r4,2026-08-18,4,Name a Thai or Vietnamese dish,Food & Drink,87,1,58,13,11,2,2
+2026-08-18_r5,2026-08-18,5,Name a Pixar character,People & Entertainment,262,1,176,57,22,2,4
+2026-08-18_r6,2026-08-18,6,Name a planet or dwarf planet in our solar system,"Science, Space & Tech",17,1,3,4,4,1,4
+2026-08-18_r7,2026-08-18,7,Name a hairstyle,"Body, Health & Medicine",101,1,35,32,28,2,3
+2026-08-19_r1,2026-08-19,1,Name a country whose name starts with M,Country / Geography / Places,19,1,2,6,6,2,2
+2026-08-19_r2,2026-08-19,2,Name a mollusk or shellfish,Animals & Nature,41,1,12,13,8,3,4
+2026-08-19_r3,2026-08-19,3,Name a German dish,Food & Drink,63,1,29,14,14,2,3
+2026-08-19_r4,2026-08-19,4,Name a YouTuber with more than 100 million subscribers,People & Entertainment,17,2,6,4,2,1,2
+2026-08-19_r5,2026-08-19,5,Name a subatomic particle,"Science, Space & Tech",64,1,37,15,6,2,3
+2026-08-19_r6,2026-08-19,6,Name a country that has a Z in its name,Country / Geography / Places,17,1,4,4,3,1,4
+2026-08-19_r7,2026-08-19,7,Name a type of shoe,"Objects, Tools & Materials",83,1,19,31,26,2,4
+2026-08-20_r1,2026-08-20,1,Name a road or traffic sign,"Objects, Tools & Materials",96,2,41,27,21,1,4
+2026-08-20_r2,2026-08-20,2,Name a type of mushroom,Food & Drink,54,2,32,12,5,1,2
+2026-08-20_r3,2026-08-20,3,Name a sauce,Food & Drink,116,1,44,42,22,2,5
+2026-08-20_r4,2026-08-20,4,Name a gulf or bay,Country / Geography / Places,158,1,112,34,6,2,3
+2026-08-20_r5,2026-08-20,5,Name a type of energy,"Science, Space & Tech",41,1,14,14,9,1,2
+2026-08-20_r6,2026-08-20,6,Name a Premier League club,Sports & Games,51,1,13,16,14,2,5
+2026-08-20_r7,2026-08-20,7,Name a type of bag,"Objects, Tools & Materials",79,2,41,24,8,2,2
+2026-08-21_r1,2026-08-21,1,Name a Korean dish,Food & Drink,82,1,47,20,9,1,4
+2026-08-21_r2,2026-08-21,2,Name a lake,Country / Geography / Places,157,1,123,21,7,2,3
+2026-08-21_r3,2026-08-21,3,Name a movie Matt Damon appears in,People & Entertainment,76,1,39,23,9,1,3
+2026-08-21_r4,2026-08-21,4,Name a Lord of the Rings character,People & Entertainment,114,1,68,21,16,3,5
+2026-08-21_r5,2026-08-21,5,Name a famous person named Michael,People & Entertainment,126,1,82,23,13,3,4
+2026-08-21_r6,2026-08-21,6,Name a casino game,Sports & Games,51,1,30,12,3,1,4
+2026-08-21_r7,2026-08-21,7,Name a type of poem,"Words, Language & Numbers",78,1,45,16,11,2,3
+2026-08-22_r1,2026-08-22,1,Name a country with a coastline on the Indian Ocean,Country / Geography / Places,37,1,11,10,9,3,3
+2026-08-22_r2,2026-08-22,2,Name an animal that lives in the jungle,Animals & Nature,93,1,46,27,15,1,3
+2026-08-22_r3,2026-08-22,3,Name an apple variety,Food & Drink,93,1,69,13,4,1,5
+2026-08-22_r4,2026-08-22,4,Name a Friends character,People & Entertainment,82,1,53,14,6,2,6
+2026-08-22_r5,2026-08-22,5,Name a country music artist,People & Entertainment,253,2,162,50,28,3,8
+2026-08-22_r6,2026-08-22,6,Name an actor who has starred in a 2026 movie that grossed over $100 million worldwide,People & Entertainment,248,2,127,78,34,1,6
+2026-08-22_r7,2026-08-22,7,Name a punctuation mark or typographic symbol,"Words, Language & Numbers",60,1,29,11,11,4,4
+2026-08-23_r1,2026-08-23,1,Name a bottled water brand,Food & Drink,98,2,60,17,11,3,5
+2026-08-23_r2,2026-08-23,2,Name a country that was once part of the British Empire,Country / Geography / Places,73,1,26,21,19,1,5
+2026-08-23_r3,2026-08-23,3,Name a chocolate brand,Food & Drink,165,1,107,32,19,2,4
+2026-08-23_r4,2026-08-23,4,Name a PlayStation-exclusive franchise,Sports & Games,89,1,62,14,7,1,4
+2026-08-23_r5,2026-08-23,5,Name a type of graph or chart,"Science, Space & Tech",79,2,39,23,10,2,3
+2026-08-23_r6,2026-08-23,6,Name a sports movie,People & Entertainment,961,2,856,61,32,2,8
+2026-08-23_r7,2026-08-23,7,Name a top-25 anime (by MyAnimeList popularity),People & Entertainment,25,1,6,5,7,1,5
+2026-08-24_r1,2026-08-24,1,Name a country with a crescent on its flag,Country / Geography / Places,18,1,4,5,5,1,2
+2026-08-24_r2,2026-08-24,2,Name a math symbol,"Science, Space & Tech",72,2,37,17,9,2,5
+2026-08-24_r3,2026-08-24,3,Name a street food from anywhere in the world,Food & Drink,244,2,160,53,25,1,3
+2026-08-24_r4,2026-08-24,4,Name a character from The Office (US),People & Entertainment,80,2,48,10,15,1,4
+2026-08-24_r5,2026-08-24,5,Name a platform where you can scroll short-form videos,Brands / Companies / Apps,38,1,26,4,2,2,3
+2026-08-24_r6,2026-08-24,6,Name an animal that is a herbivore,Animals & Nature,135,2,81,33,12,2,5
+2026-08-24_r7,2026-08-24,7,Name a brass instrument,People & Entertainment,37,1,20,9,2,2,3
+2026-08-25_r1,2026-08-25,1,Name a country whose name starts with C,Country / Geography / Places,18,1,5,3,4,1,4
+2026-08-25_r2,2026-08-25,2,Name an animal that has a G in its name,Animals & Nature,233,2,147,47,26,2,9
+2026-08-25_r3,2026-08-25,3,Name a pancake or flatbread from any cuisine,Food & Drink,176,1,147,21,4,1,2
+2026-08-25_r4,2026-08-25,4,Name a Netflix original series,People & Entertainment,1245,2,973,233,28,1,8
+2026-08-25_r5,2026-08-25,5,Name a Hollywood director,People & Entertainment,366,2,282,42,31,2,7
+2026-08-25_r6,2026-08-25,6,Name a country with more than 100 million people,Country / Geography / Places,16,1,2,2,6,1,4
+2026-08-25_r7,2026-08-25,7,Name a craft or handicraft — a hobby where you make things by hand,Other / Abstract,118,1,72,28,12,1,4
+2026-08-26_r1,2026-08-26,1,Name a country where Christianity is the majority religion,Country / Geography / Places,117,2,28,38,37,2,10
+2026-08-26_r2,2026-08-26,2,Name a prehistoric mammal,Animals & Nature,114,1,85,21,4,1,2
+2026-08-26_r3,2026-08-26,3,Name a candy,Food & Drink,455,1,233,132,68,2,19
+2026-08-26_r4,2026-08-26,4,Name a logical fallacy,"Words, Language & Numbers",135,1,91,31,8,1,3
+2026-08-26_r5,2026-08-26,5,Name something found in a bathroom,"Objects, Tools & Materials",156,2,71,56,19,2,6
+2026-08-26_r6,2026-08-26,6,Name an NBA player in the Hall of Fame,Sports & Games,174,1,77,65,24,1,6
+2026-08-26_r7,2026-08-26,7,Name a holiday celebrated around the world,"Work, Money & Society",215,1,139,45,24,1,5
+2026-08-27_r1,2026-08-27,1,Name a berry,Food & Drink,104,1,79,10,7,3,4
+2026-08-27_r2,2026-08-27,2,Name an airline,Brands / Companies / Apps,207,2,159,29,11,2,4
+2026-08-27_r3,2026-08-27,3,Name a doughnut chain,Food & Drink,139,1,128,4,2,1,3
+2026-08-27_r4,2026-08-27,4,Name a language written in the Latin alphabet,"Words, Language & Numbers",215,2,185,14,10,1,3
+2026-08-27_r5,2026-08-27,5,Name a computer operating system,"Science, Space & Tech",238,2,209,15,6,1,5
+2026-08-27_r6,2026-08-27,6,Name an animal that lives in groups,Animals & Nature,188,2,115,40,25,1,5
+2026-08-27_r7,2026-08-27,7,Name a nursery rhyme,"Words, Language & Numbers",204,2,137,38,21,1,5
+2026-08-28_r1,2026-08-28,1,Name a country or territory with the Union Jack on its flag,Country / Geography / Places,20,1,9,4,2,1,3
+2026-08-28_r2,2026-08-28,2,Name a living bird that cannot fly,Animals & Nature,64,1,39,16,5,1,2
+2026-08-28_r3,2026-08-28,3,Name a dip,Food & Drink,110,1,39,36,29,1,4
+2026-08-28_r4,2026-08-28,4,Name a Game of Thrones character,People & Entertainment,572,1,463,82,19,1,6
+2026-08-28_r5,2026-08-28,5,Name a chemical element that is a gas at room temperature,"Science, Space & Tech",11,0,2,3,4,0,2
+2026-08-28_r6,2026-08-28,6,Name a Drake song,People & Entertainment,580,1,397,148,29,1,4
+2026-08-28_r7,2026-08-28,7,Name a famous museum,Country / Geography / Places,120,1,47,50,17,1,4
+2026-08-29_r1,2026-08-29,1,Name a fruit,Food & Drink,828,1,763,38,18,3,5
+2026-08-29_r2,2026-08-29,2,Name a type of wood,"Objects, Tools & Materials",152,2,114,25,8,1,2
+2026-08-29_r3,2026-08-29,3,Name a fermented food or drink,Food & Drink,108,1,77,18,7,1,4
+2026-08-29_r4,2026-08-29,4,Name a country that borders more than five other countries,Country / Geography / Places,34,1,12,11,6,1,3
+2026-08-29_r5,2026-08-29,5,Name a Microsoft application,Brands / Companies / Apps,336,2,231,75,22,2,4
+2026-08-29_r6,2026-08-29,6,Name a member of the Justice League,People & Entertainment,133,2,107,16,5,1,2
+2026-08-29_r7,2026-08-29,7,Name a type of paper,"Objects, Tools & Materials",176,2,57,82,28,1,6
+2026-08-30_r1,2026-08-30,1,Name a company in the S&P 500,Brands / Companies / Apps,500,2,265,87,126,4,16
+2026-08-30_r2,2026-08-30,2,Name an animal that has an X in its name,Animals & Nature,468,2,435,18,9,1,3
+2026-08-30_r3,2026-08-30,3,Name a curry,Food & Drink,144,1,88,30,18,1,6
+2026-08-30_r4,2026-08-30,4,Name a Sesame Street character,People & Entertainment,231,1,188,25,9,2,6
+2026-08-30_r5,2026-08-30,5,Name an Apple device,Brands / Companies / Apps,62,1,28,17,11,1,4
+2026-08-30_r6,2026-08-30,6,Name a position in soccer,Sports & Games,43,1,12,13,10,1,6
+2026-08-30_r7,2026-08-30,7,Name a Bible character,"Work, Money & Society",468,2,340,84,36,1,5
+2026-08-31_r1,2026-08-31,1,Name a national capital that is not its country's largest city,Country / Geography / Places,45,2,9,15,16,0,3
+2026-08-31_r2,2026-08-31,2,Name a vegetable (culinarily and technically),Food & Drink,261,1,170,53,31,0,6
+2026-08-31_r3,2026-08-31,3,Name a food served on a stick,Food & Drink,77,1,41,25,6,0,4
+2026-08-31_r4,2026-08-31,4,Name a fictional robot,People & Entertainment,210,2,116,72,14,0,6
+2026-08-31_r5,2026-08-31,5,Name an ancient Greek philosopher,People & Entertainment,357,1,312,32,9,0,3
+2026-08-31_r6,2026-08-31,6,Name a sport played over a net,Sports & Games,53,1,36,7,6,0,3
+2026-08-31_r7,2026-08-31,7,Name a country with an official state religion,Country / Geography / Places,44,1,17,14,9,0,3
+2026-09-01_r1,2026-09-01,1,Name a country in Oceania,Country / Geography / Places,18,1,6,6,3,0,2
+2026-09-01_r2,2026-09-01,2,Name an animal whose name starts with B (breeds count too),Animals & Nature,2494,1,2393,67,27,0,6
+2026-09-01_r3,2026-09-01,3,Name a deep fried food,Food & Drink,584,1,514,48,17,0,4
+2026-09-01_r4,2026-09-01,4,Name a Transformers character,People & Entertainment,984,1,908,60,12,0,3
+2026-09-01_r5,2026-09-01,5,Name a member of the Beatles,People & Entertainment,10,1,4,1,2,0,2
+2026-09-01_r6,2026-09-01,6,Name a country that has territories or dependencies,Country / Geography / Places,35,1,17,8,6,0,3
+2026-09-01_r7,2026-09-01,7,"Name an American airline (U.S.-based, past or present)",Brands / Companies / Apps,2166,1,2144,11,6,0,4
+2026-09-02_r1,2026-09-02,1,Name a type of gun (types and models both count),"Objects, Tools & Materials",297,1,222,46,24,0,4
+2026-09-02_r2,2026-09-02,2,Name a creature you might find in a tide pool,Animals & Nature,135,1,99,14,17,0,4
+2026-09-02_r3,2026-09-02,3,Name an HBO show,People & Entertainment,718,1,528,149,36,0,4
+2026-09-02_r4,2026-09-02,4,Name a DreamWorks animated character,People & Entertainment,622,1,391,192,31,0,7
+2026-09-02_r5,2026-09-02,5,Name a country that was an ally of the Soviet Union during the Cold War,Country / Geography / Places,38,1,13,13,8,0,3
+2026-09-02_r6,2026-09-02,6,Name an athlete with multiple Olympic gold medals,Sports & Games,1071,2,701,338,27,0,3
+2026-09-02_r7,2026-09-02,7,Name a chess term,Sports & Games,467,1,363,67,32,0,4
+2026-09-03_r1,2026-09-03,1,Name a capital city in the Americas,Country / Geography / Places,59,1,30,15,9,0,4
+2026-09-03_r2,2026-09-03,2,Name an animal known for camouflage,Animals & Nature,166,1,120,31,12,0,2
+2026-09-03_r3,2026-09-03,3,Name a country that fought in World War II,Country / Geography / Places,77,2,39,11,17,0,8
+2026-09-03_r4,2026-09-03,4,Name a language that is an official language of a European country,"Words, Language & Numbers",149,1,103,25,15,0,5
+2026-09-03_r5,2026-09-03,5,Name an astronaut or cosmonaut,People & Entertainment,982,1,905,63,11,0,2
+2026-09-03_r6,2026-09-03,6,Name a block in Minecraft,Sports & Games,428,2,237,135,42,0,12
+2026-09-03_r7,2026-09-03,7,Name a country smaller than Belgium (by area),Country / Geography / Places,62,1,38,13,7,0,3
+2026-09-04_r1,2026-09-04,1,Name a European country,Country / Geography / Places,55,1,9,22,17,0,6
+2026-09-04_r2,2026-09-04,2,Name a living mammal native to Africa,Animals & Nature,225,1,147,53,18,1,5
+2026-09-04_r3,2026-09-04,3,Name an American fast food chain,Food & Drink,891,1,791,74,18,0,7
+2026-09-04_r4,2026-09-04,4,Name a Taylor Swift song,People & Entertainment,384,1,237,103,37,0,6
+2026-09-04_r5,2026-09-04,5,Name a country that celebrates an independence day,Country / Geography / Places,166,1,78,56,28,0,3
+2026-09-04_r6,2026-09-04,6,Name a game in Wii Sports or Wii Sports Resort,Sports & Games,43,1,21,10,8,0,3
+2026-09-04_r7,2026-09-04,7,Name a palindrome that's a real English dictionary word,"Words, Language & Numbers",239,1,183,25,24,0,6
+2026-09-05_r1,2026-09-05,1,Name a national capital city that starts with B,Country / Geography / Places,28,1,6,11,7,0,3
+2026-09-05_r2,2026-09-05,2,Name a mammal or reptile that lives in the desert,Animals & Nature,288,2,211,58,12,1,4
+2026-09-05_r3,2026-09-05,3,Name a type of cookie (brands don't count),Food & Drink,374,2,316,40,11,0,5
+2026-09-05_r4,2026-09-05,4,Name a Seinfeld character,People & Entertainment,361,1,317,34,5,0,4
+2026-09-05_r5,2026-09-05,5,Name a type of engineering,"Science, Space & Tech",170,1,105,40,18,0,6
+2026-09-05_r6,2026-09-05,6,Name a unit of distance,"Science, Space & Tech",285,1,261,13,3,0,7
+2026-09-05_r7,2026-09-05,7,Name a medical instrument,"Body, Health & Medicine",323,2,226,64,25,0,6
+2026-09-06_r1,2026-09-06,1,Name a luxury watch brand,Brands / Companies / Apps,507,2,461,28,15,0,1
+2026-09-06_r2,2026-09-06,2,Name a mammal with stripes,Animals & Nature,218,1,176,32,7,0,2
+2026-09-06_r3,2026-09-06,3,Name a style or cut of jeans,"Objects, Tools & Materials",108,1,39,41,21,0,6
+2026-09-06_r4,2026-09-06,4,Name a Disney song,People & Entertainment,1766,1,1522,195,43,0,5
+2026-09-06_r5,2026-09-06,5,Name a mode of transportation,"Objects, Tools & Materials",808,1,596,169,36,0,6
+2026-09-06_r6,2026-09-06,6,Name a type of home or dwelling,"Objects, Tools & Materials",374,2,280,61,27,0,4
+2026-09-06_r7,2026-09-06,7,Name a country whose name starts with T,Country / Geography / Places,12,0,2,4,4,0,2
+2026-09-07_r1,2026-09-07,1,Name a country where English is an official language,Country / Geography / Places,62,1,24,23,10,0,4
+2026-09-07_r2,2026-09-07,2,Name an animal that lives in the Arctic or Antarctica,Animals & Nature,687,1,620,45,17,0,4
+2026-09-07_r3,2026-09-07,3,Name a dead language,"Words, Language & Numbers",1387,1,1368,9,6,0,3
+2026-09-07_r4,2026-09-07,4,Name a Mario character,Sports & Games,3147,1,3077,53,10,0,6
+2026-09-07_r5,2026-09-07,5,Name a country with the letter Y in its name,Country / Geography / Places,29,1,10,4,9,0,5
+2026-09-07_r6,2026-09-07,6,"Name a sport played with a stick, bat, or club",Sports & Games,166,1,140,13,8,0,4
+2026-09-07_r7,2026-09-07,7,Name a type of bicycle,"Objects, Tools & Materials",121,2,78,22,14,0,5
+2026-09-08_r1,2026-09-08,1,"Name a city in Canada with over 100,000 people",Country / Geography / Places,76,1,33,28,9,0,5
+2026-09-08_r2,2026-09-08,2,Name an animal with a shell,Animals & Nature,1007,1,967,25,10,0,4
+2026-09-08_r3,2026-09-08,3,Name a Middle Eastern dish,Food & Drink,841,1,803,22,11,0,4
+2026-09-08_r4,2026-09-08,4,Name a Breaking Bad character,People & Entertainment,206,1,165,29,7,0,4
+2026-09-08_r5,2026-09-08,5,Name a war fought in the 20th century,"Work, Money & Society",1069,2,1008,38,18,0,3
+2026-09-08_r6,2026-09-08,6,Name a country that borders Brazil,Country / Geography / Places,10,0,1,3,5,0,1
+2026-09-08_r7,2026-09-08,7,Name a mobile game with over 100 million downloads,Sports & Games,446,1,369,46,18,0,12
+2026-09-09_r1,2026-09-09,1,Name a city in California,Country / Geography / Places,563,2,498,45,15,0,3
+2026-09-09_r2,2026-09-09,2,Name an animal with horns or antlers,Animals & Nature,783,2,739,31,6,0,5
+2026-09-09_r3,2026-09-09,3,Name a Spanish or Portuguese dish,Food & Drink,841,2,801,28,8,0,2
+2026-09-09_r4,2026-09-09,4,Name an aquatic mammal,Animals & Nature,353,2,319,20,8,0,4
+2026-09-09_r5,2026-09-09,5,Name a carnivorous mammal,Animals & Nature,1439,2,1334,74,22,0,7
+2026-09-09_r6,2026-09-09,6,Name a video game genre,Sports & Games,246,1,189,37,13,0,6
+2026-09-09_r7,2026-09-09,7,Name a street suffix (like Street or Avenue),Country / Geography / Places,547,1,494,40,7,0,5
+2026-09-10_r1,2026-09-10,1,Name someone with over 100 million Instagram followers,People & Entertainment,34,1,0,10,14,0,9
+2026-09-10_r2,2026-09-10,2,Name a black and white mammal or bird,Animals & Nature,390,1,360,19,3,0,7
+2026-09-10_r3,2026-09-10,3,Name a type of skincare product,"Objects, Tools & Materials",337,1,241,68,19,0,8
+2026-09-10_r4,2026-09-10,4,Name a video game that has earned over $1 billion,Sports & Games,154,1,73,56,19,0,5
+2026-09-10_r5,2026-09-10,5,Name a Roman god or goddess,People & Entertainment,342,1,292,33,8,0,8
+2026-09-10_r6,2026-09-10,6,Name a golf term,Sports & Games,855,1,702,105,34,0,13
+2026-09-10_r7,2026-09-10,7,Name a literary genre,"Words, Language & Numbers",1361,1,1243,84,25,0,8
+2026-09-11_r1,2026-09-11,1,Name a city with more than 10 million people in its metro area,Country / Geography / Places,152,2,102,30,9,0,9
+2026-09-11_r2,2026-09-11,2,"Name a sacred text of Christianity, Islam, Judaism, Hinduism, or Buddhism","Work, Money & Society",978,2,914,50,9,0,3
+2026-09-11_r3,2026-09-11,3,Name a protagonist of a Marvel Cinematic Universe movie,People & Entertainment,33,1,2,12,10,0,8
+2026-09-11_r4,2026-09-11,4,Name a country whose name starts with P,Country / Geography / Places,10,0,1,3,3,0,3
+2026-09-11_r5,2026-09-11,5,Name a part of the human brain,"Body, Health & Medicine",761,1,712,31,14,0,3
+2026-09-11_r6,2026-09-11,6,Name a unit of weight or mass,"Science, Space & Tech",344,2,312,21,3,0,6
+2026-09-11_r7,2026-09-11,7,Name a Shakespeare protagonist,People & Entertainment,74,1,44,21,4,0,4
+2026-09-12_r1,2026-09-12,1,Name a country whose name starts with I,Country / Geography / Places,9,0,1,1,5,0,2
+2026-09-12_r2,2026-09-12,2,Name a delivery service,Brands / Companies / Apps,1225,2,1205,11,3,0,4
+2026-09-12_r3,2026-09-12,3,Name a country in Eastern Europe,Country / Geography / Places,21,1,1,10,6,0,3
+2026-09-12_r4,2026-09-12,4,Name a word for a huge number (million or bigger),"Science, Space & Tech",212,1,199,5,3,1,3
+2026-09-12_r5,2026-09-12,5,Name a tool you would find in a toolbox,"Objects, Tools & Materials",627,1,596,23,4,0,3
+2026-09-12_r6,2026-09-12,6,Name a chemical element lighter than iron,"Science, Space & Tech",25,1,8,10,4,0,2
+2026-09-12_r7,2026-09-12,7,Name a sport played without a ball,Sports & Games,1245,2,1201,34,6,0,2
+2026-09-13_r1,2026-09-13,1,Name a Google product,Brands / Companies / Apps,939,2,712,180,39,0,6
+2026-09-13_r2,2026-09-13,2,Name an animal that can top 40 mph (65 km/h),Animals & Nature,120,1,41,54,21,0,3
+2026-09-13_r3,2026-09-13,3,Name a grain or cereal crop,Food & Drink,254,1,205,34,9,0,5
+2026-09-13_r4,2026-09-13,4,"Name a character from Avatar: The Last Airbender (the original series, not Korra)",People & Entertainment,180,1,100,57,16,1,5
+2026-09-13_r5,2026-09-13,5,Name a country with both a G and an A in its name,Country / Geography / Places,36,1,2,24,8,0,1
+2026-09-13_r6,2026-09-13,6,Name a theme park chain,Brands / Companies / Apps,104,1,67,27,5,0,4
+2026-09-13_r7,2026-09-13,7,Name a literary device,"Words, Language & Numbers",645,1,409,116,113,0,6
+2026-09-14_r1,2026-09-14,1,Name a modern country that Alexander the Great's empire reached,Country / Geography / Places,25,1,4,9,7,0,4
+2026-09-14_r2,2026-09-14,2,Name a mammal that lives underground,Animals & Nature,860,1,771,69,14,0,5
+2026-09-14_r3,2026-09-14,3,Name a legume,Food & Drink,303,1,228,56,10,1,7
+2026-09-14_r4,2026-09-14,4,Name a country whose national flag has exactly two colors,Country / Geography / Places,37,1,4,13,14,0,5
+2026-09-14_r5,2026-09-14,5,Name an office supply,"Objects, Tools & Materials",335,1,76,195,55,0,8
+2026-09-14_r6,2026-09-14,6,Name a movie starring Timothée Chalamet,People & Entertainment,25,1,5,5,9,0,5
+2026-09-14_r7,2026-09-14,7,Name a New York Times game,Sports & Games,33,1,14,11,3,0,4
+2026-09-15_r1,2026-09-15,1,Name something you drink out of,"Objects, Tools & Materials",148,1,60,52,27,0,8
+2026-09-15_r2,2026-09-15,2,Name a fruit with a core,Food & Drink,31,1,12,12,2,1,3
+2026-09-15_r3,2026-09-15,3,Name a leafy green,Food & Drink,169,1,103,43,18,0,4
+2026-09-15_r4,2026-09-15,4,Name a film directed by Wes Anderson,People & Entertainment,23,1,8,3,7,0,4
+2026-09-15_r5,2026-09-15,5,Name something in a first aid kit,"Objects, Tools & Materials",104,1,28,54,17,0,4
+2026-09-15_r6,2026-09-15,6,Name a type of diet,Food & Drink,289,1,151,95,32,0,10
+2026-09-15_r7,2026-09-15,7,Name a country with an animal on its flag,Country / Geography / Places,26,1,4,16,4,0,1
+2026-09-16_r1,2026-09-16,1,"Name a domesticated animal (kinds of animal, not breeds)",Animals & Nature,186,2,76,79,20,0,9
+2026-09-16_r2,2026-09-16,2,Name a cat breed (coat patterns don't count),Animals & Nature,135,1,91,32,7,0,4
+2026-09-16_r3,2026-09-16,3,Name a Water-type Pokémon,Sports & Games,161,2,54,65,31,0,9
+2026-09-16_r4,2026-09-16,4,Name a movie starring Will Smith,People & Entertainment,38,1,7,12,13,0,5
+2026-09-16_r5,2026-09-16,5,Name a household chore,"Work, Money & Society",226,1,85,101,32,0,7
+2026-09-16_r6,2026-09-16,6,Name a country with two syllables (English pronunciation; constituent countries don't count),Country / Geography / Places,55,1,1,23,26,0,4
+2026-09-16_r7,2026-09-16,7,Name a modern country that was partly ruled by the Roman Empire (constituent countries don't count),Country / Geography / Places,49,2,5,27,8,0,7
+2026-09-17_r1,2026-09-17,1,Name a current Fortune 500 CEO,"Work, Money & Society",511,2,433,65,5,0,6
+2026-09-17_r2,2026-09-17,2,Name a word for a baby animal,"Words, Language & Numbers",233,2,143,59,18,0,11
+2026-09-17_r3,2026-09-17,3,Name a country that has nuclear weapons (constituent countries don't count),Country / Geography / Places,9,0,1,1,3,0,4
+2026-09-17_r4,2026-09-17,4,Name a calisthenics exercise (bodyweight exercises only),Sports & Games,613,2,401,139,64,0,7
+2026-09-17_r5,2026-09-17,5,"Name an article of clothing (jewelry, glasses and bags don't count)","Objects, Tools & Materials",2276,2,1283,680,295,0,16
+2026-09-17_r6,2026-09-17,6,Name a social media platform that's still operating,Brands / Companies / Apps,248,2,139,79,21,0,7
+2026-09-17_r7,2026-09-17,7,Name a gas found in Earth's atmosphere,"Science, Space & Tech",201,2,149,37,10,0,3
+2026-09-18_r1,2026-09-18,1,Name a country that borders India by land or sea,Country / Geography / Places,11,0,3,4,2,0,2
+2026-09-18_r2,2026-09-18,2,Name an occupation that involves working with children (the job itself must focus on kids),"Work, Money & Society",264,2,175,56,26,0,5
+2026-09-18_r3,2026-09-18,3,Name an animal that produces its own light,Animals & Nature,107,2,75,23,4,0,3
+2026-09-18_r4,2026-09-18,4,Name a Michael Jackson song,People & Entertainment,487,2,425,38,17,0,5
+2026-09-18_r5,2026-09-18,5,Name another English word for a nose (any creature's counts),"Words, Language & Numbers",50,2,26,11,8,0,3
+2026-09-18_r6,2026-09-18,6,Name a Pixar protagonist (co-leads count),People & Entertainment,109,2,52,28,19,0,8
+2026-09-18_r7,2026-09-18,7,Name a type of building used for prayer,"Work, Money & Society",77,2,43,23,5,0,4
+2026-09-19_r1,2026-09-19,1,Name an area in a school,Country / Geography / Places,445,1,324,95,18,0,7
+2026-09-19_r2,2026-09-19,2,Name a national capital city that starts with A or C,Country / Geography / Places,30,1,9,12,4,0,4
+2026-09-19_r3,2026-09-19,3,Name a type of milk,Food & Drink,159,1,116,23,13,0,6
+2026-09-19_r4,2026-09-19,4,Name a Queen song,People & Entertainment,262,1,235,12,9,0,5
+2026-09-19_r5,2026-09-19,5,Name a sport that involves catching a ball,Sports & Games,179,1,150,17,7,0,4
+2026-09-19_r6,2026-09-19,6,Name a rank in the military,"Work, Money & Society",780,2,720,42,11,0,5
+2026-09-19_r7,2026-09-19,7,Name a shade of green,"Words, Language & Numbers",339,1,281,38,14,0,5
+2026-09-20_r1,2026-09-20,1,Name a type of door,"Objects, Tools & Materials",222,1,162,34,20,0,5
+2026-09-20_r2,2026-09-20,2,Name something you can sweeten coffee with,Food & Drink,176,2,121,30,18,0,5
+2026-09-20_r3,2026-09-20,3,Name a place people keep or hide cash,Country / Geography / Places,175,1,111,35,22,0,6
+2026-09-20_r4,2026-09-20,4,Name a country with stripes on its flag,Country / Geography / Places,148,2,21,71,50,0,4
+2026-09-20_r5,2026-09-20,5,Name a disease that has a vaccine,"Body, Health & Medicine",202,1,158,21,16,0,6
+2026-09-20_r6,2026-09-20,6,Name a boxing weight class,Sports & Games,23,1,7,5,6,0,4
+2026-09-20_r7,2026-09-20,7,"Name a pattern or print (for example, stripes)",Other / Abstract,648,1,551,81,12,1,2
+2026-09-21_r1,2026-09-21,1,Name the most widely spoken language of an Asian country,"Words, Language & Numbers",35,2,5,11,12,0,5
+2026-09-21_r2,2026-09-21,2,Name a mammal or reptile that lives in rivers,Animals & Nature,479,2,437,27,8,0,5
+2026-09-21_r3,2026-09-21,3,Name a city in Japan,Country / Geography / Places,864,2,775,71,12,0,4
+2026-09-21_r4,2026-09-21,4,Name a space on a Monopoly board (US/UK),Sports & Games,62,1,30,15,9,0,7
+2026-09-21_r5,2026-09-21,5,Name a chemical element whose name ends in -ium,"Science, Space & Tech",79,1,46,17,10,0,5
+2026-09-21_r6,2026-09-21,6,Name a part of a smartphone you can see or touch (accessories don't count),"Objects, Tools & Materials",66,2,18,27,12,0,7
+2026-09-21_r7,2026-09-21,7,Name a country with both a U and an S in its name,Country / Geography / Places,21,1,2,4,8,0,6
+2026-09-22_r1,2026-09-22,1,Name a salad dressing,Food & Drink,257,1,216,30,7,0,3
+2026-09-22_r2,2026-09-22,2,Name a language named after a country (constituent countries count; for example England → English),"Words, Language & Numbers",116,2,55,37,16,0,6
+2026-09-22_r3,2026-09-22,3,Name a current top 200 website (by Tranco; named sites and services only),Brands / Companies / Apps,114,1,53,37,14,0,9
+2026-09-22_r4,2026-09-22,4,Name a search engine,Brands / Companies / Apps,584,1,555,22,4,0,2
+2026-09-22_r5,2026-09-22,5,Name a field of math,"Science, Space & Tech",461,1,406,43,6,0,5
+2026-09-22_r6,2026-09-22,6,Name a sunglasses brand (has a label line),Brands / Companies / Apps,1382,1,1287,71,17,0,6
+2026-09-22_r7,2026-09-22,7,Name a facial hair style,"Body, Health & Medicine",122,1,92,17,9,0,3
+2026-09-23_r1,2026-09-23,1,Name a way to prepare eggs,Food & Drink,259,2,199,36,12,0,10
+2026-09-23_r2,2026-09-23,2,Name a country whose name starts with A,Country / Geography / Places,11,0,1,4,3,0,3
+2026-09-23_r3,2026-09-23,3,Name a celebrity chef,People & Entertainment,2104,1,1996,90,13,0,4
+2026-09-23_r4,2026-09-23,4,Name a building material,"Objects, Tools & Materials",880,1,802,60,12,0,5
+2026-09-23_r5,2026-09-23,5,Name a phone carrier,Brands / Companies / Apps,3936,2,3862,58,10,0,4
+2026-09-23_r6,2026-09-23,6,Name a computer part (accessories don't count),"Objects, Tools & Materials",293,1,251,20,16,0,5
+2026-09-23_r7,2026-09-23,7,Name something sprayed out of a can (pump bottles don't count),"Objects, Tools & Materials",198,1,155,26,12,0,4
+2026-09-24_r1,2026-09-24,1,"Name a US city with over 100,000 people",Country / Geography / Places,348,1,73,179,80,0,15
+2026-09-24_r2,2026-09-24,2,Name a country that borders China,Country / Geography / Places,14,0,1,3,6,0,4
+2026-09-24_r3,2026-09-24,3,Name a kitchen appliance (something powered),"Objects, Tools & Materials",151,1,101,28,14,0,7
+2026-09-24_r4,2026-09-24,4,Name a villain from a Marvel Cinematic Universe movie,People & Entertainment,222,1,165,41,13,0,2
+2026-09-24_r5,2026-09-24,5,Name an animal without the letter A in its name (breeds count too),Animals & Nature,9373,1,9128,202,32,0,10
+2026-09-24_r6,2026-09-24,6,Name a mobile phone brand,Brands / Companies / Apps,581,1,547,24,5,0,4
+2026-09-24_r7,2026-09-24,7,"Name a platform people use to listen to music (apps and services, not devices)",Brands / Companies / Apps,585,1,535,37,9,0,3
+2026-09-25_r1,2026-09-25,1,Name a country with three syllables (English pronunciation),Country / Geography / Places,83,1,14,40,22,0,6
+2026-09-25_r2,2026-09-25,2,Name a country without the letter A in its name,Country / Geography / Places,31,1,2,11,10,0,7
+2026-09-25_r3,2026-09-25,3,Name the most widely spoken language of any African country,"Words, Language & Numbers",35,2,6,19,4,0,4
+2026-09-25_r4,2026-09-25,4,Name a video game that includes Mario,Sports & Games,256,1,184,46,20,0,5
+2026-09-25_r5,2026-09-25,5,Name an international airport (no airport codes),Country / Geography / Places,2025,1,1880,119,20,0,5
+2026-09-25_r6,2026-09-25,6,Name a garden tool,"Objects, Tools & Materials",167,1,126,26,11,0,3
+2026-09-25_r7,2026-09-25,7,Name a stock trading term,"Work, Money & Society",1501,1,1248,205,40,0,7
+2026-09-26_r1,2026-09-26,1,Name an app that comes preinstalled on an iPhone,Brands / Companies / Apps,59,1,10,21,21,0,6
+2026-09-26_r2,2026-09-26,2,Name a deodorant brand,Brands / Companies / Apps,723,1,689,22,6,0,5
+2026-09-26_r3,2026-09-26,3,Name something with wheels that isn't a vehicle,"Objects, Tools & Materials",335,1,232,81,13,0,8
+2026-09-26_r4,2026-09-26,4,Name a shade of red (pinks don't count),"Words, Language & Numbers",444,1,378,50,12,0,3
+2026-09-26_r5,2026-09-26,5,Name a state or province anywhere in the world (must be officially called a state or province),Country / Geography / Places,2320,2,2171,95,46,0,6
+2026-09-26_r6,2026-09-26,6,Name a real-life melee weapon,"Objects, Tools & Materials",602,1,551,29,17,0,4
+2026-09-26_r7,2026-09-26,7,Name a city with a metro system,Country / Geography / Places,227,1,154,48,19,0,5
+2026-09-27_r1,2026-09-27,1,Name a fruit or vegetable that starts with S,Food & Drink,589,2,521,50,12,0,4
+2026-09-27_r2,2026-09-27,2,"Name a territory, constituent country or autonomous region",Country / Geography / Places,151,1,81,39,22,0,8
+2026-09-27_r3,2026-09-27,3,Name a Fire-type Pokémon,Sports & Games,89,2,29,28,26,0,4
+2026-09-27_r4,2026-09-27,4,Name a city in Italy (must hold the official città title),Country / Geography / Places,1069,2,1002,50,10,0,5
+2026-09-27_r5,2026-09-27,5,Name a career in finance,"Work, Money & Society",129,2,87,22,14,0,4
+2026-09-27_r6,2026-09-27,6,Name a sport that has a goalkeeper,Sports & Games,62,1,46,8,4,1,2
+2026-09-27_r7,2026-09-27,7,Name a type of card (like a birthday card or a library card),"Objects, Tools & Materials",527,2,298,166,52,0,9
+2026-09-28_r1,2026-09-28,1,Name a superpower Superman has in the comics or movies,People & Entertainment,92,2,58,21,5,0,6
+2026-09-28_r2,2026-09-28,2,Name a language whose English name ends in -ish,"Words, Language & Numbers",259,1,229,19,8,0,2
+2026-09-28_r3,2026-09-28,3,Name something used to block the sun,"Objects, Tools & Materials",405,2,324,67,6,0,6
+2026-09-28_r4,2026-09-28,4,Name a laptop brand,Brands / Companies / Apps,791,2,761,15,9,0,4
+2026-09-28_r5,2026-09-28,5,"Name a part of an airplane, inside or out (anything built in or mounted)","Objects, Tools & Materials",985,2,856,95,25,0,7
+2026-09-28_r6,2026-09-28,6,Name a body part people have more than two of (like fingers),"Body, Health & Medicine",1591,2,1500,70,14,0,5
+2026-09-28_r7,2026-09-28,7,"Name an item of formal wear (clothing and shoes, not jewelry)","Objects, Tools & Materials",742,2,659,58,18,0,5
+2026-09-29_r1,2026-09-29,1,Name something sold in a tube,"Objects, Tools & Materials",474,2,322,106,34,0,10
+2026-09-29_r2,2026-09-29,2,Name a symbol or shape that appears on a national flag (like a star),Country / Geography / Places,192,2,99,70,18,0,3
+2026-09-29_r3,2026-09-29,3,Name a type of chair,"Objects, Tools & Materials",1017,2,924,62,25,1,3
+2026-09-29_r4,2026-09-29,4,Name a standard type of insurance policy (all vehicles count as one type),"Work, Money & Society",433,2,347,59,18,0,7
+2026-09-29_r5,2026-09-29,5,Name a song with over a billion streams on Spotify,People & Entertainment,1364,2,913,386,59,0,4
+2026-09-29_r6,2026-09-29,6,"Name an animal that can grow longer than 10 feet (3 m), including the tail",Animals & Nature,304,2,205,63,25,0,9
+2026-09-29_r7,2026-09-29,7,"Name a product used to wash or style hair (product types, not brands)","Objects, Tools & Materials",256,2,182,36,30,0,6
+2026-09-30_r1,2026-09-30,1,Name a coffee shop chain,Food & Drink,1659,1,1606,41,9,0,2
+2026-09-30_r2,2026-09-30,2,Name an item designed to be filled with air,"Objects, Tools & Materials",265,1,181,55,23,0,5
+2026-09-30_r3,2026-09-30,3,"Name a medical scan or imaging test (pictures of the body, not readouts like an EKG)","Body, Health & Medicine",379,1,290,76,8,0,4
+2026-09-30_r4,2026-09-30,4,Name a power tool,"Objects, Tools & Materials",296,1,221,50,20,0,4
+2026-09-30_r5,2026-09-30,5,"Name a word for an animal's home (nests and shelters, not habitats like the ocean)","Words, Language & Numbers",177,1,95,49,22,0,10
+2026-09-30_r6,2026-09-30,6,Name a phone accessory,"Objects, Tools & Materials",200,1,124,57,12,0,6
+2026-09-30_r7,2026-09-30,7,Name a real-life language that uses a non-Latin writing system,"Words, Language & Numbers",770,1,697,58,7,0,7
+2026-10-01_r1,2026-10-01,1,Name a feature on Instagram,Brands / Companies / Apps,470,2,345,84,29,0,10
+2026-10-01_r2,2026-10-01,2,Name a sauce used in Asian cooking (like soy sauce),Food & Drink,598,1,458,110,24,0,5
+2026-10-01_r3,2026-10-01,3,Name a music festival,People & Entertainment,17519,1,17377,126,11,0,4
+2026-10-01_r4,2026-10-01,4,Name a present-day nationality that ends in -ian (like Canadian),"Work, Money & Society",107,1,40,30,29,0,7
+2026-10-01_r5,2026-10-01,5,Name a yellow fruit or vegetable,Food & Drink,400,1,340,38,15,0,6
+2026-10-01_r6,2026-10-01,6,Name an app where you can video call,Brands / Companies / Apps,735,1,676,42,9,0,7
+2026-10-01_r7,2026-10-01,7,Name an animal with a color in its name,Animals & Nature,32270,1,31627,565,63,0,14
+2026-10-02_r1,2026-10-02,1,Name a place in the Harry Potter universe,People & Entertainment,1530,1,1386,98,35,0,10
+2026-10-02_r2,2026-10-02,2,Name a type of shot in a sport (like a free throw),Sports & Games,608,2,473,103,22,0,8
+2026-10-02_r3,2026-10-02,3,Name a part of a shoe,"Objects, Tools & Materials",237,1,171,48,11,0,6
+2026-10-02_r4,2026-10-02,4,Name a country whose name ends in N,Country / Geography / Places,25,1,1,10,8,0,5
+2026-10-02_r5,2026-10-02,5,Name a country with glaciers,Country / Geography / Places,50,1,22,13,9,0,5
+2026-10-02_r6,2026-10-02,6,Name a standard type of tax (currently levied in at least one country),"Work, Money & Society",150,2,89,42,14,0,3
+2026-10-02_r7,2026-10-02,7,Name a type of living bird (general types; species names are grouped),Animals & Nature,856,2,682,115,40,0,17
+2026-10-03_r1,2026-10-03,1,Name a TV genre,People & Entertainment,364,2,216,102,33,0,11
+2026-10-03_r2,2026-10-03,2,Name a device used to magnify things,"Objects, Tools & Materials",196,2,154,32,4,0,4
+2026-10-03_r3,2026-10-03,3,Name a type of structure built underground (man-made),"Objects, Tools & Materials",154,2,83,48,15,0,6
+2026-10-03_r4,2026-10-03,4,Name a body part an animal has for fighting or protection,Animals & Nature,69,2,27,23,9,0,8
+2026-10-03_r5,2026-10-03,5,Name a type of sausage,Food & Drink,549,2,481,47,15,0,4
+2026-10-03_r6,2026-10-03,6,"Name a board, card or hand game made for exactly two players",Sports & Games,3925,2,3833,66,17,0,7
+2026-10-03_r7,2026-10-03,7,Name a country in the Americas where Spanish is not the most widely spoken language,Country / Geography / Places,18,1,4,6,4,0,3
+2026-10-04_r1,2026-10-04,1,Name a YouTuber with more than 10 million subscribers,People & Entertainment,2646,2,2213,354,72,1,4
+2026-10-04_r2,2026-10-04,2,Name a gas station chain,Brands / Companies / Apps,2850,2,2767,51,25,0,5
+2026-10-04_r3,2026-10-04,3,Name a country with both an O and an R in its name,Country / Geography / Places,37,1,5,13,13,0,5
+2026-10-04_r4,2026-10-04,4,Name a folder in an email inbox,Brands / Companies / Apps,124,2,90,22,5,0,5
+2026-10-04_r5,2026-10-04,5,Name something listed on a nutrition facts label,"Body, Health & Medicine",91,1,50,19,15,0,6
+2026-10-04_r6,2026-10-04,6,Name a country larger than the UK by area,Country / Geography / Places,77,1,15,29,25,0,7
+2026-10-04_r7,2026-10-04,7,"Name a religious role or title in Christianity, Islam, Buddhism, Hinduism or Judaism","Work, Money & Society",1227,2,1103,91,23,0,8
+2026-10-05_r1,2026-10-05,1,Name an artist with at least 1 million monthly listeners on Spotify,People & Entertainment,14605,2,11875,2323,381,0,24
+2026-10-05_r2,2026-10-05,2,Name a part of a fruit,Food & Drink,128,2,88,26,6,0,6
+2026-10-05_r3,2026-10-05,3,"Name a country whose name ends in an ""ee"" sound (like Italy)",Country / Geography / Places,18,1,2,8,3,0,4
+2026-10-05_r4,2026-10-05,4,Name a TV brand,Brands / Companies / Apps,1187,2,1126,40,16,0,3
+2026-10-05_r5,2026-10-05,5,Name something you can do with a keyboard shortcut (like copy with Ctrl+C),"Science, Space & Tech",777,2,682,65,22,0,6
+2026-10-05_r6,2026-10-05,6,Name a fruit or vegetable that starts with P,Food & Drink,972,1,910,44,7,0,10
+2026-10-05_r7,2026-10-05,7,Name a website or app built mainly for ratings and reviews,Brands / Companies / Apps,707,1,645,48,9,0,4
+2026-10-06_r1,2026-10-06,1,Name a language ending in -ese,"Words, Language & Numbers",318,1,292,18,3,0,4
+2026-10-06_r2,2026-10-06,2,"Name a sport or game where you score by getting a ball or object into a hole, hoop, basket or pocket",Sports & Games,236,1,189,34,8,0,4
+2026-10-06_r3,2026-10-06,3,Name a type of brush,"Objects, Tools & Materials",404,2,321,65,13,0,3
+2026-10-06_r4,2026-10-06,4,Name a home safety device (like a smoke detector),"Objects, Tools & Materials",167,2,110,44,9,0,2
+2026-10-06_r5,2026-10-06,5,Name something you can do to a photo in your phone's photo editor (like crop),"Science, Space & Tech",332,2,262,54,10,0,4
+2026-10-06_r6,2026-10-06,6,Name a form of pay a worker can receive,"Work, Money & Society",333,2,247,57,21,0,6
+2026-10-06_r7,2026-10-06,7,Name a country with both an A and an M in its name,Country / Geography / Places,46,1,4,15,20,0,6
+2026-10-07_r1,2026-10-07,1,Name a dating app,Brands / Companies / Apps,2176,2,2134,28,7,0,5
+2026-10-07_r2,2026-10-07,2,Name a food you'd grate (kinds of cheese count once),Food & Drink,134,2,93,29,7,0,3
+2026-10-07_r3,2026-10-07,3,Name a stand-up comedian,People & Entertainment,7217,1,6927,243,39,0,7
+2026-10-07_r4,2026-10-07,4,Name a kind of gun that isn't designed as a weapon (like a glue gun),"Objects, Tools & Materials",182,2,120,45,10,0,5
+2026-10-07_r5,2026-10-07,5,"Name a city in Europe with over 100,000 people",Country / Geography / Places,764,2,580,126,33,0,23
+2026-10-07_r6,2026-10-07,6,Name a kind of live stage show (like a magic show),People & Entertainment,775,2,658,98,9,0,8
+2026-10-07_r7,2026-10-07,7,"Name a solo sport (no card games, board games, or esports)",Sports & Games,1708,2,1515,164,22,0,5
+2026-10-08_r1,2026-10-08,1,Name a sports car brand,Brands / Companies / Apps,651,2,579,48,18,0,4
+2026-10-08_r2,2026-10-08,2,"Name something that uses a filter (physical filters, not photo filters)","Objects, Tools & Materials",1611,2,1505,81,14,0,9
+2026-10-08_r3,2026-10-08,3,Name a part of a shirt,"Objects, Tools & Materials",207,2,163,32,6,0,4
+2026-10-08_r4,2026-10-08,4,Name a symptom of a cold or flu,"Body, Health & Medicine",88,1,39,26,12,0,10
+2026-10-08_r5,2026-10-08,5,"Name a country whose name uses only one vowel letter (a, e, i, o, or u), repeats allowed (like Canada)",Country / Geography / Places,24,1,2,7,11,0,3
+2026-10-08_r6,2026-10-08,6,Name a ceremony or celebration that marks a stage of life,"Work, Money & Society",1022,2,936,63,16,0,5
+2026-10-08_r7,2026-10-08,7,Name a sport normally played on grass,Sports & Games,374,2,311,45,11,0,5
+2026-10-09_r1,2026-10-09,1,Name a Justin Bieber song,People & Entertainment,252,1,194,30,23,0,4
+2026-10-09_r2,2026-10-09,2,Name an animal with another animal in its name (like seahorse),Animals & Nature,22916,2,22398,477,32,0,7
+2026-10-09_r3,2026-10-09,3,Name a Twitch streamer with more than 500k followers,People & Entertainment,1501,1,1144,294,56,0,6
+2026-10-09_r4,2026-10-09,4,Name a country whose flag has both green and red,Country / Geography / Places,81,1,29,34,14,0,3
+2026-10-09_r5,2026-10-09,5,Name a city in the UK (towns count too),Country / Geography / Places,2248,1,2095,125,22,0,5
+2026-10-09_r6,2026-10-09,6,Name an email service (like Gmail),Brands / Companies / Apps,645,2,615,22,3,0,3
+2026-10-09_r7,2026-10-09,7,Name a type of camera,"Objects, Tools & Materials",187,2,114,52,13,0,6
+2026-10-10_r1,2026-10-10,1,Name a musical instrument,People & Entertainment,3118,2,2929,133,42,0,12
+2026-10-10_r2,2026-10-10,2,Name a vegetable that's botanically a fruit,Food & Drink,10079,2,10002,57,9,0,9
+2026-10-10_r3,2026-10-10,3,Name a body part people have exactly two of (like ears),"Body, Health & Medicine",2611,2,2518,61,18,0,12
+2026-10-10_r4,2026-10-10,4,"Name a city with the word ""City"" in its name (like Mexico City)",Country / Geography / Places,842,2,768,55,11,0,6
+2026-10-10_r5,2026-10-10,5,Name a juice brand,Food & Drink,970,2,880,67,14,0,7
+2026-10-10_r6,2026-10-10,6,Name a piece of baking equipment,"Objects, Tools & Materials",259,2,186,44,17,0,10
+2026-10-10_r7,2026-10-10,7,Name an animal whose name ends in Y,Animals & Nature,10338,2,10166,141,20,0,9
+2026-10-11_r1,2026-10-11,1,Name something sold in a roll,"Objects, Tools & Materials",614,2,447,134,24,0,7
+2026-10-11_r2,2026-10-11,2,Name a type of table (the furniture),"Objects, Tools & Materials",734,2,620,88,18,0,6
+2026-10-11_r3,2026-10-11,3,Name a metal (pure elements only; alloys like steel don't count),"Science, Space & Tech",92,2,47,21,13,0,9
+2026-10-11_r4,2026-10-11,4,Name a kind of license or permit a person can get,"Work, Money & Society",900,2,750,121,22,0,5
+2026-10-11_r5,2026-10-11,5,Name an app or service for paying or sending money (like PayPal; banks and card networks don't count),Brands / Companies / Apps,1902,2,1828,58,9,0,5
+2026-10-11_r6,2026-10-11,6,Name a sport that is a race (fastest to the finish wins),Sports & Games,586,2,446,100,28,0,10
+2026-10-11_r7,2026-10-11,7,Name a country that borders Iraq or Iran by land,Country / Geography / Places,12,0,2,3,3,2,2
+2026-10-12_r1,2026-10-12,1,Name a job-search website or app (like LinkedIn),Brands / Companies / Apps,9445,2,9343,91,5,0,4
+2026-10-12_r2,2026-10-12,2,Name an item of winter clothing,"Objects, Tools & Materials",485,1,354,94,27,0,9
+2026-10-12_r3,2026-10-12,3,Name a body part animals have but humans don't (like wings),Animals & Nature,837,2,698,105,23,0,9
+2026-10-12_r4,2026-10-12,4,Name a hotel brand,Brands / Companies / Apps,4032,2,3755,249,22,0,4
+2026-10-12_r5,2026-10-12,5,Name a department in a company (like HR),"Work, Money & Society",1321,1,1035,244,34,0,7
+2026-10-12_r6,2026-10-12,6,Name a country with 8 or more letters,Country / Geography / Places,90,1,7,42,25,0,15
+2026-10-12_r7,2026-10-12,7,Name a feature on YouTube,Brands / Companies / Apps,535,1,302,174,53,0,5
+2026-10-13_r1,2026-10-13,1,"Name an Amazon product, service or company Amazon owns",Brands / Companies / Apps,1093,2,961,97,26,0,7
+2026-10-13_r2,2026-10-13,2,Name a fruit or vegetable that starts with B,Food & Drink,2620,1,2468,133,10,0,8
+2026-10-13_r3,2026-10-13,3,Name a driving or traffic offence,"Work, Money & Society",229,2,96,88,37,0,6
+2026-10-13_r4,2026-10-13,4,Name a fictional character played by more than one actor in live-action movies,People & Entertainment,2418,1,1961,355,96,0,5
+2026-10-13_r5,2026-10-13,5,"Name a country that has part of the Alps, the Andes or the Himalayas",Country / Geography / Places,21,1,3,7,8,0,2
+2026-10-13_r6,2026-10-13,6,Name a city in Asia with over 1 million people within city limits,Country / Geography / Places,544,1,335,180,20,0,8
+2026-10-13_r7,2026-10-13,7,Name a shampoo brand,Brands / Companies / Apps,1494,2,1359,100,29,0,4
+2026-10-14_r1,2026-10-14,1,Name an app or website for writing documents or taking notes,Brands / Companies / Apps,3465,2,3401,48,10,0,4
+2026-10-14_r2,2026-10-14,2,Name the most widely spoken language of a country in the Americas,"Words, Language & Numbers",8,0,4,1,1,0,2
+2026-10-14_r3,2026-10-14,3,Name the current capital of a state or province anywhere in the world (must be officially called a state or province),Country / Geography / Places,1980,2,1814,124,35,0,5
+2026-10-14_r4,2026-10-14,4,"Name a current or former NBA, MLB, Premier League or NFL team",Sports & Games,432,2,287,96,35,0,12
+2026-10-14_r5,2026-10-14,5,Name a character from the Cars movies,People & Entertainment,550,2,491,36,19,0,2
+2026-10-14_r6,2026-10-14,6,Name a type of powder,"Objects, Tools & Materials",1448,1,1279,138,19,0,11
+2026-10-14_r7,2026-10-14,7,Name something you shake before using it,"Objects, Tools & Materials",715,1,608,88,14,0,4
+2026-10-15_r1,2026-10-15,1,Name a type of astronomical object found in space (like an asteroid),"Science, Space & Tech",719,2,661,43,5,0,8
+2026-10-15_r2,2026-10-15,2,Name a professional sports league with at least 10 teams,Sports & Games,1317,2,1246,58,6,0,5
+2026-10-15_r3,2026-10-15,3,"Name a living animal that weighs over a metric ton (1,000 kg)",Animals & Nature,99,2,46,29,16,0,6
+2026-10-15_r4,2026-10-15,4,Name a movie featuring Natalie Portman,People & Entertainment,55,1,32,13,4,0,5
+2026-10-15_r5,2026-10-15,5,Name a city south of the equator with over 1 million people (by metro area),Country / Geography / Places,107,1,62,33,4,0,7
+2026-10-15_r6,2026-10-15,6,Name an app or service meant for editing photos,Brands / Companies / Apps,1277,1,1222,44,8,0,2
+2026-10-15_r7,2026-10-15,7,Name a country whose name starts with two consonants (like France; Y counts too),Country / Geography / Places,27,0,2,7,11,0,7
+2026-10-16_r1,2026-10-16,1,Name something that comes in a pump bottle (like moisturizer),"Objects, Tools & Materials",419,1,310,91,12,0,5
+2026-10-16_r2,2026-10-16,2,Name a service you can get at a hair salon,"Work, Money & Society",231,2,134,73,19,0,3
+2026-10-16_r3,2026-10-16,3,Name a feature a modern car can have (like cruise control),"Science, Space & Tech",943,2,715,188,32,0,6
+2026-10-16_r4,2026-10-16,4,Name a country in East Africa,Country / Geography / Places,19,0,6,6,6,0,1
+2026-10-16_r5,2026-10-16,5,"Name a white sauce, dip, or condiment",Food & Drink,435,1,344,73,15,0,2
+2026-10-16_r6,2026-10-16,6,"Name a sport where people sit when they compete (no esports, board games or card games)",Sports & Games,620,2,536,66,12,0,4
+2026-10-16_r7,2026-10-16,7,Name something that uses steam,"Objects, Tools & Materials",630,2,548,56,20,0,4
+2026-10-17_r1,2026-10-17,1,Name a way to prepare potatoes,Food & Drink,1233,1,1094,109,21,0,8
+2026-10-17_r2,2026-10-17,2,Name an animal whose name is exactly four letters long,Animals & Nature,467,1,384,44,28,0,10
+2026-10-17_r3,2026-10-17,3,"Name someone who’s won MVP (NBA/NFL/MLB), Premier League Player of the Season, or won the Ballon d’Or",Sports & Games,324,2,120,147,43,0,12
+2026-10-17_r4,2026-10-17,4,Name a chemical element whose symbol is one letter,"Science, Space & Tech",14,1,2,4,3,0,4
+2026-10-17_r5,2026-10-17,5,Name a type of station (like a train station),Country / Geography / Places,635,1,571,48,8,0,7
+2026-10-17_r6,2026-10-17,6,Name a country whose name ends in the letter E,Country / Geography / Places,16,1,4,4,4,0,3
+2026-10-17_r7,2026-10-17,7,Name a superhero team,People & Entertainment,1419,1,1337,69,8,0,4
+2026-10-18_r1,2026-10-18,1,Name a fruit bigger than an apple,Food & Drink,205,2,153,34,13,0,3
+2026-10-18_r2,2026-10-18,2,"Name a symbol of Hinduism, Judaism, Christianity, Islam or Buddhism (like the cross)","Work, Money & Society",439,2,352,75,7,0,3
+2026-10-18_r3,2026-10-18,3,Name a perfume or fragrance brand,Brands / Companies / Apps,17027,2,16694,284,43,0,4
+2026-10-18_r4,2026-10-18,4,Name a sport where competitors wear gloves,Sports & Games,530,1,451,61,13,0,4
+2026-10-18_r5,2026-10-18,5,Name a leg exercise at the gym (no cardio),Sports & Games,172,2,104,42,17,0,7
+2026-10-18_r6,2026-10-18,6,Name a Fortnite character or skin,Sports & Games,3116,1,2638,442,32,0,3
+2026-10-18_r7,2026-10-18,7,Name a rapper with more than 500k monthly Spotify listeners,People & Entertainment,3667,1,3045,534,74,0,13
+2026-10-19_r1,2026-10-19,1,"Name a female singer with over 500,000 monthly listeners on Spotify",People & Entertainment,2523,2,2105,361,42,0,13
+2026-10-19_r2,2026-10-19,2,"Name a foul or rule violation in soccer, basketball, American football, cricket, rugby or ice hockey",Sports & Games,392,2,249,101,33,0,7
+2026-10-19_r3,2026-10-19,3,Name an underwear brand,Brands / Companies / Apps,966,2,870,80,9,0,5
+2026-10-19_r4,2026-10-19,4,Name a university in the US or UK,Country / Geography / Places,3123,2,2805,243,65,0,8
+2026-10-19_r5,2026-10-19,5,Name a language that’s the most spoken in at least two countries,"Words, Language & Numbers",19,1,3,5,5,0,5
+2026-10-19_r6,2026-10-19,6,Name a character that has been playable in a Super Smash Bros. game,Sports & Games,89,2,5,56,16,0,10
+2026-10-19_r7,2026-10-19,7,Name a fruit normally eaten with its skin on,Food & Drink,580,1,487,73,11,0,8
+2026-10-20_r1,2026-10-20,1,"Name something sold as a stick, not on one (like deodorant)","Objects, Tools & Materials",384,2,289,63,23,0,7
+2026-10-20_r2,2026-10-20,2,Name a food made by mashing or puréeing (like guacamole),Food & Drink,1137,1,1021,100,10,0,5
+2026-10-20_r3,2026-10-20,3,Name a country with the letter D in its name (like Canada),Country / Geography / Places,50,1,3,17,23,0,6
+2026-10-20_r4,2026-10-20,4,Name a device made to blow air,"Objects, Tools & Materials",337,1,238,85,9,0,4
+2026-10-20_r5,2026-10-20,5,Name a mammal smaller than a house cat,Animals & Nature,6515,2,6296,188,21,0,8
+2026-10-20_r6,2026-10-20,6,Name an internet service provider,Brands / Companies / Apps,8163,1,8054,94,10,0,4
+2026-10-20_r7,2026-10-20,7,Name something that has a saddle (like a bicycle),"Objects, Tools & Materials",147,2,108,30,5,0,2
+2026-10-21_r1,2026-10-21,1,"Name a TV show that's rated 8.5+ on IMDb (1,000+ votes)",People & Entertainment,979,1,737,207,28,0,6
+2026-10-21_r2,2026-10-21,2,Name a current NBA player,Sports & Games,519,1,268,218,29,0,3
+2026-10-21_r3,2026-10-21,3,Name a food you have to shell or crack open before eating,Food & Drink,362,1,284,53,19,0,5
+2026-10-21_r4,2026-10-21,4,Name a vehicle that doesn't travel on wheels,"Objects, Tools & Materials",1186,2,1021,132,27,0,4
+2026-10-21_r5,2026-10-21,5,Name a body part people have exactly one of (like the nose),"Body, Health & Medicine",589,1,498,60,25,0,5
+2026-10-21_r6,2026-10-21,6,Name a country that borders Greece or Austria,Country / Geography / Places,12,1,3,4,2,0,2
+2026-10-21_r7,2026-10-21,7,Name an extra that airlines charge for,"Work, Money & Society",111,1,50,30,22,0,8
+2026-10-22_r1,2026-10-22,1,"Name a character from Attack on Titan, One Piece or Naruto",People & Entertainment,3418,2,3114,240,57,0,5
+2026-10-22_r2,2026-10-22,2,"Name a job with median annual pay over $100,000 in the US","Work, Money & Society",1420,1,813,537,61,0,8
+2026-10-22_r3,2026-10-22,3,Name a game with a number in its name (sequels and 3D variants don't count),Sports & Games,5834,1,5612,198,22,0,1
+2026-10-22_r4,2026-10-22,4,"Name a field, art or skill ending in -graphy","Words, Language & Numbers",1722,1,1453,256,9,0,3
+2026-10-22_r5,2026-10-22,5,Name a country with a five-letter English name,Country / Geography / Places,27,1,4,10,8,0,4
+2026-10-22_r6,2026-10-22,6,Name an environmental problem (like pollution),"Science, Space & Tech",245,1,125,75,37,0,7
+2026-10-22_r7,2026-10-22,7,"Name a South Asian dish (India, Pakistan, Bangladesh, Sri Lanka, Nepal, Bhutan, Maldives, Afghanistan)",Food & Drink,2154,1,1723,382,42,0,6
+2026-10-23_r1,2026-10-23,1,Name a branded fast-food menu item (like the Big Mac).,Food & Drink,2351,1,2114,203,28,0,5
+2026-10-23_r2,2026-10-23,2,"Name an animal that sprays, spits or squirts something to defend itself.",Animals & Nature,105,1,76,23,4,0,1
+2026-10-23_r3,2026-10-23,3,Name a part of a 2D or 3D shape (like a radius).,"Science, Space & Tech",251,1,202,27,16,0,5
+2026-10-23_r4,2026-10-23,4,Name an upper-body gym exercise (strength exercises only; no full-body moves).,Sports & Games,613,1,476,108,24,0,4
+2026-10-23_r5,2026-10-23,5,Name a Nintendo Wii game.,Sports & Games,2077,1,1847,214,11,0,4
+2026-10-23_r6,2026-10-23,6,Name a rap song with over 100 million Spotify streams.,People & Entertainment,5543,1,4728,720,89,0,5
+2026-10-23_r7,2026-10-23,7,Name a machine traditionally operated by inserting coins.,"Objects, Tools & Materials",196,1,133,44,15,0,3
+2026-10-24_r1,2026-10-24,1,Name a movie first released in theaters in 2026,People & Entertainment,1301,1,1085,195,15,0,5
+2026-10-24_r2,2026-10-24,2,Name something with a spinning blade,"Objects, Tools & Materials",1146,1,1016,92,32,0,5
+2026-10-24_r3,2026-10-24,3,"Name a book that has sold at least 500,000 copies worldwide.",People & Entertainment,10663,1,9460,1084,107,0,11
+2026-10-24_r4,2026-10-24,4,Name a word that could be in Wordle (5 letters),"Words, Language & Numbers",14855,1,10213,3400,1150,1,90
+2026-10-24_r5,2026-10-24,5,Name an app or program that comes built into Windows or macOS (older versions count).,Brands / Companies / Apps,1931,1,1736,138,47,0,9
+2026-10-24_r6,2026-10-24,6,Name a language that originated in South Asia or Southeast Asia,"Words, Language & Numbers",1965,1,1904,47,10,0,3
+2026-10-24_r7,2026-10-24,7,Name something with a legal minimum age,"Work, Money & Society",440,1,315,87,31,0,6
+2026-10-25_r1,2026-10-25,1,Name a type of bed (for sleeping),"Objects, Tools & Materials",294,1,208,62,19,0,4
+2026-10-25_r2,2026-10-25,2,"Name a food or ingredient that costs over US$100/kg ($45/lb), like caviar",Food & Drink,419,1,370,32,11,0,5
+2026-10-25_r3,2026-10-25,3,Name a song that has reached number one on the Billboard Hot 100,People & Entertainment,1175,1,551,499,119,0,5
+2026-10-25_r4,2026-10-25,4,Name a national park anywhere in the world,Country / Geography / Places,3653,1,3413,212,23,0,4
+2026-10-25_r5,2026-10-25,5,"Name a TV comedy (tagged Comedy on IMDb, 1,000+ votes)",People & Entertainment,4844,1,3882,866,86,0,9
+2026-10-25_r6,2026-10-25,6,Name a country with a desert climate (in any part of it),Country / Geography / Places,70,1,14,32,19,0,4
+2026-10-25_r7,2026-10-25,7,Name a player currently on an English Premier League or NFL team,Sports & Games,3151,1,2555,469,113,0,13
+2026-10-26_r1,2026-10-26,1,Name a currency worth less than the US dollar,"Work, Money & Society",145,1,106,21,12,0,5
+2026-10-26_r2,2026-10-26,2,Name a city whose name ends in -ton,Country / Geography / Places,3492,1,3377,92,19,0,3
+2026-10-26_r3,2026-10-26,3,Name something traditionally expressed as a percentage (like body fat),"Science, Space & Tech",2242,1,2036,181,16,0,8
+2026-10-26_r4,2026-10-26,4,Name something used to hit a ball in a sport (the same tool counts once across sports),Sports & Games,26,1,11,5,6,0,3
+2026-10-26_r5,2026-10-26,5,Name a Latin American dish,Food & Drink,4587,1,4151,380,48,0,7
+2026-10-26_r6,2026-10-26,6,Name a fruit or vegetable with a one-syllable name,Food & Drink,54,1,34,5,8,0,6
+2026-10-26_r7,2026-10-26,7,Name a phone setting you can switch on and off,"Science, Space & Tech",2037,1,1879,135,15,0,7
+2026-10-27_r1,2026-10-27,1,Name a bird that lives in or by water,Animals & Nature,1466,1,1376,74,9,0,6
+2026-10-27_r2,2026-10-27,2,Name something with physical pages (named works don't count),"Objects, Tools & Materials",416,1,236,120,53,0,6
+2026-10-27_r3,2026-10-27,3,Name a type of ball outside of sports,"Objects, Tools & Materials",348,1,221,90,31,0,5
+2026-10-27_r4,2026-10-27,4,"Name a boy band or girl group with over 500,000 monthly listeners on Spotify",People & Entertainment,535,1,367,135,27,0,5
+2026-10-27_r5,2026-10-27,5,Name a part of the school year (events like prom count too),"Work, Money & Society",569,1,394,140,29,0,5
+2026-10-27_r6,2026-10-27,6,Name a country whose flag has a white stripe through the centre (horizontal or vertical).,Country / Geography / Places,42,1,14,17,6,0,4
+2026-10-27_r7,2026-10-27,7,Name a one-word food or drink that starts with Ch,Food & Drink,758,1,677,48,26,0,6
+2026-10-28_r1,2026-10-28,1,Name a pasta dish,Food & Drink,775,1,649,98,21,0,6
+2026-10-28_r2,2026-10-28,2,Name a part of the human head,"Body, Health & Medicine",2035,1,1901,98,24,0,11
+2026-10-28_r3,2026-10-28,3,Name a region of the world that spans multiple countries (like the Middle East),Country / Geography / Places,884,1,757,79,31,0,16
+2026-10-28_r4,2026-10-28,4,Name a food or drink that has an emoji (don't open your emoji keyboard please),Food & Drink,153,1,37,58,45,0,12
+2026-10-28_r5,2026-10-28,5,Name a superpower any superhero has in the MCU,People & Entertainment,132,1,79,30,18,0,4
+2026-10-28_r6,2026-10-28,6,"Name a 3+ letter word you can spell with the letters in ""krillion"" (using each letter only as many times as it appears)","Words, Language & Numbers",50,1,24,8,9,0,8
+2026-10-28_r7,2026-10-28,7,Name something you ride while standing up,"Objects, Tools & Materials",283,1,201,61,13,0,7
+2026-10-29_r1,2026-10-29,1,Name a French or British food,Food & Drink,3528,1,3239,244,34,0,10
+2026-10-29_r2,2026-10-29,2,Name something you can measure about the human body,"Body, Health & Medicine",1750,1,1505,209,30,0,5
+2026-10-29_r3,2026-10-29,3,Name a strategy board game,Sports & Games,8049,1,7878,144,20,0,6
+2026-10-29_r4,2026-10-29,4,"Name an animal with a one-word name containing ""ck""",Animals & Nature,395,1,346,29,16,0,3
+2026-10-29_r5,2026-10-29,5,Name a country where another religion has more followers than Christianity,Country / Geography / Places,69,1,23,25,15,0,5
+2026-10-29_r6,2026-10-29,6,"Name someone who has been a teammate of Lionel Messi, Cristiano Ronaldo, LeBron James or Tom Brady",Sports & Games,2710,3,2438,204,56,0,9
+2026-10-29_r7,2026-10-29,7,"Name a hair type, texture, or natural color","Body, Health & Medicine",226,1,132,69,15,0,9
+2026-10-30_r1,2026-10-30,1,Name a sport where athletes do flips or somersaults,Sports & Games,204,1,141,47,13,0,2
+2026-10-30_r2,2026-10-30,2,"Name a city whose name starts with the word Los, Las, La, Le, El or The",Country / Geography / Places,11506,1,11456,41,6,0,2
+2026-10-30_r3,2026-10-30,3,Name something used to grip or pick things up,"Objects, Tools & Materials",1378,1,1260,92,22,0,3
+2026-10-30_r4,2026-10-30,4,"Name a non-human character from Star Wars, the MCU, or Lord of the Rings",People & Entertainment,16877,1,16761,88,19,0,8
+2026-10-30_r5,2026-10-30,5,"Name a nail care product or tool (types, not brands)","Objects, Tools & Materials",378,1,298,68,7,0,4
+2026-10-30_r6,2026-10-30,6,"Name a way to contact someone (methods, not brands/apps)","Work, Money & Society",179,1,120,45,9,0,4
+2026-10-30_r7,2026-10-30,7,Name a fast food chain that operates in more than one country,Food & Drink,839,1,738,73,20,0,7
+2026-10-31_r1,2026-10-31,1,Name a Halloween tradition,"Work, Money & Society",459,1,395,48,11,0,4
+2026-10-31_r2,2026-10-31,2,"Name a chocolate with wafer, biscuit, or cookie in it",Food & Drink,1403,1,1356,38,6,0,2
+2026-10-31_r3,2026-10-31,3,Name a fictional character who wears a mask,People & Entertainment,5323,1,5112,170,34,0,6
+2026-10-31_r4,2026-10-31,4,Name an animal that feeds on blood,Animals & Nature,81,2,61,11,3,0,4
+2026-10-31_r5,2026-10-31,5,Name an orange fruit or vegetable,Food & Drink,285,1,255,15,11,0,3
+2026-10-31_r6,2026-10-31,6,Name a country with black or orange on its flag,Country / Geography / Places,83,1,31,43,5,0,3
+2026-10-31_r7,2026-10-31,7,Name a word that starts with “boo”,"Words, Language & Numbers",332,2,237,70,19,0,4
+2026-11-01_r1,2026-11-01,1,Name someone with over 10 million Instagram followers,People & Entertainment,1541,1,1024,433,75,0,8
+2026-11-01_r2,2026-11-01,2,"Name a holiday from anywhere in the world that is celebrated in October, November or December","Work, Money & Society",3375,1,3259,100,9,0,6
+2026-11-01_r3,2026-11-01,3,Name a music release type or format (like an album or CD),People & Entertainment,303,1,232,56,10,0,4
+2026-11-01_r4,2026-11-01,4,Name an animal that is native to South America,Animals & Nature,19409,1,19083,281,38,0,6
+2026-11-01_r5,2026-11-01,5,Name a tool used for digging,"Objects, Tools & Materials",423,1,373,40,6,0,3
+2026-11-01_r6,2026-11-01,6,Name a chips or crisps brand,Food & Drink,2694,1,2603,77,9,0,4
+2026-11-01_r7,2026-11-01,7,"Name one of the 1,000 most common first names in the world","Words, Language & Numbers",997,1,492,374,120,0,10
+2026-11-02_r1,2026-11-02,1,Name a substance the human body produces,"Body, Health & Medicine",12312,1,12046,209,49,0,7
+2026-11-02_r2,2026-11-02,2,Name a news organization,Brands / Companies / Apps,99646,1,98964,654,23,0,4
+2026-11-02_r3,2026-11-02,3,Name something shaped like a cone,"Objects, Tools & Materials",2254,1,2071,159,20,0,3
+2026-11-02_r4,2026-11-02,4,"Name a clear, colourless drink",Food & Drink,261,1,187,62,8,0,3
+2026-11-02_r5,2026-11-02,5,"Name a country with the letter H in its name (ignore the word ""the"")",Country / Geography / Places,30,1,3,7,13,0,6
+2026-11-02_r6,2026-11-02,6,"Name a movie rated 8.0 or higher on IMDb (at least 1,000 votes)",People & Entertainment,2059,1,1792,206,54,0,6
+2026-11-02_r7,2026-11-02,7,Name a music genre (listed as a genre on Spotify),People & Entertainment,6432,1,5963,429,32,0,7
+2026-11-03_r1,2026-11-03,1,Name a TV show that released or had a new season this year or last year,People & Entertainment,40423,1,39778,575,65,0,4
+2026-11-03_r2,2026-11-03,2,Name a superhero that can fly,People & Entertainment,2443,1,2254,161,23,0,4
+2026-11-03_r3,2026-11-03,3,Name a skincare brand,Brands / Companies / Apps,19359,1,18999,334,20,0,5
+2026-11-03_r4,2026-11-03,4,Name any Pokémon,Sports & Games,1025,2,510,423,81,0,9
+2026-11-03_r5,2026-11-03,5,"Name a team sport (no esports, board games or card games)",Sports & Games,916,1,776,117,16,0,6
+2026-11-03_r6,2026-11-03,6,Name someone currently serving in a national government or parliament.,"Work, Money & Society",35727,1,35437,261,25,0,3
+2026-11-03_r7,2026-11-03,7,Name a type of container (no appliances),"Objects, Tools & Materials",2350,1,1831,456,55,0,7
+2026-11-04_r1,2026-11-04,1,Name something that's mined from the ground,"Science, Space & Tech",1959,1,1809,112,31,1,5
+2026-11-04_r2,2026-11-04,2,Name a sea animal that isn't a fish or a bird,Animals & Nature,11826,1,11608,178,30,0,9
+2026-11-04_r3,2026-11-04,3,Name something that's naturally blue,Animals & Nature,3880,1,3719,132,20,0,8
+2026-11-04_r4,2026-11-04,4,Name an item used for eating or serving food (like a plate or spoon),"Objects, Tools & Materials",2284,1,1899,346,33,0,5
+2026-11-04_r5,2026-11-04,5,"Name a sci-fi movie (tagged Sci-Fi on IMDb, 1,000+ votes)",People & Entertainment,4153,1,3533,524,84,0,11
+2026-11-04_r6,2026-11-04,6,Name a city with 1–10 million people (within city limits),Country / Geography / Places,700,1,534,116,41,0,8
+2026-11-04_r7,2026-11-04,7,Name a dessert that's made out of dough,Food & Drink,5213,1,4837,329,42,0,4
+2026-11-05_r1,2026-11-05,1,Name an animal that can run faster than a human,Animals & Nature,342,1,249,68,19,0,5
+2026-11-05_r2,2026-11-05,2,"Name a movie from Pixar, DreamWorks Animation, Illumination, Disney Animation (including Disneytoon and Disney TV Animation), Sony Pictures Animation or Blue Sky Studios",People & Entertainment,292,1,134,83,64,0,10
+2026-11-05_r3,2026-11-05,3,Name a milk-based drink,Food & Drink,1668,1,1521,117,25,0,4
+2026-11-05_r4,2026-11-05,4,Name a country that shares a land border with at least four other countries,Country / Geography / Places,84,1,10,49,17,0,7
+2026-11-05_r5,2026-11-05,5,"Name a god from mythology (Hindu, Greek, Roman, Norse or Egyptian)",People & Entertainment,2445,1,2317,97,26,0,4
+2026-11-05_r6,2026-11-05,6,Name a type of dress,"Objects, Tools & Materials",3560,1,3283,247,25,0,4
+2026-11-05_r7,2026-11-05,7,Name a type of balloon (it's my birthday),"Objects, Tools & Materials",209,1,154,46,5,0,3
+2026-11-06_r1,2026-11-06,1,Name a fruit or vegetable that is red on the inside.,Food & Drink,148,1,120,14,10,0,3
+2026-11-06_r2,2026-11-06,2,Name a setting you can change in a video game’s settings.,Sports & Games,1498,1,1251,208,35,0,3
+2026-11-06_r3,2026-11-06,3,"Name a country with ""and"" in its name",Country / Geography / Places,22,1,2,9,5,0,5
+2026-11-06_r4,2026-11-06,4,Name something players aim at to score in a sport (like a hoop).,Sports & Games,201,1,170,19,8,0,3
+2026-11-06_r5,2026-11-06,5,Name a high-protein food ingredient—at least 8g of protein per 100g.,Food & Drink,3470,1,3016,408,42,0,3
+2026-11-06_r6,2026-11-06,6,"Name a way a person can feel, emotionally or physically (one word only)","Body, Health & Medicine",1870,1,999,782,80,0,8
+2026-11-06_r7,2026-11-06,7,Name something people wear that is designed for protection (everyday clothing doesn’t count),"Objects, Tools & Materials",1346,1,1080,240,20,0,5
+2026-11-07_r1,2026-11-07,1,Name a food with a filling inside.,Food & Drink,4534,1,3935,483,111,0,4
+2026-11-07_r2,2026-11-07,2,Name an animated TV show that isn't meant for kids (no anime).,People & Entertainment,1732,1,1600,113,14,0,4
+2026-11-07_r3,2026-11-07,3,"Name a country bigger than the UK but smaller than Egypt, by area.",Country / Geography / Places,48,1,11,17,16,0,3
+2026-11-07_r4,2026-11-07,4,Name a cardio exercise.,Sports & Games,627,1,374,184,63,0,5
+2026-11-07_r5,2026-11-07,5,Name a song released in 2025 or 2026 with over 10 million Spotify streams.,People & Entertainment,8792,1,7824,883,78,0,6
+2026-11-07_r6,2026-11-07,6,"Name a red sauce, dip or condiment.",Food & Drink,681,1,553,107,15,0,5
+2026-11-07_r7,2026-11-07,7,Name an app or website where you book things (like Expedia for travel).,Brands / Companies / Apps,8248,1,8062,173,8,0,4
+2026-11-08_r1,2026-11-08,1,Name a recurring household bill,"Work, Money & Society",358,1,227,107,17,0,6
+2026-11-08_r2,2026-11-08,2,Name an animal that stings,Animals & Nature,6676,1,6460,201,8,0,6
+2026-11-08_r3,2026-11-08,3,Name a living bird bigger than a chicken,Animals & Nature,812,1,645,138,22,0,6
+2026-11-08_r4,2026-11-08,4,Name a place or landmark with Great or Grand in its name (like the Grand Canyon),Country / Geography / Places,22534,1,22246,275,8,0,4
+2026-11-08_r5,2026-11-08,5,Name any item in Minecraft (older versions count too),Sports & Games,2414,1,1869,454,80,0,10
+2026-11-08_r6,2026-11-08,6,Name something you empty regularly at home,"Objects, Tools & Materials",289,1,196,76,12,0,4
+2026-11-08_r7,2026-11-08,7,Name a method of advertising,"Work, Money & Society",817,1,583,192,35,0,6
+2026-11-09_r1,2026-11-09,1,Name a podcast (1K+ ratings on Spotify),People & Entertainment,9140,1,8308,817,12,0,2
+2026-11-09_r2,2026-11-09,2,"Name a villain from Star Wars, DC, or Lord of the Rings",People & Entertainment,26167,1,25863,270,28,0,5
+2026-11-09_r3,2026-11-09,3,Name a part of the human body below the waist,"Body, Health & Medicine",2664,1,2451,153,53,0,6
+2026-11-09_r4,2026-11-09,4,Name a language with more than 10 million total speakers,"Words, Language & Numbers",123,1,62,38,12,0,10
+2026-11-09_r5,2026-11-09,5,Name an animal that eats bugs (documented regular part of diet),Animals & Nature,41279,1,40786,428,58,0,6
+2026-11-09_r6,2026-11-09,6,Name a toy brand,Brands / Companies / Apps,8047,1,7620,361,60,0,5
+2026-11-09_r7,2026-11-09,7,"Name a country with ""in"" in its name",Country / Geography / Places,30,1,6,15,4,0,4
+2026-11-10_r1,2026-11-10,1,"Name a Disney Channel, Nickelodeon or Cartoon Network show",People & Entertainment,2891,1,2551,279,52,0,8
+2026-11-10_r2,2026-11-10,2,"Name a branch or denomination of Christianity, Islam, Hinduism, Judaism, or Buddhism","Work, Money & Society",4523,1,4381,127,11,0,3
+2026-11-10_r3,2026-11-10,3,"Name a sports team whose logo contains red (NFL, NBA, MLB, NHL, IPL, Premier League, La Liga, Bundesliga, Serie A, Ligue 1, or UEFA Champions League)",Sports & Games,137,1,41,60,31,0,4
+2026-11-10_r4,2026-11-10,4,Name any anime (listed on MAL),People & Entertainment,26503,1,26180,275,38,0,9
+2026-11-10_r5,2026-11-10,5,"Name a song by Taylor Swift, Ariana Grande, Olivia Rodrigo, or Sabrina Carpenter.",People & Entertainment,1135,1,768,289,68,0,9
+2026-11-10_r6,2026-11-10,6,"Name a flower that naturally blooms blue, purple, or red",Animals & Nature,7480,1,7198,255,20,0,6
+2026-11-10_r7,2026-11-10,7,Name a country whose second letter is O,Country / Geography / Places,31,1,4,12,11,0,3
+2026-11-11_r1,2026-11-11,1,Name a country where at least 50% of people speak English,Country / Geography / Places,96,1,30,40,18,0,7
+2026-11-11_r2,2026-11-11,2,Name a bodily function or biological process (like breathing),"Body, Health & Medicine",1926,1,1732,131,47,0,15
+2026-11-11_r3,2026-11-11,3,Name a one-word animal that starts with T,Animals & Nature,4822,1,4760,47,10,0,4
+2026-11-11_r4,2026-11-11,4,Name something that has a needle,"Objects, Tools & Materials",1881,1,1707,147,21,1,4
+2026-11-11_r5,2026-11-11,5,"Name an original movie or show from Netflix, Prime Video, Apple TV, or Disney+",People & Entertainment,8679,1,8096,537,38,0,7
+2026-11-11_r6,2026-11-11,6,Name a named object in space that's bigger than Earth's Moon (like Jupiter),"Science, Space & Tech",30029,1,29941,72,6,0,9
+2026-11-11_r7,2026-11-11,7,"Name a character from Mario, Zelda, Donkey Kong, Sonic, or Kirby",Sports & Games,9874,1,9293,527,42,0,11
+2026-11-12_r1,2026-11-12,1,"Name something you can see in the sky (kinds of things, not types)",Animals & Nature,115,1,36,51,20,0,7
+2026-11-12_r2,2026-11-12,2,Name a material or product that comes from animals (excluding meat and dairy),"Objects, Tools & Materials",721,1,587,109,19,0,5
+2026-11-12_r3,2026-11-12,3,Name a vegetable smaller than an onion,Food & Drink,689,1,520,138,28,0,2
+2026-11-12_r4,2026-11-12,4,Name a TV game show,People & Entertainment,6077,1,5876,178,17,0,5
+2026-11-12_r5,2026-11-12,5,Name a dance move (named moves),People & Entertainment,3948,1,3634,266,41,0,6
+2026-11-12_r6,2026-11-12,6,"Name a type of injury (like a sprain, not a sprained ankle)","Body, Health & Medicine",128,1,54,59,9,0,5
+2026-11-12_r7,2026-11-12,7,Name a chocolate that has caramel in it,Food & Drink,606,1,529,67,6,0,3
+2026-11-13_r1,2026-11-13,1,"Name a video game you can play on PS5, Xbox Series X, Nintendo Switch 1 or 2.",Sports & Games,29154,1,25493,3255,400,0,5
+2026-11-13_r2,2026-11-13,2,Name a country that has been colonized by Spain or Portugal.,Country / Geography / Places,60,1,24,14,19,0,2
+2026-11-13_r3,2026-11-13,3,Name a chemical element that makes up the human body.,"Science, Space & Tech",66,1,32,24,6,0,3
+2026-11-13_r4,2026-11-13,4,Name an invention that existed before 1500 (no food or drinks).,"Objects, Tools & Materials",6312,1,3483,2587,236,0,5
+2026-11-13_r5,2026-11-13,5,Name anyone who has acted in an MCU film.,People & Entertainment,2245,1,2021,187,29,0,7
+2026-11-13_r6,2026-11-13,6,Name a book that has been adapted into a movie.,People & Entertainment,20704,1,19703,936,61,0,3
+2026-11-13_r7,2026-11-13,7,Name a feature in TikTok.,Brands / Companies / Apps,2062,1,1348,667,38,0,8
+2026-11-14_r1,2026-11-14,1,Name a billionaire.,"Work, Money & Society",5262,1,5099,144,12,1,5
+2026-11-14_r2,2026-11-14,2,Name an extinct animal that isn't an insect or invertebrate.,Animals & Nature,20215,1,20036,160,14,0,4
+2026-11-14_r3,2026-11-14,3,Name a living animal that moves on 2 feet and can't fly.,Animals & Nature,340,1,297,35,5,0,2
+2026-11-14_r4,2026-11-14,4,Name a ball sport where you don't score by getting the ball into or through an object.,Sports & Games,626,1,576,35,10,0,4
+2026-11-14_r5,2026-11-14,5,Name any island (must be inhabited).,Country / Geography / Places,9296,1,9013,236,44,0,2
+2026-11-14_r6,2026-11-14,6,Name a fictional way to travel.,People & Entertainment,48690,1,48427,242,16,0,4
+2026-11-14_r7,2026-11-14,7,Name any national government agency.,"Work, Money & Society",26515,1,26273,213,23,0,5
+2026-11-15_r1,2026-11-15,1,Name a movie involving time travel.,People & Entertainment,3330,1,3151,157,17,0,4
+2026-11-15_r2,2026-11-15,2,Name a country where French is an official language,Country / Geography / Places,26,1,3,9,11,0,2
+2026-11-15_r3,2026-11-15,3,Name a brand with an animal in its logo.,Brands / Companies / Apps,3020,1,2734,257,22,0,6
+2026-11-15_r4,2026-11-15,4,Name a college or university major.,"Work, Money & Society",4381,1,3803,494,75,0,8
+2026-11-15_r5,2026-11-15,5,Name something you light with a match or lighter.,"Objects, Tools & Materials",1672,1,1403,227,35,0,6
+2026-11-15_r6,2026-11-15,6,Name a deep-fried chicken dish.,Food & Drink,714,1,575,109,23,0,6
+2026-11-15_r7,2026-11-15,7,Name a job where people wear a uniform.,"Work, Money & Society",3242,1,2797,363,72,0,9
+2026-11-16_r1,2026-11-16,1,Name a country with the letter B in its name.,Country / Geography / Places,47,1,5,26,12,0,3
+2026-11-16_r2,2026-11-16,2,Name a fictional weapon.,People & Entertainment,91633,1,91031,570,28,0,3
+2026-11-16_r3,2026-11-16,3,Name a job focused on repairing physical things.,"Work, Money & Society",1236,1,957,260,12,0,6
+2026-11-16_r4,2026-11-16,4,"Name an author who has a book that has sold over 500,000 copies.",People & Entertainment,7732,1,7060,616,50,0,5
+2026-11-16_r5,2026-11-16,5,"Name a sport involving a board (no board games, tabletop games or esports).",Sports & Games,542,1,423,105,10,0,3
+2026-11-16_r6,2026-11-16,6,Name a chemical element whose name has 6 or fewer letters.,"Science, Space & Tech",28,1,5,6,11,0,5
+2026-11-16_r7,2026-11-16,7,"Name a part of the body above the waist, excluding the head.","Body, Health & Medicine",6192,1,5847,302,30,0,12
+2026-11-17_r1,2026-11-17,1,Name a movie where the main character is a talking animal,People & Entertainment,4403,1,4103,223,69,0,7
+2026-11-17_r2,2026-11-17,2,Name a one-word food or drink that ends in O,Food & Drink,3053,1,2883,130,32,0,7
+2026-11-17_r3,2026-11-17,3,Name a one-word animal whose name is 7 or more letters,Animals & Nature,73270,2,72704,479,75,0,10
+2026-11-17_r4,2026-11-17,4,"Name a retired player from the NBA, Premier League, La Liga, AFL or IPL (women’s equivalents count too)",Sports & Games,25015,2,23842,1081,80,0,10
+2026-11-17_r5,2026-11-17,5,"Name a city ending in -ville, -burg, -burgh or -bourg",Country / Geography / Places,3264,1,2975,272,11,0,5
+2026-11-17_r6,2026-11-17,6,Name a fruit or vegetable that’s white on the inside,Food & Drink,441,1,325,96,15,0,4
+2026-11-17_r7,2026-11-17,7,"Name a playable character from Valorant, Overwatch, League of Legends or Apex Legends",Sports & Games,286,1,61,165,57,0,2
+2026-11-18_r1,2026-11-18,1,Name a fictional food or drink,People & Entertainment,21375,2,20805,538,27,0,3
+2026-11-18_r2,2026-11-18,2,Name a website or app designed for learning or studying (not apps/sites only for taking notes),Brands / Companies / Apps,8018,1,7673,307,34,0,3
+2026-11-18_r3,2026-11-18,3,Name a sport where competitors wear helmets,Sports & Games,658,1,505,126,22,0,4
+2026-11-18_r4,2026-11-18,4,Name a city whose name starts with D,Country / Geography / Places,19049,2,18893,138,12,0,4
+2026-11-18_r5,2026-11-18,5,Name a fruit or vegetable that starts with a vowel,Food & Drink,5804,1,5712,81,6,0,4
+2026-11-18_r6,2026-11-18,6,Name any athlete who competed at the 2024 Summer Olympics or 2026 Winter Olympics,Sports & Games,13679,2,12851,766,55,0,5
+2026-11-18_r7,2026-11-18,7,Name a real-life language that ends in -an,"Words, Language & Numbers",715,1,647,52,11,0,4
+2026-11-19_r1,2026-11-19,1,Name a living animal bigger than a human,Animals & Nature,2654,1,2416,196,29,0,12
+2026-11-19_r2,2026-11-19,2,"Name a location from Star Wars, Lord of the Rings, Fortnite, SpongeBob, or a Disney/Pixar movie (real places don't count)",People & Entertainment,19542,2,18670,787,76,0,7
+2026-11-19_r3,2026-11-19,3,Name something designed to stick to your skin that you peel off later,"Objects, Tools & Materials",206,1,115,72,14,0,4
+2026-11-19_r4,2026-11-19,4,"Name someone who directed a movie with at least 1,000 votes on IMDb",People & Entertainment,24368,2,23524,786,50,0,6
+2026-11-19_r5,2026-11-19,5,Name something an app can ask permission to access on your phone,"Science, Space & Tech",164,1,112,36,9,0,6
+2026-11-19_r6,2026-11-19,6,Name a country where soccer isn't the most watched sport,Country / Geography / Places,66,1,20,33,8,0,4
+2026-11-19_r7,2026-11-19,7,Name a TV show with at least five seasons (listed on IMDb),People & Entertainment,11443,2,10540,796,96,0,9
+2026-11-20_r1,2026-11-20,1,Name a country with the letter P in its name,Country / Geography / Places,24,1,5,7,7,0,4
+2026-11-20_r2,2026-11-20,2,"Name a movie that released before 2010 (1,000+ IMDb votes)",People & Entertainment,28808,1,27356,1285,154,0,12
+2026-11-20_r3,2026-11-20,3,Name a one-word color,"Words, Language & Numbers",538,1,416,92,18,0,11
+2026-11-20_r4,2026-11-20,4,"Name a song by Drake, Kendrick Lamar, Kanye West, Nicki Minaj, SZA, or Playboi Carti.",People & Entertainment,3504,1,3082,368,47,0,6
+2026-11-20_r5,2026-11-20,5,Name a dog breed that on average weighs 25+ pounds (11 kg),Animals & Nature,653,1,532,91,19,0,10
+2026-11-20_r6,2026-11-20,6,"Name a protagonist from an anime or animated TV show (1,000+ votes on IMDb or listed on MAL)",People & Entertainment,16757,1,15968,653,124,0,11
+2026-11-20_r7,2026-11-20,7,Name an awards show,People & Entertainment,3791,1,3696,78,12,0,4
+2026-11-21_r1,2026-11-21,1,Name the capital city of any country,Country / Geography / Places,217,1,114,60,31,0,11
+2026-11-21_r2,2026-11-21,2,"Name a rom-com with at least 1,000 votes on IMDb",People & Entertainment,5365,1,4861,435,57,0,11
+2026-11-21_r3,2026-11-21,3,Name a one-word animal that starts with “ch” or “sh”,Animals & Nature,1672,1,1626,34,7,0,4
+2026-11-21_r4,2026-11-21,4,Name something used to scoop,"Objects, Tools & Materials",924,1,776,123,21,0,3
+2026-11-21_r5,2026-11-21,5,Name a living fish,Animals & Nature,37016,1,36218,712,73,0,12
+2026-11-21_r6,2026-11-21,6,Name a battle royale video game (no browser-only games),Sports & Games,1338,1,1245,83,5,0,4
+2026-11-21_r7,2026-11-21,7,Name a sport or game that’s played with multiple balls at a time,Sports & Games,692,1,656,28,6,0,1
+2026-11-22_r1,2026-11-22,1,Name a car brand,Brands / Companies / Apps,7938,1,7669,205,50,0,13
+2026-11-22_r2,2026-11-22,2,"Name a book series (1,000+ Goodreads ratings on any one book)",People & Entertainment,32176,1,30808,1294,65,0,8
+2026-11-22_r3,2026-11-22,3,Name an area in an airport,Country / Geography / Places,601,1,375,190,29,0,6
+2026-11-22_r4,2026-11-22,4,Name a weapon you throw or a weapon that launches a projectile (no guns),"Objects, Tools & Materials",2292,1,2170,86,31,0,4
+2026-11-22_r5,2026-11-22,5,Name a restaurant chain where you build your own bowl,Food & Drink,2458,1,2269,182,4,0,2
+2026-11-22_r6,2026-11-22,6,Name a chronic medical condition,"Body, Health & Medicine",10066,2,9346,605,107,0,6
+2026-11-22_r7,2026-11-22,7,"Name a part of the field or court in basketball, soccer, American football, cricket, or rugby",Sports & Games,387,1,251,103,26,0,6
+2026-11-23_r1,2026-11-23,1,"Name an animal that eats fish as a documented, regular part of its diet",Animals & Nature,10215,1,9534,623,50,1,6
+2026-11-23_r2,2026-11-23,2,Name a movie that's at least two and a half hours long (100+ IMDb votes),People & Entertainment,5902,1,5522,323,49,0,7
+2026-11-23_r3,2026-11-23,3,Name one of the Seven Wonders of the World (ancient or new),Country / Geography / Places,14,1,2,5,3,0,3
+2026-11-23_r4,2026-11-23,4,"Name a fictional vampire, werewolf, or ghost",People & Entertainment,23383,1,23075,274,29,0,4
+2026-11-23_r5,2026-11-23,5,Name an object that has a lens,"Objects, Tools & Materials",1087,1,874,175,30,0,7
+2026-11-23_r6,2026-11-23,6,Name a natural habitat,Animals & Nature,1684,1,1489,168,22,0,4
+2026-11-23_r7,2026-11-23,7,Name something that uses suction,"Objects, Tools & Materials",973,1,763,157,47,0,5
+2026-11-24_r1,2026-11-24,1,Name a sport where you're allowed to kick the ball,Sports & Games,481,1,436,37,5,0,2
+2026-11-24_r2,2026-11-24,2,Name a country that has an A as its second letter,Country / Geography / Places,49,1,9,24,13,0,2
+2026-11-24_r3,2026-11-24,3,Name a city on an island (towns count too),Country / Geography / Places,83693,1,83218,442,27,0,5
+2026-11-24_r4,2026-11-24,4,Name an album by an artist with more than 1 million monthly listeners on Spotify,People & Entertainment,195366,1,189944,4899,517,0,5
+2026-11-24_r5,2026-11-24,5,Name an animal with webbed feet,Animals & Nature,8059,1,7757,273,23,0,5
+2026-11-24_r6,2026-11-24,6,Name a video game company,Brands / Companies / Apps,94525,1,94267,227,22,0,8
+2026-11-24_r7,2026-11-24,7,Name a form medicine comes in (like a pill),"Body, Health & Medicine",1137,1,999,114,20,0,3
+2026-11-25_r1,2026-11-25,1,"Name a horror movie (1,000+ votes on IMDb)",People & Entertainment,8730,1,7709,938,71,0,11
+2026-11-25_r2,2026-11-25,2,Name an international brand based in Japan,Brands / Companies / Apps,8218,1,7935,258,19,0,5
+2026-11-25_r3,2026-11-25,3,Name an insect or arachnid with a one-word name,Animals & Nature,15951,1,15852,70,19,0,9
+2026-11-25_r4,2026-11-25,4,Name a stadium that’s been home to a professional sports team,Sports & Games,16617,1,16168,346,95,0,7
+2026-11-25_r5,2026-11-25,5,Name a language that originated in East or Central Asia,"Words, Language & Numbers",574,1,524,41,4,0,4
+2026-11-25_r6,2026-11-25,6,"Name a mountain peak over 2,000 metres above sea level",Country / Geography / Places,135996,1,135848,137,7,0,3
+2026-11-25_r7,2026-11-25,7,Name a wild member of the cat or dog family,Animals & Nature,1143,1,1034,90,13,0,5
+2026-11-26_r1,2026-11-26,1,Name a magazine,People & Entertainment,117985,1,115882,2040,52,0,10
+2026-11-26_r2,2026-11-26,2,Name a one-word food or drink containing a double letter (like coffee),Food & Drink,6456,1,5313,1046,83,0,13
+2026-11-26_r3,2026-11-26,3,Name a piece of information you can see on a sports scoreboard,Sports & Games,1535,1,875,607,47,0,5
+2026-11-26_r4,2026-11-26,4,Name a country where elephants live in the wild,Country / Geography / Places,51,1,7,32,8,0,3
+2026-11-26_r5,2026-11-26,5,Name a TV show that has a spin-off series,People & Entertainment,3703,1,2293,1352,54,0,3
+2026-11-26_r6,2026-11-26,6,Name a river over 50 miles long (about 80 km),Country / Geography / Places,16738,1,16443,264,27,0,3
+2026-11-26_r7,2026-11-26,7,Name a type of device with a built-in microphone,"Objects, Tools & Materials",419,1,270,124,18,0,6
+2026-11-27_r1,2026-11-27,1,"Name a fruit that’s fuzzy, hairy, or spiky on the outside",Food & Drink,8291,1,8193,87,6,0,4
+2026-11-27_r2,2026-11-27,2,"Name a live-action movie released in the 2010s (1,000+ IMDb votes)",People & Entertainment,15762,1,14439,1200,114,0,8
+2026-11-27_r3,2026-11-27,3,Name a way to travel in or on water,"Objects, Tools & Materials",2522,1,2174,320,19,0,8
+2026-11-27_r4,2026-11-27,4,Name a sport where you’re allowed to kick your opponent,Sports & Games,602,1,524,63,10,0,4
+2026-11-27_r5,2026-11-27,5,Name a job that involves drawing,"Work, Money & Society",1532,1,965,532,31,0,3
+2026-11-27_r6,2026-11-27,6,"Name a song on a movie soundtrack from Disney Animation, Pixar, DreamWorks Animation, Illumination, Sony Pictures Animation, or Blue Sky",People & Entertainment,8236,1,7556,616,52,0,11
+2026-11-27_r7,2026-11-27,7,Name a term for a division of land (like a country),Country / Geography / Places,3775,1,3536,214,18,0,6
+2026-11-28_r1,2026-11-28,1,Name a green fruit or vegetable,Food & Drink,8341,1,8088,215,26,0,11
+2026-11-28_r2,2026-11-28,2,"Name a city in South America, Central America, Mexico, or the Caribbean (towns count too)",Country / Geography / Places,46675,1,46406,243,21,0,4
+2026-11-28_r3,2026-11-28,3,Name a musician who has passed away and still has at least 1 million monthly listeners on Spotify,People & Entertainment,2082,1,1677,357,44,0,3
+2026-11-28_r4,2026-11-28,4,"Name a player who won a league title in the NBA, Premier League, La Liga, AFL, or IPL (women’s equivalents count too)",Sports & Games,6164,1,5293,731,128,0,11
+2026-11-28_r5,2026-11-28,5,Name a first-person shooter game,Sports & Games,11236,1,10854,307,70,0,4
+2026-11-28_r6,2026-11-28,6,"Name a protagonist from a book that sold at least 500,000 copies (no manga)",People & Entertainment,14820,1,13462,1268,86,0,3
+2026-11-28_r7,2026-11-28,7,Name a term from astrology,"Words, Language & Numbers",11547,1,11205,252,75,0,14

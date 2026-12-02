@@ -1,0 +1,19 @@
+{
+  "notes": "Team API model copied from scripts/run_opus.py. Account access and billing are not probed by planning or preflight. The API remains a provider-default baseline, not a temperature/top-p/min-p sweep.",
+  "models": [
+    {
+      "id": "opus_api",
+      "backend": "anthropic",
+      "model": "claude-opus-5-5",
+      "revision": null,
+      "api_key_env": "ANTHROPIC_API_KEY",
+      "effort": "low",
+      "max_new_tokens": 4000,
+      "timeout_seconds": 60,
+      "supports_temperature": false,
+      "supports_top_p": false,
+      "supports_min_p": false,
+      "supports_seed": false
+    }
+  ]
+}

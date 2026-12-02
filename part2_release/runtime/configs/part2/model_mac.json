@@ -1,0 +1,18 @@
+{
+  "notes": "Role B native Apple-silicon MLX model. Pin exact repository revision; runtime/quantization differs from delivered CPU GGUF pilot. Native Mac execution not yet measured.",
+  "models": [
+    {
+      "id": "open_mac",
+      "backend": "mlx",
+      "model": "Qwen/Qwen3-8B-MLX-4bit",
+      "revision": "383413e909f3bc5303ce195ebbdf0339c5a1a2a3",
+      "chat_template_kwargs": {
+        "enable_thinking": false
+      },
+      "supports_temperature": true,
+      "supports_top_p": true,
+      "supports_min_p": true,
+      "supports_seed": true
+    }
+  ]
+}

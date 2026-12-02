@@ -1,0 +1,22 @@
+{
+  "notes": "Independent dev trial, official Qwen3-8B Q4_K_M GGUF on CPU. Same base model as the separate Mac MLX route, different quantization/backend; do not pool their results.",
+  "models": [
+    {
+      "id": "qwen3_8b_gguf_cpu",
+      "backend": "gguf",
+      "model": "Qwen/Qwen3-8B-GGUF",
+      "revision": "7c41481f57cb95916b40956ab2f0b139b296d974",
+      "model_path": "models/Qwen3-8B-Q4_K_M.gguf",
+      "model_sha256": "d98cdcbd03e17ce47681435b5150e34c1417f50b5c0019dd560e4882c5745785",
+      "quantization": "Q4_K_M",
+      "n_ctx": 1024,
+      "n_batch": 128,
+      "n_threads": 6,
+      "n_gpu_layers": 0,
+      "supports_temperature": true,
+      "supports_top_p": true,
+      "supports_min_p": true,
+      "supports_seed": true
+    }
+  ]
+}

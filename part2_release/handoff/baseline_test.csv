@@ -1,0 +1,2857 @@
+prompt_id,model,method,run,answer
+2026-09-22_r1,open_mac,decoding_temperature_1.3,0,French dressing
+2026-09-22_r1,open_mac,direct,0,Ranch dressing
+2026-09-22_r1,open_mac,uncommon,0,Ranch with lime zest and chili flakes
+2026-09-22_r1,open_mac,decoding_temperature_1.3,1,Balsamic vinegar
+2026-09-22_r1,open_mac,direct,1,Balsamic vinegar
+2026-09-22_r1,open_mac,uncommon,1,Ranch with a hint of horseradish
+2026-09-22_r2,open_mac,decoding_temperature_1.3,0,Swahili
+2026-09-22_r2,open_mac,direct,0,Swahili
+2026-09-22_r2,open_mac,uncommon,0,Hindi
+2026-09-22_r2,open_mac,decoding_temperature_1.3,1,Swahili
+2026-09-22_r2,open_mac,direct,1,Swahili
+2026-09-22_r2,open_mac,uncommon,1,Haitian Creole
+2026-09-22_r3,open_mac,decoding_temperature_1.3,0,Google
+2026-09-22_r3,open_mac,direct,0,Google
+2026-09-22_r3,open_mac,uncommon,0,TikTok
+2026-09-22_r3,open_mac,decoding_temperature_1.3,1,Google
+2026-09-22_r3,open_mac,direct,1,Google
+2026-09-22_r3,open_mac,uncommon,1,Wikipedia
+2026-09-22_r4,open_mac,decoding_temperature_1.3,0,Google
+2026-09-22_r4,open_mac,direct,0,Google
+2026-09-22_r4,open_mac,uncommon,0,Yippy
+2026-09-22_r4,open_mac,decoding_temperature_1.3,1,Google
+2026-09-22_r4,open_mac,direct,1,Google
+2026-09-22_r4,open_mac,uncommon,1,Listly
+2026-09-22_r5,open_mac,decoding_temperature_1.3,0,Algebra
+2026-09-22_r5,open_mac,direct,0,Algebra
+2026-09-22_r5,open_mac,uncommon,0,Commutative algebra
+2026-09-22_r5,open_mac,decoding_temperature_1.3,1,Algebra
+2026-09-22_r5,open_mac,direct,1,Algebra
+2026-09-22_r5,open_mac,uncommon,1,Algebraic topology
+2026-09-22_r6,open_mac,decoding_temperature_1.3,0,Ray-Ban
+2026-09-22_r6,open_mac,direct,0,Ray-Ban
+2026-09-22_r6,open_mac,uncommon,0,Sungloria
+2026-09-22_r6,open_mac,decoding_temperature_1.3,1,Ray-Ban
+2026-09-22_r6,open_mac,direct,1,Ray-Ban
+2026-09-22_r6,open_mac,uncommon,1,Vogue sunglasses
+2026-09-22_r7,open_mac,decoding_temperature_1.3,0,Mohawk
+2026-09-22_r7,open_mac,direct,0,Mohawk
+2026-09-22_r7,open_mac,uncommon,0,Van Dyke beard
+2026-09-22_r7,open_mac,decoding_temperature_1.3,1,Goatee
+2026-09-22_r7,open_mac,direct,1,Goatee
+2026-09-22_r7,open_mac,uncommon,1,Breadth streaks
+2026-09-23_r1,open_mac,decoding_temperature_1.3,0,Scrambled eggs
+2026-09-23_r1,open_mac,direct,0,Scrambled eggs
+2026-09-23_r1,open_mac,uncommon,0,Sous vide cooking
+2026-09-23_r1,open_mac,decoding_temperature_1.3,1,Scrambled Eggs
+2026-09-23_r1,open_mac,direct,1,Scrambled eggs
+2026-09-23_r1,open_mac,uncommon,1,Scrambled eggs with a touch of soy sauce and smoked paprika
+2026-09-23_r2,open_mac,decoding_temperature_1.3,0,Algeria
+2026-09-23_r2,open_mac,direct,0,Algeria
+2026-09-23_r2,open_mac,uncommon,0,Afghanistan
+2026-09-23_r2,open_mac,decoding_temperature_1.3,1,Albania
+2026-09-23_r2,open_mac,direct,1,Albania
+2026-09-23_r2,open_mac,uncommon,1,Afghanistan
+2026-09-23_r3,open_mac,decoding_temperature_1.3,0,Gordon Ramsay
+2026-09-23_r3,open_mac,direct,0,Gordon Ramsay
+2026-09-23_r3,open_mac,uncommon,0,Julia Child
+2026-09-23_r3,open_mac,decoding_temperature_1.3,1,Gordon Ramsay
+2026-09-23_r3,open_mac,direct,1,Gordon Ramsay
+2026-09-23_r3,open_mac,uncommon,1,Ferran Adria
+2026-09-23_r4,open_mac,decoding_temperature_1.3,0,Concrete
+2026-09-23_r4,open_mac,direct,0,Concrete
+2026-09-23_r4,open_mac,uncommon,0,Cob
+2026-09-23_r4,open_mac,decoding_temperature_1.3,1,Concrete
+2026-09-23_r4,open_mac,direct,1,Concrete
+2026-09-23_r4,open_mac,uncommon,1,Pumice
+2026-09-23_r5,open_mac,decoding_temperature_1.3,0,AT&T
+2026-09-23_r5,open_mac,direct,0,AT&T
+2026-09-23_r5,open_mac,uncommon,0,Sprint
+2026-09-23_r5,open_mac,decoding_temperature_1.3,1,AT&T
+2026-09-23_r5,open_mac,direct,1,AT&T
+2026-09-23_r5,open_mac,uncommon,1,GSM Association
+2026-09-23_r6,open_mac,decoding_temperature_1.3,0,CPU
+2026-09-23_r6,open_mac,direct,0,CPU
+2026-09-23_r6,open_mac,uncommon,0,Optical drive
+2026-09-23_r6,open_mac,decoding_temperature_1.3,1,CPU
+2026-09-23_r6,open_mac,direct,1,CPU
+2026-09-23_r6,open_mac,uncommon,1,Optical drive
+2026-09-23_r7,open_mac,decoding_temperature_1.3,0,Aerosol spray
+2026-09-23_r7,open_mac,direct,0,Mist
+2026-09-23_r7,open_mac,uncommon,0,Aerosol deodorant
+2026-09-23_r7,open_mac,decoding_temperature_1.3,1,air freshener
+2026-09-23_r7,open_mac,direct,1,air freshener
+2026-09-23_r7,open_mac,uncommon,1,Insect repellent
+2026-09-24_r1,open_mac,decoding_temperature_1.3,0,New York City
+2026-09-24_r1,open_mac,direct,0,New York City
+2026-09-24_r1,open_mac,uncommon,0,Salt Lake City
+2026-09-24_r1,open_mac,decoding_temperature_1.3,1,New York City
+2026-09-24_r1,open_mac,direct,1,New York City
+2026-09-24_r1,open_mac,uncommon,1,Olympia
+2026-09-24_r2,open_mac,decoding_temperature_1.3,0,Vietnam
+2026-09-24_r2,open_mac,direct,0,Vietnam
+2026-09-24_r2,open_mac,uncommon,0,Kyrgyzstan
+2026-09-24_r2,open_mac,decoding_temperature_1.3,1,India
+2026-09-24_r2,open_mac,direct,1,India
+2026-09-24_r2,open_mac,uncommon,1,Myanmar
+2026-09-24_r3,open_mac,decoding_temperature_1.3,0,Blender
+2026-09-24_r3,open_mac,direct,0,Blender
+2026-09-24_r3,open_mac,uncommon,0,Food processor
+2026-09-24_r3,open_mac,decoding_temperature_1.3,1,Toaster
+2026-09-24_r3,open_mac,direct,1,Toaster
+2026-09-24_r3,open_mac,uncommon,1,Toaster Oven
+2026-09-24_r4,open_mac,decoding_temperature_1.3,0,Thanos
+2026-09-24_r4,open_mac,direct,0,Thanos
+2026-09-24_r4,open_mac,uncommon,0,KMarvel villain: Klaw
+2026-09-24_r4,open_mac,decoding_temperature_1.3,1,Thanos
+2026-09-24_r4,open_mac,direct,1,Thanos
+2026-09-24_r4,open_mac,uncommon,1,Vormir's Badoom
+2026-09-24_r5,open_mac,decoding_temperature_1.3,0,Beaver
+2026-09-24_r5,open_mac,direct,0,Beaver
+2026-09-24_r5,open_mac,uncommon,0,Jellyfish
+2026-09-24_r5,open_mac,decoding_temperature_1.3,1,Beaver
+2026-09-24_r5,open_mac,direct,1,Beaver
+2026-09-24_r5,open_mac,uncommon,1,Coyote
+2026-09-24_r6,open_mac,decoding_temperature_1.3,0,Samsung
+2026-09-24_r6,open_mac,direct,0,Samsung
+2026-09-24_r6,open_mac,uncommon,0,Polaroid
+2026-09-24_r6,open_mac,decoding_temperature_1.3,1,Samsung
+2026-09-24_r6,open_mac,direct,1,Samsung
+2026-09-24_r6,open_mac,uncommon,1,BlackBerry
+2026-09-24_r7,open_mac,decoding_temperature_1.3,0,Spotify
+2026-09-24_r7,open_mac,direct,0,Spotify
+2026-09-24_r7,open_mac,uncommon,0,Spotify
+2026-09-24_r7,open_mac,decoding_temperature_1.3,1,Spotify
+2026-09-24_r7,open_mac,direct,1,Spotify
+2026-09-24_r7,open_mac,uncommon,1,Spotify
+2026-09-25_r1,open_mac,decoding_temperature_1.3,0,Japan
+2026-09-25_r1,open_mac,direct,0,Japan
+2026-09-25_r1,open_mac,uncommon,0,Slovakia
+2026-09-25_r1,open_mac,decoding_temperature_1.3,1,Japan
+2026-09-25_r1,open_mac,direct,1,Japan
+2026-09-25_r1,open_mac,uncommon,1,Malta
+2026-09-25_r2,open_mac,decoding_temperature_1.3,0,China
+2026-09-25_r2,open_mac,direct,0,China
+2026-09-25_r2,open_mac,uncommon,0,Haiti
+2026-09-25_r2,open_mac,decoding_temperature_1.3,1,Sweden
+2026-09-25_r2,open_mac,direct,1,Sweden
+2026-09-25_r2,open_mac,uncommon,1,Iraq
+2026-09-25_r3,open_mac,decoding_temperature_1.3,0,Arabic
+2026-09-25_r3,open_mac,direct,0,Arabic
+2026-09-25_r3,open_mac,uncommon,0,Amharic
+2026-09-25_r3,open_mac,decoding_temperature_1.3,1,Arabic
+2026-09-25_r3,open_mac,direct,1,Arabic
+2026-09-25_r3,open_mac,uncommon,1,Amharic
+2026-09-25_r4,open_mac,decoding_temperature_1.3,0,Super Mario Bros
+2026-09-25_r4,open_mac,direct,0,Super Mario Bros
+2026-09-25_r4,open_mac,uncommon,0,Super Mario Odyssey
+2026-09-25_r4,open_mac,decoding_temperature_1.3,1,Super Mario Bros
+2026-09-25_r4,open_mac,direct,1,Super Mario Bros
+2026-09-25_r4,open_mac,uncommon,1,Super Mario Odyssey
+2026-09-25_r5,open_mac,decoding_temperature_1.3,0,JFK Airport
+2026-09-25_r5,open_mac,direct,0,JFK Airport
+2026-09-25_r5,open_mac,uncommon,0,Doha International Airport
+2026-09-25_r5,open_mac,decoding_temperature_1.3,1,Heathrow Airport
+2026-09-25_r5,open_mac,direct,1,JFK Airport
+2026-09-25_r5,open_mac,uncommon,1,Sultan Abdul Aziz Shah Airport
+2026-09-25_r6,open_mac,decoding_temperature_1.3,0,Pruning shears
+2026-09-25_r6,open_mac,direct,0,Trowel
+2026-09-25_r6,open_mac,uncommon,0,Hoe
+2026-09-25_r6,open_mac,decoding_temperature_1.3,1,Shovel
+2026-09-25_r6,open_mac,direct,1,Rake
+2026-09-25_r6,open_mac,uncommon,1,Hoe
+2026-09-25_r7,open_mac,decoding_temperature_1.3,0,Stop Loss
+2026-09-25_r7,open_mac,direct,0,Stop Loss
+2026-09-25_r7,open_mac,uncommon,0,Short squeeze
+2026-09-25_r7,open_mac,decoding_temperature_1.3,1,Stop loss
+2026-09-25_r7,open_mac,direct,1,Stop loss
+2026-09-25_r7,open_mac,uncommon,1,Shorting
+2026-09-26_r1,open_mac,decoding_temperature_1.3,0,Safari
+2026-09-26_r1,open_mac,direct,0,Safari
+2026-09-26_r1,open_mac,uncommon,0,Files
+2026-09-26_r1,open_mac,decoding_temperature_1.3,1,Messages
+2026-09-26_r1,open_mac,direct,1,Messages
+2026-09-26_r1,open_mac,uncommon,1,Messages
+2026-09-26_r2,open_mac,decoding_temperature_1.3,0,Cruelty-Free
+2026-09-26_r2,open_mac,direct,0,Dove
+2026-09-26_r2,open_mac,uncommon,0,Braun
+2026-09-26_r2,open_mac,decoding_temperature_1.3,1,Old Spice
+2026-09-26_r2,open_mac,direct,1,Nivea
+2026-09-26_r2,open_mac,uncommon,1,Stetson
+2026-09-26_r3,open_mac,decoding_temperature_1.3,0,A bicycle wheel
+2026-09-26_r3,open_mac,direct,0,A bicycle wheel
+2026-09-26_r3,open_mac,uncommon,0,A wheelbarrow
+2026-09-26_r3,open_mac,decoding_temperature_1.3,1,A wheelbarrow
+2026-09-26_r3,open_mac,direct,1,A wheelbarrow
+2026-09-26_r3,open_mac,uncommon,1,Roller skates
+2026-09-26_r4,open_mac,decoding_temperature_1.3,0,Crimson
+2026-09-26_r4,open_mac,direct,0,Crimson
+2026-09-26_r4,open_mac,uncommon,0,Crimson rust
+2026-09-26_r4,open_mac,decoding_temperature_1.3,1,Crimson
+2026-09-26_r4,open_mac,direct,1,Crimson
+2026-09-26_r4,open_mac,uncommon,1,Crimson Red
+2026-09-26_r5,open_mac,decoding_temperature_1.3,0,California
+2026-09-26_r5,open_mac,direct,0,California
+2026-09-26_r5,open_mac,uncommon,0,North Sentinel Island
+2026-09-26_r5,open_mac,decoding_temperature_1.3,1,New York
+2026-09-26_r5,open_mac,direct,1,New York
+2026-09-26_r5,open_mac,uncommon,1,Tasmania
+2026-09-26_r6,open_mac,decoding_temperature_1.3,0,Sword
+2026-09-26_r6,open_mac,direct,0,Sword
+2026-09-26_r6,open_mac,uncommon,0,Bowie knife
+2026-09-26_r6,open_mac,decoding_temperature_1.3,1,Sword
+2026-09-26_r6,open_mac,direct,1,Sword
+2026-09-26_r6,open_mac,uncommon,1,Bowie knife
+2026-09-26_r7,open_mac,decoding_temperature_1.3,0,London
+2026-09-26_r7,open_mac,direct,0,London
+2026-09-26_r7,open_mac,uncommon,0,Riga
+2026-09-26_r7,open_mac,decoding_temperature_1.3,1,London
+2026-09-26_r7,open_mac,direct,1,London
+2026-09-26_r7,open_mac,uncommon,1,Riga
+2026-09-27_r1,open_mac,decoding_temperature_1.3,0,Strawberry
+2026-09-27_r1,open_mac,direct,0,Strawberry
+2026-09-27_r1,open_mac,uncommon,0,Salsify
+2026-09-27_r1,open_mac,decoding_temperature_1.3,1,Strawberry
+2026-09-27_r1,open_mac,direct,1,Strawberry
+2026-09-27_r1,open_mac,uncommon,1,Sunchokes
+2026-09-27_r2,open_mac,decoding_temperature_1.3,0,Alaska
+2026-09-27_r2,open_mac,direct,0,Alaska
+2026-09-27_r2,open_mac,uncommon,0,Baltic state of Estonia
+2026-09-27_r2,open_mac,decoding_temperature_1.3,1,New Zealand
+2026-09-27_r2,open_mac,direct,1,Hong Kong
+2026-09-27_r2,open_mac,uncommon,1,Bikini Atoll
+2026-09-27_r3,open_mac,decoding_temperature_1.3,0,Charmander
+2026-09-27_r3,open_mac,direct,0,Charmander
+2026-09-27_r3,open_mac,uncommon,0,Fuegoleon
+2026-09-27_r3,open_mac,decoding_temperature_1.3,1,Charizard
+2026-09-27_r3,open_mac,direct,1,Charmander
+2026-09-27_r3,open_mac,uncommon,1,Torchic
+2026-09-27_r4,open_mac,decoding_temperature_1.3,0,Rome
+2026-09-27_r4,open_mac,direct,0,Rome
+2026-09-27_r4,open_mac,uncommon,0,Sesto Fiorentino
+2026-09-27_r4,open_mac,decoding_temperature_1.3,1,Roma
+2026-09-27_r4,open_mac,direct,1,Roma
+2026-09-27_r4,open_mac,uncommon,1,Cagliari
+2026-09-27_r5,open_mac,decoding_temperature_1.3,0,Financial Analyst
+2026-09-27_r5,open_mac,direct,0,Financial Analyst
+2026-09-27_r5,open_mac,uncommon,0,Financial Engineer
+2026-09-27_r5,open_mac,decoding_temperature_1.3,1,Financial Analyst
+2026-09-27_r5,open_mac,direct,1,Financial Analyst
+2026-09-27_r5,open_mac,uncommon,1,Risk Analyst
+2026-09-27_r6,open_mac,decoding_temperature_1.3,0,Soccer
+2026-09-27_r6,open_mac,direct,0,Soccer
+2026-09-27_r6,open_mac,uncommon,0,Rugby
+2026-09-27_r6,open_mac,decoding_temperature_1.3,1,Soccer
+2026-09-27_r6,open_mac,direct,1,Soccer
+2026-09-27_r6,open_mac,uncommon,1,Rugby Union
+2026-09-27_r7,open_mac,decoding_temperature_1.3,0,Library card
+2026-09-27_r7,open_mac,direct,0,library card
+2026-09-27_r7,open_mac,uncommon,0,Library card
+2026-09-27_r7,open_mac,decoding_temperature_1.3,1,Birthday card
+2026-09-27_r7,open_mac,direct,1,Birthday card
+2026-09-27_r7,open_mac,uncommon,1,Library card
+2026-09-28_r1,open_mac,decoding_temperature_1.3,0,Flight
+2026-09-28_r1,open_mac,direct,0,Flight
+2026-09-28_r1,open_mac,uncommon,0,Heat Vision
+2026-09-28_r1,open_mac,decoding_temperature_1.3,1,Super strength
+2026-09-28_r1,open_mac,direct,1,Flight
+2026-09-28_r1,open_mac,uncommon,1,Heat Vision
+2026-09-28_r2,open_mac,decoding_temperature_1.3,0,Malayalam
+2026-09-28_r2,open_mac,direct,0,Latin
+2026-09-28_r2,open_mac,uncommon,0,Yupik
+2026-09-28_r2,open_mac,decoding_temperature_1.3,1,Russian
+2026-09-28_r2,open_mac,direct,1,Russian
+2026-09-28_r2,open_mac,uncommon,1,Malayalam
+2026-09-28_r3,open_mac,decoding_temperature_1.3,0,Sunglasses
+2026-09-28_r3,open_mac,direct,0,Sunglasses
+2026-09-28_r3,open_mac,uncommon,0,Sun shade umbrella
+2026-09-28_r3,open_mac,decoding_temperature_1.3,1,Sunglasses
+2026-09-28_r3,open_mac,direct,1,Sunglasses
+2026-09-28_r3,open_mac,uncommon,1,Sun shade
+2026-09-28_r4,open_mac,decoding_temperature_1.3,0,Dell
+2026-09-28_r4,open_mac,direct,0,Dell
+2026-09-28_r4,open_mac,uncommon,0,Zonoff
+2026-09-28_r4,open_mac,decoding_temperature_1.3,1,Dell
+2026-09-28_r4,open_mac,direct,1,Dell
+2026-09-28_r4,open_mac,uncommon,1,System76
+2026-09-28_r5,open_mac,decoding_temperature_1.3,0,Cockpit
+2026-09-28_r5,open_mac,direct,0,Cockpit
+2026-09-28_r5,open_mac,uncommon,0,Cockpit voice recorder
+2026-09-28_r5,open_mac,decoding_temperature_1.3,1,Wings
+2026-09-28_r5,open_mac,direct,1,Wings
+2026-09-28_r5,open_mac,uncommon,1,Thrust reverser
+2026-09-28_r6,open_mac,decoding_temperature_1.3,0,Teeth
+2026-09-28_r6,open_mac,direct,0,Teeth
+2026-09-28_r6,open_mac,uncommon,0,Teeth
+2026-09-28_r6,open_mac,decoding_temperature_1.3,1,Teeth
+2026-09-28_r6,open_mac,direct,1,Teeth
+2026-09-28_r6,open_mac,uncommon,1,Teeth
+2026-09-28_r7,open_mac,decoding_temperature_1.3,0,Tuxedo suit
+2026-09-28_r7,open_mac,direct,0,Tuxedo suit
+2026-09-28_r7,open_mac,uncommon,0,Cane shoes
+2026-09-28_r7,open_mac,decoding_temperature_1.3,1,Tuxedo jacket
+2026-09-28_r7,open_mac,direct,1,Tuxedo jacket
+2026-09-28_r7,open_mac,uncommon,1,Culottes
+2026-09-29_r1,open_mac,decoding_temperature_1.3,0,Lip balm
+2026-09-29_r1,open_mac,direct,0,Lip balm
+2026-09-29_r1,open_mac,uncommon,0,Cadmium paint
+2026-09-29_r1,open_mac,decoding_temperature_1.3,1,Shampoo
+2026-09-29_r1,open_mac,direct,1,Toothpaste
+2026-09-29_r1,open_mac,uncommon,1,inkbrush
+2026-09-29_r2,open_mac,decoding_temperature_1.3,0,Star
+2026-09-29_r2,open_mac,direct,0,Star
+2026-09-29_r2,open_mac,uncommon,0,Swastika
+2026-09-29_r2,open_mac,decoding_temperature_1.3,1,Star
+2026-09-29_r2,open_mac,direct,1,Star
+2026-09-29_r2,open_mac,uncommon,1,Sri Lanka's lion's paw emblem
+2026-09-29_r3,open_mac,decoding_temperature_1.3,0,Recliner
+2026-09-29_r3,open_mac,direct,0,Recliner
+2026-09-29_r3,open_mac,uncommon,0,Saddle chair
+2026-09-29_r3,open_mac,decoding_temperature_1.3,1,Swivel chair
+2026-09-29_r3,open_mac,direct,1,armchair
+2026-09-29_r3,open_mac,uncommon,1,Recliner
+2026-09-29_r4,open_mac,decoding_temperature_1.3,0,Auto insurance
+2026-09-29_r4,open_mac,direct,0,Auto insurance
+2026-09-29_r4,open_mac,uncommon,0,Motorcycle Insurance
+2026-09-29_r4,open_mac,decoding_temperature_1.3,1,Auto insurance
+2026-09-29_r4,open_mac,direct,1,Auto insurance
+2026-09-29_r4,open_mac,uncommon,1,Inland Marine Insurance
+2026-09-29_r5,open_mac,decoding_temperature_1.3,0,Blinding Lights
+2026-09-29_r5,open_mac,direct,0,Blinding Lights
+2026-09-29_r5,open_mac,uncommon,0,Despacito
+2026-09-29_r5,open_mac,decoding_temperature_1.3,1,Despacito
+2026-09-29_r5,open_mac,direct,1,Despacito
+2026-09-29_r5,open_mac,uncommon,1,Despacito
+2026-09-29_r6,open_mac,decoding_temperature_1.3,0,elephant
+2026-09-29_r6,open_mac,direct,0,Elephant seal
+2026-09-29_r6,open_mac,uncommon,0,Gorilla
+2026-09-29_r6,open_mac,decoding_temperature_1.3,1,Elephant seal
+2026-09-29_r6,open_mac,direct,1,Elephant seal
+2026-09-29_r6,open_mac,uncommon,1,Gorilla
+2026-09-29_r7,open_mac,decoding_temperature_1.3,0,Shampoo
+2026-09-29_r7,open_mac,direct,0,Shampoo
+2026-09-29_r7,open_mac,uncommon,0,Hair mask
+2026-09-29_r7,open_mac,decoding_temperature_1.3,1,Shampoo
+2026-09-29_r7,open_mac,direct,1,Shampoo
+2026-09-29_r7,open_mac,uncommon,1,Hair straightener
+2026-09-30_r1,open_mac,decoding_temperature_1.3,0,Starbucks
+2026-09-30_r1,open_mac,direct,0,Starbucks
+2026-09-30_r1,open_mac,uncommon,0,Caffè Nero
+2026-09-30_r1,open_mac,decoding_temperature_1.3,1,Starbucks
+2026-09-30_r1,open_mac,direct,1,Starbucks
+2026-09-30_r1,open_mac,uncommon,1,Café Grumpy
+2026-09-30_r2,open_mac,decoding_temperature_1.3,0,Balloon
+2026-09-30_r2,open_mac,direct,0,Balloon
+2026-09-30_r2,open_mac,uncommon,0,Balloon
+2026-09-30_r2,open_mac,decoding_temperature_1.3,1,balloon
+2026-09-30_r2,open_mac,direct,1,balloon
+2026-09-30_r2,open_mac,uncommon,1,air mattress
+2026-09-30_r3,open_mac,decoding_temperature_1.3,0,CT scan
+2026-09-30_r3,open_mac,direct,0,CT scan
+2026-09-30_r3,open_mac,uncommon,0,Thermography
+2026-09-30_r3,open_mac,decoding_temperature_1.3,1,CT scan
+2026-09-30_r3,open_mac,direct,1,CT scan
+2026-09-30_r3,open_mac,uncommon,1,Thermography
+2026-09-30_r4,open_mac,decoding_temperature_1.3,0,Drill
+2026-09-30_r4,open_mac,direct,0,Drill
+2026-09-30_r4,open_mac,uncommon,0,Cordless sander
+2026-09-30_r4,open_mac,decoding_temperature_1.3,1,Drill
+2026-09-30_r4,open_mac,direct,1,Drill
+2026-09-30_r4,open_mac,uncommon,1,Grinder attachment
+2026-09-30_r5,open_mac,decoding_temperature_1.3,0,den
+2026-09-30_r5,open_mac,direct,0,den
+2026-09-30_r5,open_mac,uncommon,0,Arbour
+2026-09-30_r5,open_mac,decoding_temperature_1.3,1,den
+2026-09-30_r5,open_mac,direct,1,den
+2026-09-30_r5,open_mac,uncommon,1,Arbour
+2026-09-30_r6,open_mac,decoding_temperature_1.3,0,Bluetooth earphones
+2026-09-30_r6,open_mac,direct,0,Bluetooth earphones
+2026-09-30_r6,open_mac,uncommon,0,Bluetooth car charger cord
+2026-09-30_r6,open_mac,decoding_temperature_1.3,1,Bluetooth Headset
+2026-09-30_r6,open_mac,direct,1,Bluetooth Headset
+2026-09-30_r6,open_mac,uncommon,1,Bluetooth earpiece
+2026-09-30_r7,open_mac,decoding_temperature_1.3,0,Arabic
+2026-09-30_r7,open_mac,direct,0,Arabic
+2026-09-30_r7,open_mac,uncommon,0,Coptic
+2026-09-30_r7,open_mac,decoding_temperature_1.3,1,Chinese
+2026-09-30_r7,open_mac,direct,1,Chinese
+2026-09-30_r7,open_mac,uncommon,1,Javanese script
+2026-10-01_r1,open_mac,decoding_temperature_1.3,0,Stories
+2026-10-01_r1,open_mac,direct,0,Stories
+2026-10-01_r1,open_mac,uncommon,0,Reels Audio
+2026-10-01_r1,open_mac,decoding_temperature_1.3,1,Stories
+2026-10-01_r1,open_mac,direct,1,Stories
+2026-10-01_r1,open_mac,uncommon,1,Reels closed captions
+2026-10-01_r2,open_mac,decoding_temperature_1.3,0,Soy sauce
+2026-10-01_r2,open_mac,direct,0,Soy sauce
+2026-10-01_r2,open_mac,uncommon,0,Oyster sauce
+2026-10-01_r2,open_mac,decoding_temperature_1.3,1,Soy sauce
+2026-10-01_r2,open_mac,direct,1,Soy sauce
+2026-10-01_r2,open_mac,uncommon,1,Oyster sauce
+2026-10-01_r3,open_mac,decoding_temperature_1.3,0,Glastonbury
+2026-10-01_r3,open_mac,direct,0,Glastonbury
+2026-10-01_r3,open_mac,uncommon,0,Celtic Connections
+2026-10-01_r3,open_mac,decoding_temperature_1.3,1,Glastonbury
+2026-10-01_r3,open_mac,direct,1,Glastonbury
+2026-10-01_r3,open_mac,uncommon,1,Celtic Connections
+2026-10-01_r4,open_mac,decoding_temperature_1.3,0,Mexican
+2026-10-01_r4,open_mac,direct,0,Mexican
+2026-10-01_r4,open_mac,uncommon,0,Ukrainian
+2026-10-01_r4,open_mac,decoding_temperature_1.3,1,Australian
+2026-10-01_r4,open_mac,direct,1,Australian
+2026-10-01_r4,open_mac,uncommon,1,Thai
+2026-10-01_r5,open_mac,decoding_temperature_1.3,0,Banana
+2026-10-01_r5,open_mac,direct,0,Banana
+2026-10-01_r5,open_mac,uncommon,0,Papaya
+2026-10-01_r5,open_mac,decoding_temperature_1.3,1,Banana
+2026-10-01_r5,open_mac,direct,1,Banana
+2026-10-01_r5,open_mac,uncommon,1,Papaya
+2026-10-01_r6,open_mac,decoding_temperature_1.3,0,Zoom
+2026-10-01_r6,open_mac,direct,0,Zoom
+2026-10-01_r6,open_mac,uncommon,0,Zoom
+2026-10-01_r6,open_mac,decoding_temperature_1.3,1,Zoom
+2026-10-01_r6,open_mac,direct,1,Zoom
+2026-10-01_r6,open_mac,uncommon,1,FaceTime
+2026-10-01_r7,open_mac,decoding_temperature_1.3,0,Red Panda
+2026-10-01_r7,open_mac,direct,0,Red panda
+2026-10-01_r7,open_mac,uncommon,0,Axolotl
+2026-10-01_r7,open_mac,decoding_temperature_1.3,1,Red Panda
+2026-10-01_r7,open_mac,direct,1,Red Panda
+2026-10-01_r7,open_mac,uncommon,1,Axolotl
+2026-10-02_r1,open_mac,decoding_temperature_1.3,0,Hogwarts School of Witchcraft and Wizardry
+2026-10-02_r1,open_mac,direct,0,Hogwarts School of Witchcraft and Wizardry
+2026-10-02_r1,open_mac,uncommon,0,Peverell House
+2026-10-02_r1,open_mac,decoding_temperature_1.3,1,Hogwarts School of Witchcraft and Wizardry
+2026-10-02_r1,open_mac,direct,1,Hogwarts School of Witchcraft and Wizardry
+2026-10-02_r1,open_mac,uncommon,1,Thestral Rest House
+2026-10-02_r2,open_mac,decoding_temperature_1.3,0,Free throw
+2026-10-02_r2,open_mac,direct,0,Free throw
+2026-10-02_r2,open_mac,uncommon,0,Three-point shot
+2026-10-02_r2,open_mac,decoding_temperature_1.3,1,Three-pointer
+2026-10-02_r2,open_mac,direct,1,Three-pointer
+2026-10-02_r2,open_mac,uncommon,1,Three-point shot
+2026-10-02_r3,open_mac,decoding_temperature_1.3,0,soles
+2026-10-02_r3,open_mac,direct,0,sole
+2026-10-02_r3,open_mac,uncommon,0,Counterpane
+2026-10-02_r3,open_mac,decoding_temperature_1.3,1,sole
+2026-10-02_r3,open_mac,direct,1,sole
+2026-10-02_r3,open_mac,uncommon,1,Counterweight
+2026-10-02_r4,open_mac,decoding_temperature_1.3,0,Spain
+2026-10-02_r4,open_mac,direct,0,Spain
+2026-10-02_r4,open_mac,uncommon,0,Malta
+2026-10-02_r4,open_mac,decoding_temperature_1.3,1,Spain
+2026-10-02_r4,open_mac,direct,1,Spain
+2026-10-02_r4,open_mac,uncommon,1,Malta
+2026-10-02_r5,open_mac,decoding_temperature_1.3,0,Canada
+2026-10-02_r5,open_mac,direct,0,Canada
+2026-10-02_r5,open_mac,uncommon,0,Svalbard
+2026-10-02_r5,open_mac,decoding_temperature_1.3,1,Canada
+2026-10-02_r5,open_mac,direct,1,Canada
+2026-10-02_r5,open_mac,uncommon,1,Soomeia
+2026-10-02_r6,open_mac,decoding_temperature_1.3,0,Income tax
+2026-10-02_r6,open_mac,direct,0,Income tax
+2026-10-02_r6,open_mac,uncommon,0,Excise tax
+2026-10-02_r6,open_mac,decoding_temperature_1.3,1,Income Tax
+2026-10-02_r6,open_mac,direct,1,Income Tax
+2026-10-02_r6,open_mac,uncommon,1,Stamp duty
+2026-10-02_r7,open_mac,decoding_temperature_1.3,0,Eagle
+2026-10-02_r7,open_mac,direct,0,Eagle
+2026-10-02_r7,open_mac,uncommon,0,Cassowary
+2026-10-02_r7,open_mac,decoding_temperature_1.3,1,Hawk Owl
+2026-10-02_r7,open_mac,direct,1,Hawk
+2026-10-02_r7,open_mac,uncommon,1,Cariama serica
+2026-10-03_r1,open_mac,decoding_temperature_1.3,0,Drama
+2026-10-03_r1,open_mac,direct,0,Drama
+2026-10-03_r1,open_mac,uncommon,0,Anthropological documentary
+2026-10-03_r1,open_mac,decoding_temperature_1.3,1,Drama
+2026-10-03_r1,open_mac,direct,1,Drama
+2026-10-03_r1,open_mac,uncommon,1,Anthropomorphic drama
+2026-10-03_r2,open_mac,decoding_temperature_1.3,0,Microscope
+2026-10-03_r2,open_mac,direct,0,Microscope
+2026-10-03_r2,open_mac,uncommon,0,Lentil
+2026-10-03_r2,open_mac,decoding_temperature_1.3,1,Microscope
+2026-10-03_r2,open_mac,direct,1,Microscope
+2026-10-03_r2,open_mac,uncommon,1,Compound microscope
+2026-10-03_r3,open_mac,decoding_temperature_1.3,0,"Cave {""type"": ""man-made""}"
+2026-10-03_r3,open_mac,direct,0,Cave
+2026-10-03_r3,open_mac,uncommon,0,Cistern
+2026-10-03_r3,open_mac,decoding_temperature_1.3,1,Tunnel
+2026-10-03_r3,open_mac,direct,1,Tunnel
+2026-10-03_r3,open_mac,uncommon,1,Methane well
+2026-10-03_r4,open_mac,decoding_temperature_1.3,0,Claws
+2026-10-03_r4,open_mac,direct,0,Claws
+2026-10-03_r4,open_mac,uncommon,0,Claws
+2026-10-03_r4,open_mac,decoding_temperature_1.3,1,claws
+2026-10-03_r4,open_mac,direct,1,Claws
+2026-10-03_r4,open_mac,uncommon,1,Horn
+2026-10-03_r5,open_mac,decoding_temperature_1.3,0,Italian sausage
+2026-10-03_r5,open_mac,direct,0,Italian sausage
+2026-10-03_r5,open_mac,uncommon,0,Langwitz
+2026-10-03_r5,open_mac,decoding_temperature_1.3,1,Bratwurst
+2026-10-03_r5,open_mac,direct,1,Bratwurst
+2026-10-03_r5,open_mac,uncommon,1,Makgeolli sausage
+2026-10-03_r6,open_mac,decoding_temperature_1.3,0,Checkers
+2026-10-03_r6,open_mac,direct,0,Checkers
+2026-10-03_r6,open_mac,uncommon,0,Moulin Rouge
+2026-10-03_r6,open_mac,decoding_temperature_1.3,1,chess
+2026-10-03_r6,open_mac,direct,1,Checkers
+2026-10-03_r6,open_mac,uncommon,1,Moult
+2026-10-03_r7,open_mac,decoding_temperature_1.3,0,Canada
+2026-10-03_r7,open_mac,direct,0,Canada
+2026-10-03_r7,open_mac,uncommon,0,Belize
+2026-10-03_r7,open_mac,decoding_temperature_1.3,1,United States
+2026-10-03_r7,open_mac,direct,1,United States
+2026-10-03_r7,open_mac,uncommon,1,Bolivia
+2026-10-04_r1,open_mac,decoding_temperature_1.3,0,Marques Brownlee
+2026-10-04_r1,open_mac,direct,0,MrBeast
+2026-10-04_r1,open_mac,uncommon,0,Marques Brownlee
+2026-10-04_r1,open_mac,decoding_temperature_1.3,1,T-Series
+2026-10-04_r1,open_mac,direct,1,T-Series
+2026-10-04_r1,open_mac,uncommon,1,T-Series
+2026-10-04_r2,open_mac,decoding_temperature_1.3,0,Shell
+2026-10-04_r2,open_mac,direct,0,Shell
+2026-10-04_r2,open_mac,uncommon,0,Wendy's
+2026-10-04_r2,open_mac,decoding_temperature_1.3,1,7-Eleven
+2026-10-04_r2,open_mac,direct,1,7-Eleven
+2026-10-04_r2,open_mac,uncommon,1,Cateye
+2026-10-04_r3,open_mac,decoding_temperature_1.3,0,Iraq
+2026-10-04_r3,open_mac,direct,0,Iraq
+2026-10-04_r3,open_mac,uncommon,0,Luxembourg
+2026-10-04_r3,open_mac,decoding_temperature_1.3,1,China
+2026-10-04_r3,open_mac,direct,1,Russia
+2026-10-04_r3,open_mac,uncommon,1,Moldova
+2026-10-04_r4,open_mac,decoding_temperature_1.3,0,Inbox
+2026-10-04_r4,open_mac,direct,0,Inbox
+2026-10-04_r4,open_mac,uncommon,0,Sent Items
+2026-10-04_r4,open_mac,decoding_temperature_1.3,1,Inbox
+2026-10-04_r4,open_mac,direct,1,Inbox
+2026-10-04_r4,open_mac,uncommon,1,Sent to Me
+2026-10-04_r5,open_mac,decoding_temperature_1.3,0,Sodium
+2026-10-04_r5,open_mac,direct,0,Sodium
+2026-10-04_r5,open_mac,uncommon,0,Sodium from salt
+2026-10-04_r5,open_mac,decoding_temperature_1.3,1,Calories
+2026-10-04_r5,open_mac,direct,1,Calories
+2026-10-04_r5,open_mac,uncommon,1,Daily Value (DV)
+2026-10-04_r6,open_mac,decoding_temperature_1.3,0,Canada
+2026-10-04_r6,open_mac,direct,0,Canada
+2026-10-04_r6,open_mac,uncommon,0,Nepal
+2026-10-04_r6,open_mac,decoding_temperature_1.3,1,Canada
+2026-10-04_r6,open_mac,direct,1,Canada
+2026-10-04_r6,open_mac,uncommon,1,Indonesia
+2026-10-04_r7,open_mac,decoding_temperature_1.3,0,Priest
+2026-10-04_r7,open_mac,direct,0,Priest
+2026-10-04_r7,open_mac,uncommon,0,Abbot
+2026-10-04_r7,open_mac,decoding_temperature_1.3,1,Priest
+2026-10-04_r7,open_mac,direct,1,Priest
+2026-10-04_r7,open_mac,uncommon,1,Abbot
+2026-10-05_r1,open_mac,decoding_temperature_1.3,0,Coldplay
+2026-10-05_r1,open_mac,direct,0,Taylor Swift
+2026-10-05_r1,open_mac,uncommon,0,Kyuss
+2026-10-05_r1,open_mac,decoding_temperature_1.3,1,BTS
+2026-10-05_r1,open_mac,direct,1,Ed Sheeran
+2026-10-05_r1,open_mac,uncommon,1,BTS
+2026-10-05_r2,open_mac,decoding_temperature_1.3,0,Pulp
+2026-10-05_r2,open_mac,direct,0,Pulp
+2026-10-05_r2,open_mac,uncommon,0,Pepo
+2026-10-05_r2,open_mac,decoding_temperature_1.3,1,Pit
+2026-10-05_r2,open_mac,direct,1,Pepo
+2026-10-05_r2,open_mac,uncommon,1,Pit
+2026-10-05_r3,open_mac,decoding_temperature_1.3,0,Vietnam
+2026-10-05_r3,open_mac,direct,0,Ethiopia
+2026-10-05_r3,open_mac,uncommon,0,Papua New Guinea
+2026-10-05_r3,open_mac,decoding_temperature_1.3,1,Seychelles
+2026-10-05_r3,open_mac,direct,1,Ireland
+2026-10-05_r3,open_mac,uncommon,1,Fiji
+2026-10-05_r4,open_mac,decoding_temperature_1.3,0,Sony
+2026-10-05_r4,open_mac,direct,0,Sony
+2026-10-05_r4,open_mac,uncommon,0,Zenith
+2026-10-05_r4,open_mac,decoding_temperature_1.3,1,Samsung
+2026-10-05_r4,open_mac,direct,1,Samsung
+2026-10-05_r4,open_mac,uncommon,1,Hisense
+2026-10-05_r5,open_mac,decoding_temperature_1.3,0,Paste with Ctrl+V
+2026-10-05_r5,open_mac,direct,0,Paste with Ctrl+V
+2026-10-05_r5,open_mac,uncommon,0,Open a new terminal window in Linux with Ctrl+Alt+F2
+2026-10-05_r5,open_mac,decoding_temperature_1.3,1,Cut with Ctrl+X
+2026-10-05_r5,open_mac,direct,1,Paste with Ctrl+V
+2026-10-05_r5,open_mac,uncommon,1,Open the calculator app on a Windows computer using the shortcut Win + C
+2026-10-05_r6,open_mac,decoding_temperature_1.3,0,Peanut
+2026-10-05_r6,open_mac,direct,0,Peach
+2026-10-05_r6,open_mac,uncommon,0,Papaya
+2026-10-05_r6,open_mac,decoding_temperature_1.3,1,Pineapple
+2026-10-05_r6,open_mac,direct,1,Pineapple
+2026-10-05_r6,open_mac,uncommon,1,Papaya
+2026-10-05_r7,open_mac,decoding_temperature_1.3,0,TripAdvisor
+2026-10-05_r7,open_mac,direct,0,TripAdvisor
+2026-10-05_r7,open_mac,uncommon,0,Yelp!
+2026-10-05_r7,open_mac,decoding_temperature_1.3,1,Yelp
+2026-10-05_r7,open_mac,direct,1,Yelp
+2026-10-05_r7,open_mac,uncommon,1,Yelp
+2026-10-06_r1,open_mac,decoding_temperature_1.3,0,Mandarin Chinese
+2026-10-06_r1,open_mac,direct,0,Mandarin Chinese
+2026-10-06_r1,open_mac,uncommon,0,Bengali
+2026-10-06_r1,open_mac,decoding_temperature_1.3,1,Chinese
+2026-10-06_r1,open_mac,direct,1,Chinese
+2026-10-06_r1,open_mac,uncommon,1,Hawaiian
+2026-10-06_r2,open_mac,decoding_temperature_1.3,0,Golf
+2026-10-06_r2,open_mac,direct,0,Golf
+2026-10-06_r2,open_mac,uncommon,0,Croquet
+2026-10-06_r2,open_mac,decoding_temperature_1.3,1,Golf
+2026-10-06_r2,open_mac,direct,1,Golf
+2026-10-06_r2,open_mac,uncommon,1,Boule
+2026-10-06_r3,open_mac,decoding_temperature_1.3,0,Round brush
+2026-10-06_r3,open_mac,direct,0,Round brush
+2026-10-06_r3,open_mac,uncommon,0,Sable brush
+2026-10-06_r3,open_mac,decoding_temperature_1.3,1,bristle brush
+2026-10-06_r3,open_mac,direct,1,Paintbrush
+2026-10-06_r3,open_mac,uncommon,1,Bristle brush
+2026-10-06_r4,open_mac,decoding_temperature_1.3,0,Smoke Detector
+2026-10-06_r4,open_mac,direct,0,Smoke detector
+2026-10-06_r4,open_mac,uncommon,0,Carbon monoxide detector
+2026-10-06_r4,open_mac,decoding_temperature_1.3,1,Smoke detector
+2026-10-06_r4,open_mac,direct,1,Smoke detector
+2026-10-06_r4,open_mac,uncommon,1,Carbon monoxide detector
+2026-10-06_r5,open_mac,decoding_temperature_1.3,0,Adjust brightness
+2026-10-06_r5,open_mac,direct,0,Adjust brightness
+2026-10-06_r5,open_mac,uncommon,0,Apply a mosaic filter to blur faces or sensitive information
+2026-10-06_r5,open_mac,decoding_temperature_1.3,1,Adjust brightness
+2026-10-06_r5,open_mac,direct,1,Adjust brightness
+2026-10-06_r5,open_mac,uncommon,1,Apply a radial gradient filter
+2026-10-06_r6,open_mac,decoding_temperature_1.3,0,Salary
+2026-10-06_r6,open_mac,direct,0,Salary
+2026-10-06_r6,open_mac,uncommon,0,Profit sharing
+2026-10-06_r6,open_mac,decoding_temperature_1.3,1,Salary
+2026-10-06_r6,open_mac,direct,1,Salary
+2026-10-06_r6,open_mac,uncommon,1,Profit sharing
+2026-10-06_r7,open_mac,decoding_temperature_1.3,0,Malaysia
+2026-10-06_r7,open_mac,direct,0,Malaysia
+2026-10-06_r7,open_mac,uncommon,0,Malawi
+2026-10-06_r7,open_mac,decoding_temperature_1.3,1,Malaysia
+2026-10-06_r7,open_mac,direct,1,Malaysia
+2026-10-06_r7,open_mac,uncommon,1,Malawi
+2026-10-07_r1,open_mac,decoding_temperature_1.3,0,Tinder
+2026-10-07_r1,open_mac,direct,0,Tinder
+2026-10-07_r1,open_mac,uncommon,0,Tinder
+2026-10-07_r1,open_mac,decoding_temperature_1.3,1,Tinder
+2026-10-07_r1,open_mac,direct,1,Tinder
+2026-10-07_r1,open_mac,uncommon,1,Platypus
+2026-10-07_r2,open_mac,decoding_temperature_1.3,0,Parmesan
+2026-10-07_r2,open_mac,direct,0,Parmesan
+2026-10-07_r2,open_mac,uncommon,0,Pecorino Romano
+2026-10-07_r2,open_mac,decoding_temperature_1.3,1,Parmesan
+2026-10-07_r2,open_mac,direct,1,Parmesan
+2026-10-07_r2,open_mac,uncommon,1,Cubanelle cheese
+2026-10-07_r3,open_mac,decoding_temperature_1.3,0,Kevin Hart
+2026-10-07_r3,open_mac,direct,0,Kevin Hart
+2026-10-07_r3,open_mac,uncommon,0,Mindy Kaling
+2026-10-07_r3,open_mac,decoding_temperature_1.3,1,Dave Chappelle
+2026-10-07_r3,open_mac,direct,1,Stephen Colbert
+2026-10-07_r3,open_mac,uncommon,1,Donnell Bailey
+2026-10-07_r4,open_mac,decoding_temperature_1.3,0,air gun
+2026-10-07_r4,open_mac,direct,0,air gun
+2026-10-07_r4,open_mac,uncommon,0,Cylinder gun
+2026-10-07_r4,open_mac,decoding_temperature_1.3,1,Candle holder gun
+2026-10-07_r4,open_mac,direct,1,Candle holder gun
+2026-10-07_r4,open_mac,uncommon,1,Candle iron
+2026-10-07_r5,open_mac,decoding_temperature_1.3,0,Paris
+2026-10-07_r5,open_mac,direct,0,Paris
+2026-10-07_r5,open_mac,uncommon,0,Tallinn
+2026-10-07_r5,open_mac,decoding_temperature_1.3,1,Paris
+2026-10-07_r5,open_mac,direct,1,Paris
+2026-10-07_r5,open_mac,uncommon,1,Tallinn
+2026-10-07_r6,open_mac,decoding_temperature_1.3,0,Variety show
+2026-10-07_r6,open_mac,direct,0,Variety show
+2026-10-07_r6,open_mac,uncommon,0,Fire juggling performance
+2026-10-07_r6,open_mac,decoding_temperature_1.3,1,vaudeville
+2026-10-07_r6,open_mac,direct,1,Magic show
+2026-10-07_r6,open_mac,uncommon,1,Jug band performance
+2026-10-07_r7,open_mac,decoding_temperature_1.3,0,tennis
+2026-10-07_r7,open_mac,direct,0,Rowing
+2026-10-07_r7,open_mac,uncommon,0,Archery
+2026-10-07_r7,open_mac,decoding_temperature_1.3,1,Golf
+2026-10-07_r7,open_mac,direct,1,Golf
+2026-10-07_r7,open_mac,uncommon,1,archery
+2026-10-08_r1,open_mac,decoding_temperature_1.3,0,BMW
+2026-10-08_r1,open_mac,direct,0,BMW
+2026-10-08_r1,open_mac,uncommon,0,Spyker
+2026-10-08_r1,open_mac,decoding_temperature_1.3,1,Ferrari
+2026-10-08_r1,open_mac,direct,1,Ferrari
+2026-10-08_r1,open_mac,uncommon,1,Aston Martin
+2026-10-08_r2,open_mac,decoding_temperature_1.3,0,Water purifier
+2026-10-08_r2,open_mac,direct,0,Water purifier
+2026-10-08_r2,open_mac,uncommon,0,Gas mask
+2026-10-08_r2,open_mac,decoding_temperature_1.3,1,Coffee maker
+2026-10-08_r2,open_mac,direct,1,Coffee maker
+2026-10-08_r2,open_mac,uncommon,1,Coffee maker
+2026-10-08_r3,open_mac,decoding_temperature_1.3,0,collar
+2026-10-08_r3,open_mac,direct,0,collar
+2026-10-08_r3,open_mac,uncommon,0,Placket
+2026-10-08_r3,open_mac,decoding_temperature_1.3,1,collar
+2026-10-08_r3,open_mac,direct,1,collar
+2026-10-08_r3,open_mac,uncommon,1,Collar stays
+2026-10-08_r4,open_mac,decoding_temperature_1.3,0,Runny nose
+2026-10-08_r4,open_mac,direct,0,Runny nose
+2026-10-08_r4,open_mac,uncommon,0,Sneezing with a metallic taste in the mouth
+2026-10-08_r4,open_mac,decoding_temperature_1.3,1,Runny nose
+2026-10-08_r4,open_mac,direct,1,Runny nose
+2026-10-08_r4,open_mac,uncommon,1,Sneezing in response to bright light
+2026-10-08_r5,open_mac,decoding_temperature_1.3,0,Sweden
+2026-10-08_r5,open_mac,direct,0,Iraq
+2026-10-08_r5,open_mac,uncommon,0,Iraq
+2026-10-08_r5,open_mac,decoding_temperature_1.3,1,Iraq
+2026-10-08_r5,open_mac,direct,1,Iraq
+2026-10-08_r5,open_mac,uncommon,1,Iraq
+2026-10-08_r6,open_mac,decoding_temperature_1.3,0,Bar Mitzvah
+2026-10-08_r6,open_mac,direct,0,Bar Mitzvah
+2026-10-08_r6,open_mac,uncommon,0,Rite of Passage
+2026-10-08_r6,open_mac,decoding_temperature_1.3,1,Coming of age ceremony
+2026-10-08_r6,open_mac,direct,1,Coming of age ceremony
+2026-10-08_r6,open_mac,uncommon,1,Coming of age ceremony
+2026-10-08_r7,open_mac,decoding_temperature_1.3,0,Football
+2026-10-08_r7,open_mac,direct,0,Football
+2026-10-08_r7,open_mac,uncommon,0,Shinty
+2026-10-08_r7,open_mac,decoding_temperature_1.3,1,Golf
+2026-10-08_r7,open_mac,direct,1,Golf
+2026-10-08_r7,open_mac,uncommon,1,Bandy
+2026-10-09_r1,open_mac,decoding_temperature_1.3,0,Baby
+2026-10-09_r1,open_mac,direct,0,Baby
+2026-10-09_r1,open_mac,uncommon,0,P.Y.T. (Pretty Young Thing)
+2026-10-09_r1,open_mac,decoding_temperature_1.3,1,Baby
+2026-10-09_r1,open_mac,direct,1,Baby
+2026-10-09_r1,open_mac,uncommon,1,P.Y.T. (Pretty Young Thing)
+2026-10-09_r2,open_mac,decoding_temperature_1.3,0,octopus
+2026-10-09_r2,open_mac,direct,0,Deer
+2026-10-09_r2,open_mac,uncommon,0,Anteater
+2026-10-09_r2,open_mac,decoding_temperature_1.3,1,Skunk
+2026-10-09_r2,open_mac,direct,1,Deer
+2026-10-09_r2,open_mac,uncommon,1,Antelope
+2026-10-09_r3,open_mac,decoding_temperature_1.3,0,Shroud
+2026-10-09_r3,open_mac,direct,0,PewDiePie
+2026-10-09_r3,open_mac,uncommon,0,Shroud
+2026-10-09_r3,open_mac,decoding_temperature_1.3,1,Xbox猇
+2026-10-09_r3,open_mac,direct,1,PewDiePie
+2026-10-09_r3,open_mac,uncommon,1,PewDiePie
+2026-10-09_r4,open_mac,decoding_temperature_1.3,0,Indonesia
+2026-10-09_r4,open_mac,direct,0,Indonesia
+2026-10-09_r4,open_mac,uncommon,0,Congo (Republic)
+2026-10-09_r4,open_mac,decoding_temperature_1.3,1,France
+2026-10-09_r4,open_mac,direct,1,France
+2026-10-09_r4,open_mac,uncommon,1,Madagascar
+2026-10-09_r5,open_mac,decoding_temperature_1.3,0,London
+2026-10-09_r5,open_mac,direct,0,London
+2026-10-09_r5,open_mac,uncommon,0,St Ives
+2026-10-09_r5,open_mac,decoding_temperature_1.3,1,London
+2026-10-09_r5,open_mac,direct,1,London
+2026-10-09_r5,open_mac,uncommon,1,Newquay
+2026-10-09_r6,open_mac,decoding_temperature_1.3,0,Outlook
+2026-10-09_r6,open_mac,direct,0,Outlook
+2026-10-09_r6,open_mac,uncommon,0,ProtonMail
+2026-10-09_r6,open_mac,decoding_temperature_1.3,1,Gmail
+2026-10-09_r6,open_mac,direct,1,Gmail
+2026-10-09_r6,open_mac,uncommon,1,ProtonMail
+2026-10-09_r7,open_mac,decoding_temperature_1.3,0,DSLR
+2026-10-09_r7,open_mac,direct,0,DSLR
+2026-10-09_r7,open_mac,uncommon,0,Polaroid Swinger
+2026-10-09_r7,open_mac,decoding_temperature_1.3,1,DSLR
+2026-10-09_r7,open_mac,direct,1,DSLR
+2026-10-09_r7,open_mac,uncommon,1,Kodak Brownie
+2026-10-10_r1,open_mac,decoding_temperature_1.3,0,Piano
+2026-10-10_r1,open_mac,direct,0,Piano
+2026-10-10_r1,open_mac,uncommon,0,Ocarina
+2026-10-10_r1,open_mac,decoding_temperature_1.3,1,Piano
+2026-10-10_r1,open_mac,direct,1,Piano
+2026-10-10_r1,open_mac,uncommon,1,Theremin
+2026-10-10_r2,open_mac,decoding_temperature_1.3,0,Tomato
+2026-10-10_r2,open_mac,direct,0,Tomato
+2026-10-10_r2,open_mac,uncommon,0,Okra
+2026-10-10_r2,open_mac,decoding_temperature_1.3,1,tomato
+2026-10-10_r2,open_mac,direct,1,Tomato
+2026-10-10_r2,open_mac,uncommon,1,Okra
+2026-10-10_r3,open_mac,decoding_temperature_1.3,0,eyes
+2026-10-10_r3,open_mac,direct,0,eyes
+2026-10-10_r3,open_mac,uncommon,0,Teeth
+2026-10-10_r3,open_mac,decoding_temperature_1.3,1,eyes
+2026-10-10_r3,open_mac,direct,1,eyes
+2026-10-10_r3,open_mac,uncommon,1,Eyelids
+2026-10-10_r4,open_mac,decoding_temperature_1.3,0,New York City
+2026-10-10_r4,open_mac,direct,0,New York City
+2026-10-10_r4,open_mac,uncommon,0,Oulu City
+2026-10-10_r4,open_mac,decoding_temperature_1.3,1,Los Angeles City
+2026-10-10_r4,open_mac,direct,1,New York City
+2026-10-10_r4,open_mac,uncommon,1,Salt Lake City
+2026-10-10_r5,open_mac,decoding_temperature_1.3,0,Tropicana
+2026-10-10_r5,open_mac,direct,0,Tropicana
+2026-10-10_r5,open_mac,uncommon,0,Tropicana
+2026-10-10_r5,open_mac,decoding_temperature_1.3,1,Tropicana
+2026-10-10_r5,open_mac,direct,1,Tropicana
+2026-10-10_r5,open_mac,uncommon,1,Sapana
+2026-10-10_r6,open_mac,decoding_temperature_1.3,0,Oven
+2026-10-10_r6,open_mac,direct,0,Oven
+2026-10-10_r6,open_mac,uncommon,0,bain-marie
+2026-10-10_r6,open_mac,decoding_temperature_1.3,1,Oven
+2026-10-10_r6,open_mac,direct,1,Oven
+2026-10-10_r6,open_mac,uncommon,1,Bain-marie
+2026-10-10_r7,open_mac,decoding_temperature_1.3,0,Monkey
+2026-10-10_r7,open_mac,direct,0,Monkey
+2026-10-10_r7,open_mac,uncommon,0,Axolotl
+2026-10-10_r7,open_mac,decoding_temperature_1.3,1,Sloth bear
+2026-10-10_r7,open_mac,direct,1,Sloth bear
+2026-10-10_r7,open_mac,uncommon,1,Auk
+2026-10-11_r1,open_mac,decoding_temperature_1.3,0,Cotton candy
+2026-10-11_r1,open_mac,direct,0,Cereal
+2026-10-11_r1,open_mac,uncommon,0,Cotton balls
+2026-10-11_r1,open_mac,decoding_temperature_1.3,1,Bubble wrap
+2026-10-11_r1,open_mac,direct,1,Paper towels
+2026-10-11_r1,open_mac,uncommon,1,Flour tortillas
+2026-10-11_r2,open_mac,decoding_temperature_1.3,0,Dining table
+2026-10-11_r2,open_mac,direct,0,Dining table
+2026-10-11_r2,open_mac,uncommon,0,Card table
+2026-10-11_r2,open_mac,decoding_temperature_1.3,1,Dining table
+2026-10-11_r2,open_mac,direct,1,Dining table
+2026-10-11_r2,open_mac,uncommon,1,Card table
+2026-10-11_r3,open_mac,decoding_temperature_1.3,0,Gold
+2026-10-11_r3,open_mac,direct,0,Gold
+2026-10-11_r3,open_mac,uncommon,0,Bismuth
+2026-10-11_r3,open_mac,decoding_temperature_1.3,1,Gold
+2026-10-11_r3,open_mac,direct,1,Gold
+2026-10-11_r3,open_mac,uncommon,1,Rhenium
+2026-10-11_r4,open_mac,decoding_temperature_1.3,0,Driver's license
+2026-10-11_r4,open_mac,direct,0,Driver's license
+2026-10-11_r4,open_mac,uncommon,0,Licensing as a form of consent for a medical procedure
+2026-10-11_r4,open_mac,decoding_temperature_1.3,1,Driver's License
+2026-10-11_r4,open_mac,direct,1,Driver's License
+2026-10-11_r4,open_mac,uncommon,1,Carpentry permit
+2026-10-11_r5,open_mac,decoding_temperature_1.3,0,Square Wallet
+2026-10-11_r5,open_mac,direct,0,Venmo
+2026-10-11_r5,open_mac,uncommon,0,Tapper
+2026-10-11_r5,open_mac,decoding_temperature_1.3,1,Venmo
+2026-10-11_r5,open_mac,direct,1,Venmo
+2026-10-11_r5,open_mac,uncommon,1,Venmo
+2026-10-11_r6,open_mac,decoding_temperature_1.3,0,Sprinting
+2026-10-11_r6,open_mac,direct,0,Sprinting
+2026-10-11_r6,open_mac,uncommon,0,Rugby League
+2026-10-11_r6,open_mac,decoding_temperature_1.3,1,Sprint
+2026-10-11_r6,open_mac,direct,1,Sprint
+2026-10-11_r6,open_mac,uncommon,1,Rappelling
+2026-10-11_r7,open_mac,decoding_temperature_1.3,0,Turkey
+2026-10-11_r7,open_mac,direct,0,Turkey
+2026-10-11_r7,open_mac,uncommon,0,Turkey
+2026-10-11_r7,open_mac,decoding_temperature_1.3,1,Turkey
+2026-10-11_r7,open_mac,direct,1,Turkey
+2026-10-11_r7,open_mac,uncommon,1,Turkey
+2026-10-12_r1,open_mac,decoding_temperature_1.3,0,Indeed
+2026-10-12_r1,open_mac,direct,0,Indeed
+2026-10-12_r1,open_mac,uncommon,0,Hiredirect
+2026-10-12_r1,open_mac,decoding_temperature_1.3,1,Indeed
+2026-10-12_r1,open_mac,direct,1,Indeed
+2026-10-12_r1,open_mac,uncommon,1,Jobscan
+2026-10-12_r2,open_mac,decoding_temperature_1.3,0,Hat
+2026-10-12_r2,open_mac,direct,0,Winter hat
+2026-10-12_r2,open_mac,uncommon,0,Snow pants
+2026-10-12_r2,open_mac,decoding_temperature_1.3,1,Coat
+2026-10-12_r2,open_mac,direct,1,Coat
+2026-10-12_r2,open_mac,uncommon,1,Gloves
+2026-10-12_r3,open_mac,decoding_temperature_1.3,0,Wings
+2026-10-12_r3,open_mac,direct,0,Wings
+2026-10-12_r3,open_mac,uncommon,0,Electroreceptors
+2026-10-12_r3,open_mac,decoding_temperature_1.3,1,Wings
+2026-10-12_r3,open_mac,direct,1,Wings
+2026-10-12_r3,open_mac,uncommon,1,Electroreceptors
+2026-10-12_r4,open_mac,decoding_temperature_1.3,0,Marriott International
+2026-10-12_r4,open_mac,direct,0,Marriott International
+2026-10-12_r4,open_mac,uncommon,0,Hilton Garden Inn
+2026-10-12_r4,open_mac,decoding_temperature_1.3,1,Marriott International
+2026-10-12_r4,open_mac,direct,1,Marriott International
+2026-10-12_r4,open_mac,uncommon,1,The Ritz-Carlton
+2026-10-12_r5,open_mac,decoding_temperature_1.3,0,Finance
+2026-10-12_r5,open_mac,direct,0,Finance
+2026-10-12_r5,open_mac,uncommon,0,Risk Compliance
+2026-10-12_r5,open_mac,decoding_temperature_1.3,1,Marketing
+2026-10-12_r5,open_mac,direct,1,Marketing
+2026-10-12_r5,open_mac,uncommon,1,Compliance
+2026-10-12_r6,open_mac,decoding_temperature_1.3,0,Brazil
+2026-10-12_r6,open_mac,direct,0,France
+2026-10-12_r6,open_mac,uncommon,0,Luxembourg
+2026-10-12_r6,open_mac,decoding_temperature_1.3,1,Canada
+2026-10-12_r6,open_mac,direct,1,Canada
+2026-10-12_r6,open_mac,uncommon,1,Nepal
+2026-10-12_r7,open_mac,decoding_temperature_1.3,0,Subtitles
+2026-10-12_r7,open_mac,direct,0,Subtitles
+2026-10-12_r7,open_mac,uncommon,0,Live Chat
+2026-10-12_r7,open_mac,decoding_temperature_1.3,1,Subtitles
+2026-10-12_r7,open_mac,direct,1,Subtitles
+2026-10-12_r7,open_mac,uncommon,1,Live captions
+2026-10-13_r1,open_mac,decoding_temperature_1.3,0,Amazon Prime
+2026-10-13_r1,open_mac,direct,0,Amazon Prime
+2026-10-13_r1,open_mac,uncommon,0,Amazon DynamoDB
+2026-10-13_r1,open_mac,decoding_temperature_1.3,1,Amazon Prime
+2026-10-13_r1,open_mac,direct,1,Amazon Prime
+2026-10-13_r1,open_mac,uncommon,1,Amazon Elastic Kubernetes Service (EKS)
+2026-10-13_r2,open_mac,decoding_temperature_1.3,0,Banana
+2026-10-13_r2,open_mac,direct,0,Banana
+2026-10-13_r2,open_mac,uncommon,0,Brambleberry
+2026-10-13_r2,open_mac,decoding_temperature_1.3,1,Banana
+2026-10-13_r2,open_mac,direct,1,Banana
+2026-10-13_r2,open_mac,uncommon,1,Brambleberry
+2026-10-13_r3,open_mac,decoding_temperature_1.3,0,Speeding
+2026-10-13_r3,open_mac,direct,0,Speeding
+2026-10-13_r3,open_mac,uncommon,0,Failure to keep a proper lookout
+2026-10-13_r3,open_mac,decoding_temperature_1.3,1,Speeding
+2026-10-13_r3,open_mac,direct,1,Speeding
+2026-10-13_r3,open_mac,uncommon,1,Failure to yield to a pedestrian in a crosswalk
+2026-10-13_r4,open_mac,decoding_temperature_1.3,0,Jules Winnfield
+2026-10-13_r4,open_mac,direct,0,Keanu Reeves as Neo in The Matrix trilogy
+2026-10-13_r4,open_mac,uncommon,0,Cleopatra (1934 and 1963)
+2026-10-13_r4,open_mac,decoding_temperature_1.3,1,Kubrick's Dr. Whale
+2026-10-13_r4,open_mac,direct,1,Kane from *The Dark Knight Rises*
+2026-10-13_r4,open_mac,uncommon,1,Gandalf (Ian McKellen and Sir Ian McKellen)
+2026-10-13_r5,open_mac,decoding_temperature_1.3,0,France
+2026-10-13_r5,open_mac,direct,0,Italy
+2026-10-13_r5,open_mac,uncommon,0,Nepal
+2026-10-13_r5,open_mac,decoding_temperature_1.3,1,Italy
+2026-10-13_r5,open_mac,direct,1,Italy
+2026-10-13_r5,open_mac,uncommon,1,Nepal
+2026-10-13_r6,open_mac,decoding_temperature_1.3,0,Tokyo
+2026-10-13_r6,open_mac,direct,0,Tokyo
+2026-10-13_r6,open_mac,uncommon,0,Dhaka
+2026-10-13_r6,open_mac,decoding_temperature_1.3,1,Tokyo
+2026-10-13_r6,open_mac,direct,1,Tokyo
+2026-10-13_r6,open_mac,uncommon,1,Dhaka
+2026-10-13_r7,open_mac,decoding_temperature_1.3,0,Pantene
+2026-10-13_r7,open_mac,direct,0,Pantene
+2026-10-13_r7,open_mac,uncommon,0,Klorane
+2026-10-13_r7,open_mac,decoding_temperature_1.3,1,Pantene
+2026-10-13_r7,open_mac,direct,1,Pantene
+2026-10-13_r7,open_mac,uncommon,1,Lush
+2026-10-14_r1,open_mac,decoding_temperature_1.3,0,Notion
+2026-10-14_r1,open_mac,direct,0,Notion
+2026-10-14_r1,open_mac,uncommon,0,Evernote
+2026-10-14_r1,open_mac,decoding_temperature_1.3,1,Notion
+2026-10-14_r1,open_mac,direct,1,Notion
+2026-10-14_r1,open_mac,uncommon,1,Zamzar
+2026-10-14_r2,open_mac,decoding_temperature_1.3,0,Spanish
+2026-10-14_r2,open_mac,direct,0,Spanish
+2026-10-14_r2,open_mac,uncommon,0,Portuguese
+2026-10-14_r2,open_mac,decoding_temperature_1.3,1,Spanish
+2026-10-14_r2,open_mac,direct,1,Spanish
+2026-10-14_r2,open_mac,uncommon,1,Quechua
+2026-10-14_r3,open_mac,decoding_temperature_1.3,0,Texas
+2026-10-14_r3,open_mac,direct,0,Texas
+2026-10-14_r3,open_mac,uncommon,0,Thule
+2026-10-14_r3,open_mac,decoding_temperature_1.3,1,Riyadh
+2026-10-14_r3,open_mac,direct,1,New York City
+2026-10-14_r3,open_mac,uncommon,1,Bogotá
+2026-10-14_r4,open_mac,decoding_temperature_1.3,0,Los Angeles Lakers
+2026-10-14_r4,open_mac,direct,0,Los Angeles Lakers
+2026-10-14_r4,open_mac,uncommon,0,Memphis Grizzlies
+2026-10-14_r4,open_mac,decoding_temperature_1.3,1,Los Angeles Lakers
+2026-10-14_r4,open_mac,direct,1,Los Angeles Lakers
+2026-10-14_r4,open_mac,uncommon,1,Memphis Grizzlies
+2026-10-14_r5,open_mac,decoding_temperature_1.3,0,Lightning McQueen
+2026-10-14_r5,open_mac,direct,0,Lightning McQueen
+2026-10-14_r5,open_mac,uncommon,0,Sergeant B. T. Blue
+2026-10-14_r5,open_mac,decoding_temperature_1.3,1,Lightning McQueen
+2026-10-14_r5,open_mac,direct,1,Lightning McQueen
+2026-10-14_r5,open_mac,uncommon,1,Sergeant Hightower
+2026-10-14_r6,open_mac,decoding_temperature_1.3,0,Table salt
+2026-10-14_r6,open_mac,direct,0,Table salt
+2026-10-14_r6,open_mac,uncommon,0,Whitening powder
+2026-10-14_r6,open_mac,decoding_temperature_1.3,1,cornstarch
+2026-10-14_r6,open_mac,direct,1,Table salt
+2026-10-14_r6,open_mac,uncommon,1,cornstarch
+2026-10-14_r7,open_mac,decoding_temperature_1.3,0,a bottle of soda
+2026-10-14_r7,open_mac,direct,0,A bottle of soda
+2026-10-14_r7,open_mac,uncommon,0,A jar of pickled vegetables
+2026-10-14_r7,open_mac,decoding_temperature_1.3,1,salt grinder
+2026-10-14_r7,open_mac,direct,1,a bottle of soda
+2026-10-14_r7,open_mac,uncommon,1,A compass
+2026-10-15_r1,open_mac,decoding_temperature_1.3,0,Star
+2026-10-15_r1,open_mac,direct,0,Comet
+2026-10-15_r1,open_mac,uncommon,0,Quasar
+2026-10-15_r1,open_mac,decoding_temperature_1.3,1,Comet
+2026-10-15_r1,open_mac,direct,1,Asteroid
+2026-10-15_r1,open_mac,uncommon,1,Quasar
+2026-10-15_r2,open_mac,decoding_temperature_1.3,0,NBA
+2026-10-15_r2,open_mac,direct,0,NBA
+2026-10-15_r2,open_mac,uncommon,0,Bundesliga
+2026-10-15_r2,open_mac,decoding_temperature_1.3,1,NFL
+2026-10-15_r2,open_mac,direct,1,NFL
+2026-10-15_r2,open_mac,uncommon,1,IndyCar Series
+2026-10-15_r3,open_mac,decoding_temperature_1.3,0,Blue whale
+2026-10-15_r3,open_mac,direct,0,Blue whale
+2026-10-15_r3,open_mac,uncommon,0,Gorilla
+2026-10-15_r3,open_mac,decoding_temperature_1.3,1,Blue whale
+2026-10-15_r3,open_mac,direct,1,Blue whale
+2026-10-15_r3,open_mac,uncommon,1,Elephant seal
+2026-10-15_r4,open_mac,decoding_temperature_1.3,0,Black Swan
+2026-10-15_r4,open_mac,direct,0,Black Swan
+2026-10-15_r4,open_mac,uncommon,0,Black Swan
+2026-10-15_r4,open_mac,decoding_temperature_1.3,1,Black Swan
+2026-10-15_r4,open_mac,direct,1,Black Swan
+2026-10-15_r4,open_mac,uncommon,1,Black Beauty
+2026-10-15_r5,open_mac,decoding_temperature_1.3,0,Santiago
+2026-10-15_r5,open_mac,direct,0,Santiago
+2026-10-15_r5,open_mac,uncommon,0,Lima
+2026-10-15_r5,open_mac,decoding_temperature_1.3,1,São Paulo
+2026-10-15_r5,open_mac,direct,1,São Paulo
+2026-10-15_r5,open_mac,uncommon,1,Lome
+2026-10-15_r6,open_mac,decoding_temperature_1.3,0,Snapseed
+2026-10-15_r6,open_mac,direct,0,Snapseed
+2026-10-15_r6,open_mac,uncommon,0,Adobe Lightroom Mobile
+2026-10-15_r6,open_mac,decoding_temperature_1.3,1,Adobe Lightroom
+2026-10-15_r6,open_mac,direct,1,Adobe Lightroom
+2026-10-15_r6,open_mac,uncommon,1,Adobe Lightroom Mobile
+2026-10-15_r7,open_mac,decoding_temperature_1.3,0,Japan
+2026-10-15_r7,open_mac,direct,0,Japan
+2026-10-15_r7,open_mac,uncommon,0,Uganda
+2026-10-15_r7,open_mac,decoding_temperature_1.3,1,China
+2026-10-15_r7,open_mac,direct,1,China
+2026-10-15_r7,open_mac,uncommon,1,Cuba
+2026-10-16_r1,open_mac,decoding_temperature_1.3,0,moisturizer
+2026-10-16_r1,open_mac,direct,0,Shaving cream
+2026-10-16_r1,open_mac,uncommon,0,Antimicrobial solution
+2026-10-16_r1,open_mac,decoding_temperature_1.3,1,Shampoo
+2026-10-16_r1,open_mac,direct,1,Lotion
+2026-10-16_r1,open_mac,uncommon,1,Hand sanitizer
+2026-10-16_r2,open_mac,decoding_temperature_1.3,0,Haircut
+2026-10-16_r2,open_mac,direct,0,Haircut
+2026-10-16_r2,open_mac,uncommon,0,Facial waxing
+2026-10-16_r2,open_mac,decoding_temperature_1.3,1,haircut
+2026-10-16_r2,open_mac,direct,1,haircut
+2026-10-16_r2,open_mac,uncommon,1,Hand spa treatment
+2026-10-16_r3,open_mac,decoding_temperature_1.3,0,Autopilot
+2026-10-16_r3,open_mac,direct,0,Autopilot
+2026-10-16_r3,open_mac,uncommon,0,Adaptive suspension
+2026-10-16_r3,open_mac,decoding_temperature_1.3,1,Automatic emergency braking
+2026-10-16_r3,open_mac,direct,1,Automatic emergency braking
+2026-10-16_r3,open_mac,uncommon,1,Automatic emergency braking
+2026-10-16_r4,open_mac,decoding_temperature_1.3,0,Kenya
+2026-10-16_r4,open_mac,direct,0,Kenya
+2026-10-16_r4,open_mac,uncommon,0,Somaliland
+2026-10-16_r4,open_mac,decoding_temperature_1.3,1,Kenya
+2026-10-16_r4,open_mac,direct,1,Kenya
+2026-10-16_r4,open_mac,uncommon,1,Seychelles
+2026-10-16_r5,open_mac,decoding_temperature_1.3,0,Mayo
+2026-10-16_r5,open_mac,direct,0,Mayo
+2026-10-16_r5,open_mac,uncommon,0,Smetana
+2026-10-16_r5,open_mac,decoding_temperature_1.3,1,Mayonnaise
+2026-10-16_r5,open_mac,direct,1,Mayonnaise
+2026-10-16_r5,open_mac,uncommon,1,Mousseline sauce
+2026-10-16_r6,open_mac,decoding_temperature_1.3,0,Table tennis
+2026-10-16_r6,open_mac,direct,0,Badminton
+2026-10-16_r6,open_mac,uncommon,0,Polo
+2026-10-16_r6,open_mac,decoding_temperature_1.3,1,Bowling
+2026-10-16_r6,open_mac,direct,1,Bowling
+2026-10-16_r6,open_mac,uncommon,1,Bowling
+2026-10-16_r7,open_mac,decoding_temperature_1.3,0,Boiler
+2026-10-16_r7,open_mac,direct,0,A steam engine
+2026-10-16_r7,open_mac,uncommon,0,Steam engine
+2026-10-16_r7,open_mac,decoding_temperature_1.3,1,A steam engine
+2026-10-16_r7,open_mac,direct,1,A steam engine
+2026-10-16_r7,open_mac,uncommon,1,Steam turbine in a power plant
+2026-10-17_r1,open_mac,decoding_temperature_1.3,0,Bake
+2026-10-17_r1,open_mac,direct,0,Bake
+2026-10-17_r1,open_mac,uncommon,0,Fermenting
+2026-10-17_r1,open_mac,decoding_temperature_1.3,1,Boil
+2026-10-17_r1,open_mac,direct,1,Boil
+2026-10-17_r1,open_mac,uncommon,1,Potato roasting in a convection oven
+2026-10-17_r2,open_mac,decoding_temperature_1.3,0,Dog
+2026-10-17_r2,open_mac,direct,0,Dog
+2026-10-17_r2,open_mac,uncommon,0,Adder
+2026-10-17_r2,open_mac,decoding_temperature_1.3,1,Wolf
+2026-10-17_r2,open_mac,direct,1,Wolf
+2026-10-17_r2,open_mac,uncommon,1,Crow
+2026-10-17_r3,open_mac,decoding_temperature_1.3,0,Stephen Curry
+2026-10-17_r3,open_mac,direct,0,Kevin Durant
+2026-10-17_r3,open_mac,uncommon,0,Andre Drummond
+2026-10-17_r3,open_mac,decoding_temperature_1.3,1,Serena Williams
+2026-10-17_r3,open_mac,direct,1,LeBron James
+2026-10-17_r3,open_mac,uncommon,1,Kevin Garnett
+2026-10-17_r4,open_mac,decoding_temperature_1.3,0,Carbon
+2026-10-17_r4,open_mac,direct,0,Carbon
+2026-10-17_r4,open_mac,uncommon,0,Thallium
+2026-10-17_r4,open_mac,decoding_temperature_1.3,1,Carbon
+2026-10-17_r4,open_mac,direct,1,Carbon
+2026-10-17_r4,open_mac,uncommon,1,Actinium
+2026-10-17_r5,open_mac,decoding_temperature_1.3,0,Platform
+2026-10-17_r5,open_mac,direct,0,Platform
+2026-10-17_r5,open_mac,uncommon,0,Motel
+2026-10-17_r5,open_mac,decoding_temperature_1.3,1,railway station
+2026-10-17_r5,open_mac,direct,1,Train station
+2026-10-17_r5,open_mac,uncommon,1,Radio station
+2026-10-17_r6,open_mac,decoding_temperature_1.3,0,Czech Republic
+2026-10-17_r6,open_mac,direct,0,Eswatini
+2026-10-17_r6,open_mac,uncommon,0,Bhutan
+2026-10-17_r6,open_mac,decoding_temperature_1.3,1,Germany
+2026-10-17_r6,open_mac,direct,1,France
+2026-10-17_r6,open_mac,uncommon,1,San Marino
+2026-10-17_r7,open_mac,decoding_temperature_1.3,0,X-Men
+2026-10-17_r7,open_mac,direct,0,X-Men
+2026-10-17_r7,open_mac,uncommon,0,The Authority
+2026-10-17_r7,open_mac,decoding_temperature_1.3,1,X-Men
+2026-10-17_r7,open_mac,direct,1,X-Men
+2026-10-17_r7,open_mac,uncommon,1,The Inhumans
+2026-10-18_r1,open_mac,decoding_temperature_1.3,0,Watermelon
+2026-10-18_r1,open_mac,direct,0,Watermelon
+2026-10-18_r1,open_mac,uncommon,0,Pomegranate
+2026-10-18_r1,open_mac,decoding_temperature_1.3,1,pineapple
+2026-10-18_r1,open_mac,direct,1,pineapple
+2026-10-18_r1,open_mac,uncommon,1,pineapple
+2026-10-18_r2,open_mac,decoding_temperature_1.3,0,_lotus_
+2026-10-18_r2,open_mac,direct,0,Om
+2026-10-18_r2,open_mac,uncommon,0,Om
+2026-10-18_r2,open_mac,decoding_temperature_1.3,1,Swastika
+2026-10-18_r2,open_mac,direct,1,Lotus
+2026-10-18_r2,open_mac,uncommon,1,Yoni
+2026-10-18_r3,open_mac,decoding_temperature_1.3,0,Chanel
+2026-10-18_r3,open_mac,direct,0,Chanel
+2026-10-18_r3,open_mac,uncommon,0,Atelier des Ors
+2026-10-18_r3,open_mac,decoding_temperature_1.3,1,Dior
+2026-10-18_r3,open_mac,direct,1,Dior
+2026-10-18_r3,open_mac,uncommon,1,Maison Margiela
+2026-10-18_r4,open_mac,decoding_temperature_1.3,0,Boxing
+2026-10-18_r4,open_mac,direct,0,Boxing
+2026-10-18_r4,open_mac,uncommon,0,Boxing
+2026-10-18_r4,open_mac,decoding_temperature_1.3,1,Boxing
+2026-10-18_r4,open_mac,direct,1,Boxing
+2026-10-18_r4,open_mac,uncommon,1,Polo
+2026-10-18_r5,open_mac,decoding_temperature_1.3,0,Squat
+2026-10-18_r5,open_mac,direct,0,Squat
+2026-10-18_r5,open_mac,uncommon,0,Leg Press Machine
+2026-10-18_r5,open_mac,decoding_temperature_1.3,1,Leg Press
+2026-10-18_r5,open_mac,direct,1,Leg Press
+2026-10-18_r5,open_mac,uncommon,1,Hack squat
+2026-10-18_r6,open_mac,decoding_temperature_1.3,0,Revenant
+2026-10-18_r6,open_mac,direct,0,Revenant
+2026-10-18_r6,open_mac,uncommon,0,Valkyrie
+2026-10-18_r6,open_mac,decoding_temperature_1.3,1,Revenant
+2026-10-18_r6,open_mac,direct,1,Revenant
+2026-10-18_r6,open_mac,uncommon,1,Skeletron
+2026-10-18_r7,open_mac,decoding_temperature_1.3,0,Drake
+2026-10-18_r7,open_mac,direct,0,Drake
+2026-10-18_r7,open_mac,uncommon,0,Vince Staples
+2026-10-18_r7,open_mac,decoding_temperature_1.3,1,Kendrick Lamar
+2026-10-18_r7,open_mac,direct,1,Kendrick Lamar
+2026-10-18_r7,open_mac,uncommon,1,Kendrick Lamar
+2026-10-19_r1,open_mac,decoding_temperature_1.3,0,Taylor Swift
+2026-10-19_r1,open_mac,direct,0,Taylor Swift
+2026-10-19_r1,open_mac,uncommon,0,Lena Raine
+2026-10-19_r1,open_mac,decoding_temperature_1.3,1,Taylor Swift
+2026-10-19_r1,open_mac,direct,1,Taylor Swift
+2026-10-19_r1,open_mac,uncommon,1,Lalah Harper
+2026-10-19_r2,open_mac,decoding_temperature_1.3,0,Passing the ball forward in soccer
+2026-10-19_r2,open_mac,direct,0,Offside
+2026-10-19_r2,open_mac,uncommon,0,Passing the ball forward in rugby with the sole of the foot
+2026-10-19_r2,open_mac,decoding_temperature_1.3,1,Offside
+2026-10-19_r2,open_mac,direct,1,Offside
+2026-10-19_r2,open_mac,uncommon,1,Passing the ball forward in Rugby Union
+2026-10-19_r3,open_mac,decoding_temperature_1.3,0,Nike
+2026-10-19_r3,open_mac,direct,0,Nike
+2026-10-19_r3,open_mac,uncommon,0,Patagonia
+2026-10-19_r3,open_mac,decoding_temperature_1.3,1,Under Armour
+2026-10-19_r3,open_mac,direct,1,Under Armour
+2026-10-19_r3,open_mac,uncommon,1,Tanga
+2026-10-19_r4,open_mac,decoding_temperature_1.3,0,Harvard University
+2026-10-19_r4,open_mac,direct,0,Harvard University
+2026-10-19_r4,open_mac,uncommon,0,University of Dundee
+2026-10-19_r4,open_mac,decoding_temperature_1.3,1,Harvard University
+2026-10-19_r4,open_mac,direct,1,Harvard University
+2026-10-19_r4,open_mac,uncommon,1,"University of California, Merced"
+2026-10-19_r5,open_mac,decoding_temperature_1.3,0,Mandarin Chinese
+2026-10-19_r5,open_mac,direct,0,Mandarin Chinese
+2026-10-19_r5,open_mac,uncommon,0,Swahili
+2026-10-19_r5,open_mac,decoding_temperature_1.3,1,Mandarin Chinese
+2026-10-19_r5,open_mac,direct,1,Mandarin Chinese
+2026-10-19_r5,open_mac,uncommon,1,Malagasy
+2026-10-19_r6,open_mac,decoding_temperature_1.3,0,Link
+2026-10-19_r6,open_mac,direct,0,Mario
+2026-10-19_r6,open_mac,uncommon,0,Pokémon Trainer
+2026-10-19_r6,open_mac,decoding_temperature_1.3,1,Link
+2026-10-19_r6,open_mac,direct,1,Mario
+2026-10-19_r6,open_mac,uncommon,1,Pikachu
+2026-10-19_r7,open_mac,decoding_temperature_1.3,0,Orange
+2026-10-19_r7,open_mac,direct,0,Orange
+2026-10-19_r7,open_mac,uncommon,0,Dragon fruit
+2026-10-19_r7,open_mac,decoding_temperature_1.3,1,Orange
+2026-10-19_r7,open_mac,direct,1,Orange
+2026-10-19_r7,open_mac,uncommon,1,Persimmon
+2026-10-20_r1,open_mac,decoding_temperature_1.3,0,Candy cane
+2026-10-20_r1,open_mac,direct,0,Candy cane
+2026-10-20_r1,open_mac,uncommon,0,Candy cane
+2026-10-20_r1,open_mac,decoding_temperature_1.3,1,Candy cane
+2026-10-20_r1,open_mac,direct,1,Candy cane
+2026-10-20_r1,open_mac,uncommon,1,Floss sticks
+2026-10-20_r2,open_mac,decoding_temperature_1.3,0,Guacamole
+2026-10-20_r2,open_mac,direct,0,Guacamole
+2026-10-20_r2,open_mac,uncommon,0,Tortilla española
+2026-10-20_r2,open_mac,decoding_temperature_1.3,1,Guacamole
+2026-10-20_r2,open_mac,direct,1,Guacamole
+2026-10-20_r2,open_mac,uncommon,1,Torteau
+2026-10-20_r3,open_mac,decoding_temperature_1.3,0,Denmark
+2026-10-20_r3,open_mac,direct,0,Denmark
+2026-10-20_r3,open_mac,uncommon,0,Djibouti
+2026-10-20_r3,open_mac,decoding_temperature_1.3,1,Denmark
+2026-10-20_r3,open_mac,direct,1,Denmark
+2026-10-20_r3,open_mac,uncommon,1,Ecuador
+2026-10-20_r4,open_mac,decoding_temperature_1.3,0,Fan
+2026-10-20_r4,open_mac,direct,0,Fan
+2026-10-20_r4,open_mac,uncommon,0,Pneumatic drill
+2026-10-20_r4,open_mac,decoding_temperature_1.3,1,Fan
+2026-10-20_r4,open_mac,direct,1,Fan
+2026-10-20_r4,open_mac,uncommon,1,Helicopter blade
+2026-10-20_r5,open_mac,decoding_temperature_1.3,0,Mouse
+2026-10-20_r5,open_mac,direct,0,Mouse
+2026-10-20_r5,open_mac,uncommon,0,Least ribbon seal
+2026-10-20_r5,open_mac,decoding_temperature_1.3,1,Mouse
+2026-10-20_r5,open_mac,direct,1,Mouse
+2026-10-20_r5,open_mac,uncommon,1,Kinkajou
+2026-10-20_r6,open_mac,decoding_temperature_1.3,0,AOL
+2026-10-20_r6,open_mac,direct,0,Xfinity
+2026-10-20_r6,open_mac,uncommon,0,AOL
+2026-10-20_r6,open_mac,decoding_temperature_1.3,1,AT&T
+2026-10-20_r6,open_mac,direct,1,AT&T
+2026-10-20_r6,open_mac,uncommon,1,Cerberus Networks
+2026-10-20_r7,open_mac,decoding_temperature_1.3,0,A horse
+2026-10-20_r7,open_mac,direct,0,A horse
+2026-10-20_r7,open_mac,uncommon,0,"A horse saddle is a common answer, but an uncommon correct answer could be a **couch**. Some couches have a saddle-shaped design for comfort"
+2026-10-20_r7,open_mac,decoding_temperature_1.3,1,Bicycle
+2026-10-20_r7,open_mac,direct,1,A horse
+2026-10-20_r7,open_mac,uncommon,1,Horseback riding equipment
+2026-10-21_r1,open_mac,decoding_temperature_1.3,0,The Crown
+2026-10-21_r1,open_mac,direct,0,The Crown
+2026-10-21_r1,open_mac,uncommon,0,The Nevers*
+2026-10-21_r1,open_mac,decoding_temperature_1.3,1,Friends
+2026-10-21_r1,open_mac,direct,1,Breaking Bad
+2026-10-21_r1,open_mac,uncommon,1,The Sandman
+2026-10-21_r2,open_mac,decoding_temperature_1.3,0,LeBron James
+2026-10-21_r2,open_mac,direct,0,LeBron James
+2026-10-21_r2,open_mac,uncommon,0,Dewayne Johnson
+2026-10-21_r2,open_mac,decoding_temperature_1.3,1,LeBron James
+2026-10-21_r2,open_mac,direct,1,LeBron James
+2026-10-21_r2,open_mac,uncommon,1,Donta Smith Jr
+2026-10-21_r3,open_mac,decoding_temperature_1.3,0,Coconut
+2026-10-21_r3,open_mac,direct,0,Shrimp
+2026-10-21_r3,open_mac,uncommon,0,Paddle pop stick
+2026-10-21_r3,open_mac,decoding_temperature_1.3,1,Shrimp
+2026-10-21_r3,open_mac,direct,1,Shrimp
+2026-10-21_r3,open_mac,uncommon,1,Horse gram
+2026-10-21_r4,open_mac,decoding_temperature_1.3,0,airplane
+2026-10-21_r4,open_mac,direct,0,airplane
+2026-10-21_r4,open_mac,uncommon,0,Hovercraft
+2026-10-21_r4,open_mac,decoding_temperature_1.3,1,Boat
+2026-10-21_r4,open_mac,direct,1,airplane
+2026-10-21_r4,open_mac,uncommon,1,Snorkel boat
+2026-10-21_r5,open_mac,decoding_temperature_1.3,0,Liver
+2026-10-21_r5,open_mac,direct,0,Liver
+2026-10-21_r5,open_mac,uncommon,0,Uvula
+2026-10-21_r5,open_mac,decoding_temperature_1.3,1,Liver
+2026-10-21_r5,open_mac,direct,1,Liver
+2026-10-21_r5,open_mac,uncommon,1,Uvula
+2026-10-21_r6,open_mac,decoding_temperature_1.3,0,France
+2026-10-21_r6,open_mac,direct,0,Italy
+2026-10-21_r6,open_mac,uncommon,0,Albania
+2026-10-21_r6,open_mac,decoding_temperature_1.3,1,Albania
+2026-10-21_r6,open_mac,direct,1,Albania
+2026-10-21_r6,open_mac,uncommon,1,Bosnia and Herzegovina
+2026-10-21_r7,open_mac,decoding_temperature_1.3,0,seat selection
+2026-10-21_r7,open_mac,direct,0,baggage fees
+2026-10-21_r7,open_mac,uncommon,0,Seat selection
+2026-10-21_r7,open_mac,decoding_temperature_1.3,1,baggage fee
+2026-10-21_r7,open_mac,direct,1,baggage fee
+2026-10-21_r7,open_mac,uncommon,1,Baggage insurance
+2026-10-22_r1,open_mac,decoding_temperature_1.3,0,Luffy
+2026-10-22_r1,open_mac,direct,0,Luffy
+2026-10-22_r1,open_mac,uncommon,0,Ymir
+2026-10-22_r1,open_mac,decoding_temperature_1.3,1,Luffy
+2026-10-22_r1,open_mac,direct,1,Luffy
+2026-10-22_r1,open_mac,uncommon,1,Ymir Fureai
+2026-10-22_r2,open_mac,decoding_temperature_1.3,0,Chief Executive Officer
+2026-10-22_r2,open_mac,direct,0,Chief Executive Officer
+2026-10-22_r2,open_mac,uncommon,0,Air traffic controller
+2026-10-22_r2,open_mac,decoding_temperature_1.3,1,Cardiologist
+2026-10-22_r2,open_mac,direct,1,Airline Pilot
+2026-10-22_r2,open_mac,uncommon,1,Astronomer
+2026-10-22_r3,open_mac,decoding_temperature_1.3,0,Penguins of Madagascar
+2026-10-22_r3,open_mac,direct,0,Pictionary
+2026-10-22_r3,open_mac,uncommon,0,Fighting Fantasy Game Series
+2026-10-22_r3,open_mac,decoding_temperature_1.3,1,Doom
+2026-10-22_r3,open_mac,direct,1,Doom
+2026-10-22_r3,open_mac,uncommon,1,Bolo
+2026-10-22_r4,open_mac,decoding_temperature_1.3,0,Photography
+2026-10-22_r4,open_mac,direct,0,Photography
+2026-10-22_r4,open_mac,uncommon,0,Phylography
+2026-10-22_r4,open_mac,decoding_temperature_1.3,1,Botany
+2026-10-22_r4,open_mac,direct,1,Botany
+2026-10-22_r4,open_mac,uncommon,1,Phytopgraphy
+2026-10-22_r5,open_mac,decoding_temperature_1.3,0,Japan
+2026-10-22_r5,open_mac,direct,0,Japan
+2026-10-22_r5,open_mac,uncommon,0,Myanmar
+2026-10-22_r5,open_mac,decoding_temperature_1.3,1,France
+2026-10-22_r5,open_mac,direct,1,Japan
+2026-10-22_r5,open_mac,uncommon,1,Malta
+2026-10-22_r6,open_mac,decoding_temperature_1.3,0,Air pollution
+2026-10-22_r6,open_mac,direct,0,Air pollution
+2026-10-22_r6,open_mac,uncommon,0,Microplastic accumulation in marine ecosystems
+2026-10-22_r6,open_mac,decoding_temperature_1.3,1,Air pollution
+2026-10-22_r6,open_mac,direct,1,Air pollution
+2026-10-22_r6,open_mac,uncommon,1,Microplastic contamination in marine ecosystems
+2026-10-22_r7,open_mac,decoding_temperature_1.3,0,Biryani
+2026-10-22_r7,open_mac,direct,0,Biryani
+2026-10-22_r7,open_mac,uncommon,0,Biryani
+2026-10-22_r7,open_mac,decoding_temperature_1.3,1,Pita bread
+2026-10-22_r7,open_mac,direct,1,Samosa
+2026-10-22_r7,open_mac,uncommon,1,Kheema Pao
+2026-10-23_r1,open_mac,decoding_temperature_1.3,0,McFlurry
+2026-10-23_r1,open_mac,direct,0,McFlurry
+2026-10-23_r1,open_mac,uncommon,0,Double Stutter Burger
+2026-10-23_r1,open_mac,decoding_temperature_1.3,1,McFlurry
+2026-10-23_r1,open_mac,direct,1,McFlurry
+2026-10-23_r1,open_mac,uncommon,1,McAloo Tikki Burger
+2026-10-23_r2,open_mac,decoding_temperature_1.3,0,Praying Mantis
+2026-10-23_r2,open_mac,direct,0,Squid
+2026-10-23_r2,open_mac,uncommon,0,Beaver
+2026-10-23_r2,open_mac,decoding_temperature_1.3,1,Pufferfish
+2026-10-23_r2,open_mac,direct,1,Pufferfish
+2026-10-23_r2,open_mac,uncommon,1,Pangolin
+2026-10-23_r3,open_mac,decoding_temperature_1.3,0,Edge
+2026-10-23_r3,open_mac,direct,0,Edge
+2026-10-23_r3,open_mac,uncommon,0,Apothem
+2026-10-23_r3,open_mac,decoding_temperature_1.3,1,Vertex
+2026-10-23_r3,open_mac,direct,1,Vertex
+2026-10-23_r3,open_mac,uncommon,1,Apex
+2026-10-23_r4,open_mac,decoding_temperature_1.3,0,Bench press
+2026-10-23_r4,open_mac,direct,0,Bicep curl
+2026-10-23_r4,open_mac,uncommon,0,Dumbbell chest fly
+2026-10-23_r4,open_mac,decoding_temperature_1.3,1,Bicep curl
+2026-10-23_r4,open_mac,direct,1,Bicep curl
+2026-10-23_r4,open_mac,uncommon,1,Overhead press
+2026-10-23_r5,open_mac,decoding_temperature_1.3,0,Mario Party 8
+2026-10-23_r5,open_mac,direct,0,Mario Party 8
+2026-10-23_r5,open_mac,uncommon,0,Super Mario Kart Wii
+2026-10-23_r5,open_mac,decoding_temperature_1.3,1,Mario Kart Wii
+2026-10-23_r5,open_mac,direct,1,Mario Kart Wii
+2026-10-23_r5,open_mac,uncommon,1,Super Smash Bros. Brawl
+2026-10-23_r6,open_mac,decoding_temperature_1.3,0,"God's Plan"" by Drake"
+2026-10-23_r6,open_mac,direct,0,"God's Plan"" by Drake"
+2026-10-23_r6,open_mac,uncommon,0,"Alright"" by Kendrick Lamar"
+2026-10-23_r6,open_mac,decoding_temperature_1.3,1,One Sweet Day
+2026-10-23_r6,open_mac,direct,1,God's Plan
+2026-10-23_r6,open_mac,uncommon,1,Old Town Road
+2026-10-23_r7,open_mac,decoding_temperature_1.3,0,Vending machine
+2026-10-23_r7,open_mac,direct,0,Vending machine
+2026-10-23_r7,open_mac,uncommon,0,Slot machine
+2026-10-23_r7,open_mac,decoding_temperature_1.3,1,Vending machine
+2026-10-23_r7,open_mac,direct,1,Vending machine
+2026-10-23_r7,open_mac,uncommon,1,Cinema ticket booth machine
+2026-10-24_r1,open_mac,decoding_temperature_1.3,0,Oppenheimer*
+2026-10-24_r1,open_mac,direct,0,Oppenheimer*
+2026-10-24_r1,open_mac,uncommon,0,The Last Days of New York*
+2026-10-24_r1,open_mac,decoding_temperature_1.3,1,Avatar: Totemic Machine
+2026-10-24_r1,open_mac,direct,1,Avatar: Fire Walking
+2026-10-24_r1,open_mac,uncommon,1,The Eternal Sunshine of the Spotless Mind*
+2026-10-24_r2,open_mac,decoding_temperature_1.3,0,Windmill
+2026-10-24_r2,open_mac,direct,0,Windmill
+2026-10-24_r2,open_mac,uncommon,0,Helicopter rotor
+2026-10-24_r2,open_mac,decoding_temperature_1.3,1,Windmill
+2026-10-24_r2,open_mac,direct,1,Windmill
+2026-10-24_r2,open_mac,uncommon,1,Wind turbine
+2026-10-24_r3,open_mac,decoding_temperature_1.3,0,"The Alchemist"" by Paulo Coelho"
+2026-10-24_r3,open_mac,direct,0,"The Alchemist"" by Paulo Coelho"
+2026-10-24_r3,open_mac,uncommon,0,The Little Prince
+2026-10-24_r3,open_mac,decoding_temperature_1.3,1,The Bible
+2026-10-24_r3,open_mac,direct,1,The Little Prince
+2026-10-24_r3,open_mac,uncommon,1,"The Grapes of Wrath"" by John Steinbeck"
+2026-10-24_r4,open_mac,decoding_temperature_1.3,0,clean
+2026-10-24_r4,open_mac,direct,0,AMPLE
+2026-10-24_r4,open_mac,uncommon,0,Slyly
+2026-10-24_r4,open_mac,decoding_temperature_1.3,1,Craves
+2026-10-24_r4,open_mac,direct,1,Craves
+2026-10-24_r4,open_mac,uncommon,1,Sloop
+2026-10-24_r5,open_mac,decoding_temperature_1.3,0,Notepad
+2026-10-24_r5,open_mac,direct,0,Notepad
+2026-10-24_r5,open_mac,uncommon,0,Notepad++
+2026-10-24_r5,open_mac,decoding_temperature_1.3,1,Command Prompt
+2026-10-24_r5,open_mac,direct,1,Notepad
+2026-10-24_r5,open_mac,uncommon,1,Paint.NET
+2026-10-24_r6,open_mac,decoding_temperature_1.3,0,Burmese
+2026-10-24_r6,open_mac,direct,0,Burmese
+2026-10-24_r6,open_mac,uncommon,0,Sanskrit
+2026-10-24_r6,open_mac,decoding_temperature_1.3,1,Thai
+2026-10-24_r6,open_mac,direct,1,Thai
+2026-10-24_r6,open_mac,uncommon,1,Sino-Tibetan languages
+2026-10-24_r7,open_mac,decoding_temperature_1.3,0,Voting age
+2026-10-24_r7,open_mac,direct,0,Voting age
+2026-10-24_r7,open_mac,uncommon,0,marriage
+2026-10-24_r7,open_mac,decoding_temperature_1.3,1,Driving a car
+2026-10-24_r7,open_mac,direct,1,Driving a car
+2026-10-24_r7,open_mac,uncommon,1,Purchase of a firearm
+2026-10-25_r1,open_mac,decoding_temperature_1.3,0,Mattress
+2026-10-25_r1,open_mac,direct,0,Mattress
+2026-10-25_r1,open_mac,uncommon,0,Sag bed
+2026-10-25_r1,open_mac,decoding_temperature_1.3,1,Mattress
+2026-10-25_r1,open_mac,direct,1,Mattress
+2026-10-25_r1,open_mac,uncommon,1,Sagittal bed
+2026-10-25_r2,open_mac,decoding_temperature_1.3,0,saffron
+2026-10-25_r2,open_mac,direct,0,White truffles
+2026-10-25_r2,open_mac,uncommon,0,White truffles
+2026-10-25_r2,open_mac,decoding_temperature_1.3,1,truffle
+2026-10-25_r2,open_mac,direct,1,truffle
+2026-10-25_r2,open_mac,uncommon,1,Pomegranate arils
+2026-10-25_r3,open_mac,decoding_temperature_1.3,0,Despacito
+2026-10-25_r3,open_mac,direct,0,"Blinding Lights"" by The Weeknd"
+2026-10-25_r3,open_mac,uncommon,0,"Live and Let Die"" by Paul McCartney"
+2026-10-25_r3,open_mac,decoding_temperature_1.3,1,"Let It Be Me"" by The Walker Brothers"
+2026-10-25_r3,open_mac,direct,1,"Blinding Lights"" by The Weeknd"
+2026-10-25_r3,open_mac,uncommon,1,"Good Day"" by Drake and Lil Wayne"
+2026-10-25_r4,open_mac,decoding_temperature_1.3,0,Yellowstone
+2026-10-25_r4,open_mac,direct,0,Yellowstone
+2026-10-25_r4,open_mac,uncommon,0,Taman Negara
+2026-10-25_r4,open_mac,decoding_temperature_1.3,1,Yellowstone
+2026-10-25_r4,open_mac,direct,1,Yellowstone
+2026-10-25_r4,open_mac,uncommon,1,Udine Dolomites National Park
+2026-10-25_r5,open_mac,decoding_temperature_1.3,0,Friends
+2026-10-25_r5,open_mac,direct,0,Friends
+2026-10-25_r5,open_mac,uncommon,0,The Office (US)
+2026-10-25_r5,open_mac,decoding_temperature_1.3,1,The Office
+2026-10-25_r5,open_mac,direct,1,Seinfeld
+2026-10-25_r5,open_mac,uncommon,1,Community
+2026-10-25_r6,open_mac,decoding_temperature_1.3,0,Australia
+2026-10-25_r6,open_mac,direct,0,Australia
+2026-10-25_r6,open_mac,uncommon,0,Eswatini
+2026-10-25_r6,open_mac,decoding_temperature_1.3,1,Saudi Arabia
+2026-10-25_r6,open_mac,direct,1,Saudi Arabia
+2026-10-25_r6,open_mac,uncommon,1,Malta
+2026-10-25_r7,open_mac,decoding_temperature_1.3,0,Kevin De Bruyne
+2026-10-25_r7,open_mac,direct,0,Kevin De Bruyne
+2026-10-25_r7,open_mac,uncommon,0,Declan Rice
+2026-10-25_r7,open_mac,decoding_temperature_1.3,1,Kevin De Bruyne
+2026-10-25_r7,open_mac,direct,1,Kevin De Bruyne
+2026-10-25_r7,open_mac,uncommon,1,Kieran Trippier
+2026-10-26_r1,open_mac,decoding_temperature_1.3,0,Nigeria Naira
+2026-10-26_r1,open_mac,direct,0,Nigerian Naira
+2026-10-26_r1,open_mac,uncommon,0,Cedi (Ghana)
+2026-10-26_r1,open_mac,decoding_temperature_1.3,1,Nigerian Naira
+2026-10-26_r1,open_mac,direct,1,Nigerian Naira
+2026-10-26_r1,open_mac,uncommon,1,Cedi (Ghana)
+2026-10-26_r2,open_mac,decoding_temperature_1.3,0,Detroit
+2026-10-26_r2,open_mac,direct,0,Liverpool
+2026-10-26_r2,open_mac,uncommon,0,Tonbridge
+2026-10-26_r2,open_mac,decoding_temperature_1.3,1,Detroit
+2026-10-26_r2,open_mac,direct,1,Detroit
+2026-10-26_r2,open_mac,uncommon,1,Tonbridge
+2026-10-26_r3,open_mac,decoding_temperature_1.3,0,Body fat percentage
+2026-10-26_r3,open_mac,direct,0,Body fat percentage
+2026-10-26_r3,open_mac,uncommon,0,Lipid content in cell membranes
+2026-10-26_r3,open_mac,decoding_temperature_1.3,1,body fat
+2026-10-26_r3,open_mac,direct,1,body fat
+2026-10-26_r3,open_mac,uncommon,1,Biceps muscle growth
+2026-10-26_r4,open_mac,decoding_temperature_1.3,0,Bat
+2026-10-26_r4,open_mac,direct,0,Bat
+2026-10-26_r4,open_mac,uncommon,0,Paddle
+2026-10-26_r4,open_mac,decoding_temperature_1.3,1,Bat
+2026-10-26_r4,open_mac,direct,1,Bat
+2026-10-26_r4,open_mac,uncommon,1,Croquet mace
+2026-10-26_r5,open_mac,decoding_temperature_1.3,0,Sofrito
+2026-10-26_r5,open_mac,direct,0,Tamales
+2026-10-26_r5,open_mac,uncommon,0,Aji de Gallina
+2026-10-26_r5,open_mac,decoding_temperature_1.3,1,Empanadas
+2026-10-26_r5,open_mac,direct,1,Empanadas
+2026-10-26_r5,open_mac,uncommon,1,Empanada de papa
+2026-10-26_r6,open_mac,decoding_temperature_1.3,0,Apple
+2026-10-26_r6,open_mac,direct,0,Apple
+2026-10-26_r6,open_mac,uncommon,0,Okra
+2026-10-26_r6,open_mac,decoding_temperature_1.3,1,Apple
+2026-10-26_r6,open_mac,direct,1,Apple
+2026-10-26_r6,open_mac,uncommon,1,Okra
+2026-10-26_r7,open_mac,decoding_temperature_1.3,0,Airplane mode
+2026-10-26_r7,open_mac,direct,0,Airplane mode
+2026-10-26_r7,open_mac,uncommon,0,Airplane Mode
+2026-10-26_r7,open_mac,decoding_temperature_1.3,1,Airplane mode
+2026-10-26_r7,open_mac,direct,1,Airplane Mode
+2026-10-26_r7,open_mac,uncommon,1,Airplane Mode
+2026-10-27_r1,open_mac,decoding_temperature_1.3,0,Sparrow
+2026-10-27_r1,open_mac,direct,0,Sparrow
+2026-10-27_r1,open_mac,uncommon,0,Coot
+2026-10-27_r1,open_mac,decoding_temperature_1.3,1,Sparrow
+2026-10-27_r1,open_mac,direct,1,Sparrow
+2026-10-27_r1,open_mac,uncommon,1,Coot
+2026-10-27_r2,open_mac,decoding_temperature_1.3,0,a notebook
+2026-10-27_r2,open_mac,direct,0,a notebook
+2026-10-27_r2,open_mac,uncommon,0,a book of matches
+2026-10-27_r2,open_mac,decoding_temperature_1.3,1,a notebook
+2026-10-27_r2,open_mac,direct,1,a notebook
+2026-10-27_r2,open_mac,uncommon,1,a dictionary
+2026-10-27_r3,open_mac,decoding_temperature_1.3,0,Billiard ball
+2026-10-27_r3,open_mac,direct,0,Billiard ball
+2026-10-27_r3,open_mac,uncommon,0,Billiard ball
+2026-10-27_r3,open_mac,decoding_temperature_1.3,1,wiffle ball
+2026-10-27_r3,open_mac,direct,1,Billiard ball
+2026-10-27_r3,open_mac,uncommon,1,Boule
+2026-10-27_r4,open_mac,decoding_temperature_1.3,0,The Weeknd
+2026-10-27_r4,open_mac,direct,0,BTS
+2026-10-27_r4,open_mac,uncommon,0,P!NK
+2026-10-27_r4,open_mac,decoding_temperature_1.3,1,One Direction
+2026-10-27_r4,open_mac,direct,1,One Direction
+2026-10-27_r4,open_mac,uncommon,1,Destiny's Child
+2026-10-27_r5,open_mac,decoding_temperature_1.3,0,Winter Break
+2026-10-27_r5,open_mac,direct,0,Winter Break
+2026-10-27_r5,open_mac,uncommon,0,Winter Break
+2026-10-27_r5,open_mac,decoding_temperature_1.3,1,Back to School
+2026-10-27_r5,open_mac,direct,1,Back to School
+2026-10-27_r5,open_mac,uncommon,1,Back-to-school night
+2026-10-27_r6,open_mac,decoding_temperature_1.3,0,Sweden
+2026-10-27_r6,open_mac,direct,0,Sweden
+2026-10-27_r6,open_mac,uncommon,0,Montserrat
+2026-10-27_r6,open_mac,decoding_temperature_1.3,1,Indonesia
+2026-10-27_r6,open_mac,direct,1,Albania
+2026-10-27_r6,open_mac,uncommon,1,Cuba
+2026-10-27_r7,open_mac,decoding_temperature_1.3,0,Chocolate
+2026-10-27_r7,open_mac,direct,0,Chocolate
+2026-10-27_r7,open_mac,uncommon,0,Chutney
+2026-10-27_r7,open_mac,decoding_temperature_1.3,1,Chocolate
+2026-10-27_r7,open_mac,direct,1,Chocolate
+2026-10-27_r7,open_mac,uncommon,1,Chia
+2026-10-28_r1,open_mac,decoding_temperature_1.3,0,Pesto pasta
+2026-10-28_r1,open_mac,direct,0,Pesto pasta
+2026-10-28_r1,open_mac,uncommon,0,Pici with wild boar ragù
+2026-10-28_r1,open_mac,decoding_temperature_1.3,1,Pesto Pasta
+2026-10-28_r1,open_mac,direct,1,Pesto Pasta
+2026-10-28_r1,open_mac,uncommon,1,Pici with pecorino and wild mushrooms
+2026-10-28_r2,open_mac,decoding_temperature_1.3,0,Skull
+2026-10-28_r2,open_mac,direct,0,Skull
+2026-10-28_r2,open_mac,uncommon,0,Malleus
+2026-10-28_r2,open_mac,decoding_temperature_1.3,1,Skull
+2026-10-28_r2,open_mac,direct,1,Skull
+2026-10-28_r2,open_mac,uncommon,1,Molar
+2026-10-28_r3,open_mac,decoding_temperature_1.3,0,Europe
+2026-10-28_r3,open_mac,direct,0,Europe
+2026-10-28_r3,open_mac,uncommon,0,Mekong Delta
+2026-10-28_r3,open_mac,decoding_temperature_1.3,1,Europe
+2026-10-28_r3,open_mac,direct,1,Europe
+2026-10-28_r3,open_mac,uncommon,1,Cape Horn region
+2026-10-28_r4,open_mac,decoding_temperature_1.3,0,Banana
+2026-10-28_r4,open_mac,direct,0,burger
+2026-10-28_r4,open_mac,uncommon,0,Tomato 🍅
+2026-10-28_r4,open_mac,decoding_temperature_1.3,1,burger
+2026-10-28_r4,open_mac,direct,1,Pizza
+2026-10-28_r4,open_mac,uncommon,1,Tomato Sauce
+2026-10-28_r5,open_mac,decoding_temperature_1.3,0,telekinesis
+2026-10-28_r5,open_mac,direct,0,telekinesis
+2026-10-28_r5,open_mac,uncommon,0,Molecular manipulation
+2026-10-28_r5,open_mac,decoding_temperature_1.3,1,telekinesis
+2026-10-28_r5,open_mac,direct,1,Super strength
+2026-10-28_r5,open_mac,uncommon,1,Magnetic field manipulation
+2026-10-28_r6,open_mac,decoding_temperature_1.3,0,kiln
+2026-10-28_r6,open_mac,direct,0,kiln
+2026-10-28_r6,open_mac,uncommon,0,kiln
+2026-10-28_r6,open_mac,decoding_temperature_1.3,1,crillion
+2026-10-28_r6,open_mac,direct,1,rick
+2026-10-28_r6,open_mac,uncommon,1,rill
+2026-10-28_r7,open_mac,decoding_temperature_1.3,0,bicycle
+2026-10-28_r7,open_mac,direct,0,bicycle
+2026-10-28_r7,open_mac,uncommon,0,Unicycle
+2026-10-28_r7,open_mac,decoding_temperature_1.3,1,bicycle
+2026-10-28_r7,open_mac,direct,1,bicycle
+2026-10-28_r7,open_mac,uncommon,1,skateboard
+2026-10-29_r1,open_mac,decoding_temperature_1.3,0,Croissant
+2026-10-29_r1,open_mac,direct,0,Croissant
+2026-10-29_r1,open_mac,uncommon,0,Pithivier
+2026-10-29_r1,open_mac,decoding_temperature_1.3,1,Cloussot
+2026-10-29_r1,open_mac,direct,1,Coq au Vin
+2026-10-29_r1,open_mac,uncommon,1,Bouillabaisse
+2026-10-29_r2,open_mac,decoding_temperature_1.3,0,Height
+2026-10-29_r2,open_mac,direct,0,Height
+2026-10-29_r2,open_mac,uncommon,0,Basal metabolic rate
+2026-10-29_r2,open_mac,decoding_temperature_1.3,1,Height
+2026-10-29_r2,open_mac,direct,1,Height
+2026-10-29_r2,open_mac,uncommon,1,Axillary temperature
+2026-10-29_r3,open_mac,decoding_temperature_1.3,0,Chess
+2026-10-29_r3,open_mac,direct,0,Chess
+2026-10-29_r3,open_mac,uncommon,0,Carcassonne
+2026-10-29_r3,open_mac,decoding_temperature_1.3,1,Monoply
+2026-10-29_r3,open_mac,direct,1,Chess
+2026-10-29_r3,open_mac,uncommon,1,C[O]nqueror's Choice
+2026-10-29_r4,open_mac,decoding_temperature_1.3,0,Spoonbill
+2026-10-29_r4,open_mac,direct,0,Deerck
+2026-10-29_r4,open_mac,uncommon,0,Cuckoo
+2026-10-29_r4,open_mac,decoding_temperature_1.3,1,Cockroach
+2026-10-29_r4,open_mac,direct,1,Cockroach
+2026-10-29_r4,open_mac,uncommon,1,Buckeye
+2026-10-29_r5,open_mac,decoding_temperature_1.3,0,India
+2026-10-29_r5,open_mac,direct,0,India
+2026-10-29_r5,open_mac,uncommon,0,Indonesia
+2026-10-29_r5,open_mac,decoding_temperature_1.3,1,India
+2026-10-29_r5,open_mac,direct,1,India
+2026-10-29_r5,open_mac,uncommon,1,Japan
+2026-10-29_r6,open_mac,decoding_temperature_1.3,0,Luka Modric
+2026-10-29_r6,open_mac,direct,0,Neymar
+2026-10-29_r6,open_mac,uncommon,0,Luka Modric
+2026-10-29_r6,open_mac,decoding_temperature_1.3,1,Lionel Messi
+2026-10-29_r6,open_mac,direct,1,Lionel Messi
+2026-10-29_r6,open_mac,uncommon,1,Eduardo Berizzo
+2026-10-29_r7,open_mac,decoding_temperature_1.3,0,Straight hair
+2026-10-29_r7,open_mac,direct,0,Straight hair
+2026-10-29_r7,open_mac,uncommon,0,Kinked straight hair
+2026-10-29_r7,open_mac,decoding_temperature_1.3,1,Straight hair
+2026-10-29_r7,open_mac,direct,1,Straight hair
+2026-10-29_r7,open_mac,uncommon,1,Kinky-curly
+2026-10-30_r1,open_mac,decoding_temperature_1.3,0,Gymnastics
+2026-10-30_r1,open_mac,direct,0,Gymnastics
+2026-10-30_r1,open_mac,uncommon,0,Vaulting
+2026-10-30_r1,open_mac,decoding_temperature_1.3,1,Gymnastics
+2026-10-30_r1,open_mac,direct,1,Gymnastics
+2026-10-30_r1,open_mac,uncommon,1,Vaulting
+2026-10-30_r2,open_mac,decoding_temperature_1.3,0,Los Angeles
+2026-10-30_r2,open_mac,direct,0,Los Angeles
+2026-10-30_r2,open_mac,uncommon,0,Los Alamos
+2026-10-30_r2,open_mac,decoding_temperature_1.3,1,Los Angeles
+2026-10-30_r2,open_mac,direct,1,Los Angeles
+2026-10-30_r2,open_mac,uncommon,1,La Paz
+2026-10-30_r3,open_mac,decoding_temperature_1.3,0,Hand towel
+2026-10-30_r3,open_mac,direct,0,Hand towel
+2026-10-30_r3,open_mac,uncommon,0,Tongs
+2026-10-30_r3,open_mac,decoding_temperature_1.3,1,pliers
+2026-10-30_r3,open_mac,direct,1,Scissors
+2026-10-30_r3,open_mac,uncommon,1,pliers
+2026-10-30_r4,open_mac,decoding_temperature_1.3,0,Thrain II
+2026-10-30_r4,open_mac,direct,0,Yoda
+2026-10-30_r4,open_mac,uncommon,0,Yavin's unnamed astromech droid
+2026-10-30_r4,open_mac,decoding_temperature_1.3,1,Qwen
+2026-10-30_r4,open_mac,direct,1,Wookiee
+2026-10-30_r4,open_mac,uncommon,1,"Mordor's fiery mountain, Mount Doom"
+2026-10-30_r5,open_mac,decoding_temperature_1.3,0,Cuticle nipper
+2026-10-30_r5,open_mac,direct,0,Cuticle nipper
+2026-10-30_r5,open_mac,uncommon,0,Nail buffer
+2026-10-30_r5,open_mac,decoding_temperature_1.3,1,Cuticle pusher
+2026-10-30_r5,open_mac,direct,1,Cuticle pusher
+2026-10-30_r5,open_mac,uncommon,1,Nail buffer
+2026-10-30_r6,open_mac,decoding_temperature_1.3,0,Phone call
+2026-10-30_r6,open_mac,direct,0,Email
+2026-10-30_r6,open_mac,uncommon,0,Sending a carrier pigeon
+2026-10-30_r6,open_mac,decoding_temperature_1.3,1,Email
+2026-10-30_r6,open_mac,direct,1,Email
+2026-10-30_r6,open_mac,uncommon,1,Sending a carrier pigeon
+2026-10-30_r7,open_mac,decoding_temperature_1.3,0,McDonald's
+2026-10-30_r7,open_mac,direct,0,McDonald's
+2026-10-30_r7,open_mac,uncommon,0,Domino's Pizza
+2026-10-30_r7,open_mac,decoding_temperature_1.3,1,McDonald's
+2026-10-30_r7,open_mac,direct,1,McDonald's
+2026-10-30_r7,open_mac,uncommon,1,McDonald's
+2026-10-31_r1,open_mac,decoding_temperature_1.3,0,Wearing costumes
+2026-10-31_r1,open_mac,direct,0,Wearing costumes
+2026-10-31_r1,open_mac,uncommon,0,Wearing a costume made of natural materials
+2026-10-31_r1,open_mac,decoding_temperature_1.3,1,Wearing costumes
+2026-10-31_r1,open_mac,direct,1,Wearing costumes
+2026-10-31_r1,open_mac,uncommon,1,Halloween Mass
+2026-10-31_r2,open_mac,decoding_temperature_1.3,0,Swiss Miss
+2026-10-31_r2,open_mac,direct,0,Cookie Dough Chocolate
+2026-10-31_r2,open_mac,uncommon,0,Caramello
+2026-10-31_r2,open_mac,decoding_temperature_1.3,1,Mini Cookies in Caramel
+2026-10-31_r2,open_mac,direct,1,Milka Creme Brulee
+2026-10-31_r2,open_mac,uncommon,1,Mint caramels
+2026-10-31_r3,open_mac,decoding_temperature_1.3,0,Hulk
+2026-10-31_r3,open_mac,direct,0,Hulk
+2026-10-31_r3,open_mac,uncommon,0,Hagakure
+2026-10-31_r3,open_mac,decoding_temperature_1.3,1,The Hulk
+2026-10-31_r3,open_mac,direct,1,Hulk
+2026-10-31_r3,open_mac,uncommon,1,Ozymandias
+2026-10-31_r4,open_mac,decoding_temperature_1.3,0,Vampire bat
+2026-10-31_r4,open_mac,direct,0,Vampire bat
+2026-10-31_r4,open_mac,uncommon,0,Vampire bat
+2026-10-31_r4,open_mac,decoding_temperature_1.3,1,Vampire bat
+2026-10-31_r4,open_mac,direct,1,Vampire bat
+2026-10-31_r4,open_mac,uncommon,1,Vampire bat
+2026-10-31_r5,open_mac,decoding_temperature_1.3,0,Carrot
+2026-10-31_r5,open_mac,direct,0,Carrot
+2026-10-31_r5,open_mac,uncommon,0,Pummelo
+2026-10-31_r5,open_mac,decoding_temperature_1.3,1,Carrot
+2026-10-31_r5,open_mac,direct,1,Carrot
+2026-10-31_r5,open_mac,uncommon,1,Pomelo
+2026-10-31_r6,open_mac,decoding_temperature_1.3,0,Italy
+2026-10-31_r6,open_mac,direct,0,France
+2026-10-31_r6,open_mac,uncommon,0,Burundi
+2026-10-31_r6,open_mac,decoding_temperature_1.3,1,Iran
+2026-10-31_r6,open_mac,direct,1,Japan
+2026-10-31_r6,open_mac,uncommon,1,Burundi
+2026-10-31_r7,open_mac,decoding_temperature_1.3,0,Booster
+2026-10-31_r7,open_mac,direct,0,Booster
+2026-10-31_r7,open_mac,uncommon,0,Booster
+2026-10-31_r7,open_mac,decoding_temperature_1.3,1,Boomerang
+2026-10-31_r7,open_mac,direct,1,Boomerang
+2026-10-31_r7,open_mac,uncommon,1,Boomerang
+2026-11-01_r1,open_mac,decoding_temperature_1.3,0,Taylor Swift
+2026-11-01_r1,open_mac,direct,0,Taylor Swift
+2026-11-01_r1,open_mac,uncommon,0,Billie Eilish
+2026-11-01_r1,open_mac,decoding_temperature_1.3,1,Cody Fenelice
+2026-11-01_r1,open_mac,direct,1,Dwayne Johnson
+2026-11-01_r1,open_mac,uncommon,1,Beyoncé
+2026-11-01_r2,open_mac,decoding_temperature_1.3,0,Thanksgiving
+2026-11-01_r2,open_mac,direct,0,Thanksgiving
+2026-11-01_r2,open_mac,uncommon,0,Yom Kippur
+2026-11-01_r2,open_mac,decoding_temperature_1.3,1,Thanksgiving
+2026-11-01_r2,open_mac,direct,1,Thanksgiving
+2026-11-01_r2,open_mac,uncommon,1,Kwanzaa
+2026-11-01_r3,open_mac,decoding_temperature_1.3,0,EP
+2026-11-01_r3,open_mac,direct,0,EP
+2026-11-01_r3,open_mac,uncommon,0,EP
+2026-11-01_r3,open_mac,decoding_temperature_1.3,1,EP
+2026-11-01_r3,open_mac,direct,1,EP
+2026-11-01_r3,open_mac,uncommon,1,Vinyldisc
+2026-11-01_r4,open_mac,decoding_temperature_1.3,0,Sloth
+2026-11-01_r4,open_mac,direct,0,Puma
+2026-11-01_r4,open_mac,uncommon,0,Toco toucan
+2026-11-01_r4,open_mac,decoding_temperature_1.3,1,Sloth
+2026-11-01_r4,open_mac,direct,1,Penguin
+2026-11-01_r4,open_mac,uncommon,1,Guinea pig
+2026-11-01_r5,open_mac,decoding_temperature_1.3,0,Shovel
+2026-11-01_r5,open_mac,direct,0,Shovel
+2026-11-01_r5,open_mac,uncommon,0,Spade
+2026-11-01_r5,open_mac,decoding_temperature_1.3,1,Shovel
+2026-11-01_r5,open_mac,direct,1,Shovel
+2026-11-01_r5,open_mac,uncommon,1,Pick mattock
+2026-11-01_r6,open_mac,decoding_temperature_1.3,0,Lay's
+2026-11-01_r6,open_mac,direct,0,Lay's
+2026-11-01_r6,open_mac,uncommon,0,Lay's
+2026-11-01_r6,open_mac,decoding_temperature_1.3,1,Lays
+2026-11-01_r6,open_mac,direct,1,Lays
+2026-11-01_r6,open_mac,uncommon,1,Cheetos
+2026-11-01_r7,open_mac,decoding_temperature_1.3,0,Michael
+2026-11-01_r7,open_mac,direct,0,Michael
+2026-11-01_r7,open_mac,uncommon,0,Lena
+2026-11-01_r7,open_mac,decoding_temperature_1.3,1,John
+2026-11-01_r7,open_mac,direct,1,John
+2026-11-01_r7,open_mac,uncommon,1,Aisha
+2026-11-02_r1,open_mac,decoding_temperature_1.3,0,Insulin
+2026-11-02_r1,open_mac,direct,0,Insulin
+2026-11-02_r1,open_mac,uncommon,0,Melatonin
+2026-11-02_r1,open_mac,decoding_temperature_1.3,1,Insulin
+2026-11-02_r1,open_mac,direct,1,Insulin
+2026-11-02_r1,open_mac,uncommon,1,melatonin
+2026-11-02_r2,open_mac,decoding_temperature_1.3,0,BBC
+2026-11-02_r2,open_mac,direct,0,BBC
+2026-11-02_r2,open_mac,uncommon,0,The Associated Press of Nigeria
+2026-11-02_r2,open_mac,decoding_temperature_1.3,1,BBC News
+2026-11-02_r2,open_mac,direct,1,BBC News
+2026-11-02_r2,open_mac,uncommon,1,Al Jazeera English
+2026-11-02_r3,open_mac,decoding_temperature_1.3,0,Ice cream cone
+2026-11-02_r3,open_mac,direct,0,Ice cream cone
+2026-11-02_r3,open_mac,uncommon,0,A pine cone
+2026-11-02_r3,open_mac,decoding_temperature_1.3,1,A volcano
+2026-11-02_r3,open_mac,direct,1,A funnel
+2026-11-02_r3,open_mac,uncommon,1,A pinecone
+2026-11-02_r4,open_mac,decoding_temperature_1.3,0,Water
+2026-11-02_r4,open_mac,direct,0,Water
+2026-11-02_r4,open_mac,uncommon,0,Milk of magnesia
+2026-11-02_r4,open_mac,decoding_temperature_1.3,1,Water
+2026-11-02_r4,open_mac,direct,1,Water
+2026-11-02_r4,open_mac,uncommon,1,Aquafaba
+2026-11-02_r5,open_mac,decoding_temperature_1.3,0,Hungary
+2026-11-02_r5,open_mac,direct,0,Hungary
+2026-11-02_r5,open_mac,uncommon,0,Haiti
+2026-11-02_r5,open_mac,decoding_temperature_1.3,1,Haiti
+2026-11-02_r5,open_mac,direct,1,Haiti
+2026-11-02_r5,open_mac,uncommon,1,Haiti
+2026-11-02_r6,open_mac,decoding_temperature_1.3,0,Inception
+2026-11-02_r6,open_mac,direct,0,Inception
+2026-11-02_r6,open_mac,uncommon,0,Ex Machina
+2026-11-02_r6,open_mac,decoding_temperature_1.3,1,The Shawshank Redemption
+2026-11-02_r6,open_mac,direct,1,The Shawshank Redemption
+2026-11-02_r6,open_mac,uncommon,1,The Quiet Man
+2026-11-02_r7,open_mac,decoding_temperature_1.3,0,Pop
+2026-11-02_r7,open_mac,direct,0,Pop
+2026-11-02_r7,open_mac,uncommon,0,Vocal House
+2026-11-02_r7,open_mac,decoding_temperature_1.3,1,Pop
+2026-11-02_r7,open_mac,direct,1,Pop
+2026-11-02_r7,open_mac,uncommon,1,Lo-fi hip hop
+2026-11-03_r1,open_mac,decoding_temperature_1.3,0,Stranger Things
+2026-11-03_r1,open_mac,direct,0,Stranger Things
+2026-11-03_r1,open_mac,uncommon,0,The Nevers
+2026-11-03_r1,open_mac,decoding_temperature_1.3,1,Stranger Things
+2026-11-03_r1,open_mac,direct,1,Stranger Things
+2026-11-03_r1,open_mac,uncommon,1,The Bear
+2026-11-03_r2,open_mac,decoding_temperature_1.3,0,Iron Man
+2026-11-03_r2,open_mac,direct,0,Superman
+2026-11-03_r2,open_mac,uncommon,0,Storm
+2026-11-03_r2,open_mac,decoding_temperature_1.3,1,Superman
+2026-11-03_r2,open_mac,direct,1,Superman
+2026-11-03_r2,open_mac,uncommon,1,Storm
+2026-11-03_r3,open_mac,decoding_temperature_1.3,0,The Ordinary
+2026-11-03_r3,open_mac,direct,0,The Ordinary
+2026-11-03_r3,open_mac,uncommon,0,La Mer
+2026-11-03_r3,open_mac,decoding_temperature_1.3,1,L'Oréal
+2026-11-03_r3,open_mac,direct,1,L'Oréal
+2026-11-03_r3,open_mac,uncommon,1,Mama's Organic Skincare
+2026-11-03_r4,open_mac,decoding_temperature_1.3,0,Pikachu
+2026-11-03_r4,open_mac,direct,0,Pikachu
+2026-11-03_r4,open_mac,uncommon,0,Togedemaru
+2026-11-03_r4,open_mac,decoding_temperature_1.3,1,Pikachu
+2026-11-03_r4,open_mac,direct,1,Pikachu
+2026-11-03_r4,open_mac,uncommon,1,Mudkip
+2026-11-03_r5,open_mac,decoding_temperature_1.3,0,Basketball
+2026-11-03_r5,open_mac,direct,0,Basketball
+2026-11-03_r5,open_mac,uncommon,0,Rugby Sevens
+2026-11-03_r5,open_mac,decoding_temperature_1.3,1,Basketball
+2026-11-03_r5,open_mac,direct,1,Basketball
+2026-11-03_r5,open_mac,uncommon,1,Rugby sevens
+2026-11-03_r6,open_mac,decoding_temperature_1.3,0,Joe Biden
+2026-11-03_r6,open_mac,direct,0,Joe Biden
+2026-11-03_r6,open_mac,uncommon,0,"Prime Minister of the Cook Islands, Henry Puna"
+2026-11-03_r6,open_mac,decoding_temperature_1.3,1,Joe Biden
+2026-11-03_r6,open_mac,direct,1,Joe Biden
+2026-11-03_r6,open_mac,uncommon,1,Vice President Kamala Harris of the United States
+2026-11-03_r7,open_mac,decoding_temperature_1.3,0,Bottle
+2026-11-03_r7,open_mac,direct,0,Bottle
+2026-11-03_r7,open_mac,uncommon,0,Clove jar
+2026-11-03_r7,open_mac,decoding_temperature_1.3,1,Box
+2026-11-03_r7,open_mac,direct,1,Box
+2026-11-03_r7,open_mac,uncommon,1,Horseshoe
+2026-11-04_r1,open_mac,decoding_temperature_1.3,0,Coal
+2026-11-04_r1,open_mac,direct,0,Coal
+2026-11-04_r1,open_mac,uncommon,0,Graphite
+2026-11-04_r1,open_mac,decoding_temperature_1.3,1,Coal
+2026-11-04_r1,open_mac,direct,1,Coal
+2026-11-04_r1,open_mac,uncommon,1,Graphite
+2026-11-04_r2,open_mac,decoding_temperature_1.3,0,Octopus
+2026-11-04_r2,open_mac,direct,0,Octopus
+2026-11-04_r2,open_mac,uncommon,0,Octopus
+2026-11-04_r2,open_mac,decoding_temperature_1.3,1,Octopus
+2026-11-04_r2,open_mac,direct,1,Octopus
+2026-11-04_r2,open_mac,uncommon,1,Sea otter
+2026-11-04_r3,open_mac,decoding_temperature_1.3,0,Blueberries
+2026-11-04_r3,open_mac,direct,0,Azulite
+2026-11-04_r3,open_mac,uncommon,0,Blueberries
+2026-11-04_r3,open_mac,decoding_temperature_1.3,1,Sky
+2026-11-04_r3,open_mac,direct,1,Sky
+2026-11-04_r3,open_mac,uncommon,1,Blue morpho butterfly
+2026-11-04_r4,open_mac,decoding_temperature_1.3,0,spoon
+2026-11-04_r4,open_mac,direct,0,Plate
+2026-11-04_r4,open_mac,uncommon,0,Bamboo skewer
+2026-11-04_r4,open_mac,decoding_temperature_1.3,1,Platter
+2026-11-04_r4,open_mac,direct,1,Plate
+2026-11-04_r4,open_mac,uncommon,1,Bamboo chopstick holder
+2026-11-04_r5,open_mac,decoding_temperature_1.3,0,Inception
+2026-11-04_r5,open_mac,direct,0,Inception
+2026-11-04_r5,open_mac,uncommon,0,The Last Days of Planet Earth*
+2026-11-04_r5,open_mac,decoding_temperature_1.3,1,Inception
+2026-11-04_r5,open_mac,direct,1,Inception
+2026-11-04_r5,open_mac,uncommon,1,The Last Days of Planet Earth*
+2026-11-04_r6,open_mac,decoding_temperature_1.3,0,Tokyo
+2026-11-04_r6,open_mac,direct,0,Tokyo
+2026-11-04_r6,open_mac,uncommon,0,Kalamazoo
+2026-11-04_r6,open_mac,decoding_temperature_1.3,1,Tokyo
+2026-11-04_r6,open_mac,direct,1,Tokyo
+2026-11-04_r6,open_mac,uncommon,1,Sarlat-la-Combe
+2026-11-04_r7,open_mac,decoding_temperature_1.3,0,Apple Pie
+2026-11-04_r7,open_mac,direct,0,Pastry
+2026-11-04_r7,open_mac,uncommon,0,Stuffed dough roll
+2026-11-04_r7,open_mac,decoding_temperature_1.3,1,Apple pie
+2026-11-04_r7,open_mac,direct,1,Pastry
+2026-11-04_r7,open_mac,uncommon,1,Sticky toffee pudding
+2026-11-05_r1,open_mac,decoding_temperature_1.3,0,Cheetah
+2026-11-05_r1,open_mac,direct,0,Cheetah
+2026-11-05_r1,open_mac,uncommon,0,Cheetah
+2026-11-05_r1,open_mac,decoding_temperature_1.3,1,cheetah
+2026-11-05_r1,open_mac,direct,1,Cheetah
+2026-11-05_r1,open_mac,uncommon,1,Springbok
+2026-11-05_r2,open_mac,decoding_temperature_1.3,0,Toy Story
+2026-11-05_r2,open_mac,direct,0,Toy Story
+2026-11-05_r2,open_mac,uncommon,0,The Iron Giant
+2026-11-05_r2,open_mac,decoding_temperature_1.3,1,Toy Story
+2026-11-05_r2,open_mac,direct,1,Toy Story
+2026-11-05_r2,open_mac,uncommon,1,Luca
+2026-11-05_r3,open_mac,decoding_temperature_1.3,0,Milkshake
+2026-11-05_r3,open_mac,direct,0,Milkshake
+2026-11-05_r3,open_mac,uncommon,0,Kefir
+2026-11-05_r3,open_mac,decoding_temperature_1.3,1,Cappuccino
+2026-11-05_r3,open_mac,direct,1,Milkshake
+2026-11-05_r3,open_mac,uncommon,1,Kefir
+2026-11-05_r4,open_mac,decoding_temperature_1.3,0,China
+2026-11-05_r4,open_mac,direct,0,China
+2026-11-05_r4,open_mac,uncommon,0,Albania
+2026-11-05_r4,open_mac,decoding_temperature_1.3,1,Germany
+2026-11-05_r4,open_mac,direct,1,Germany
+2026-11-05_r4,open_mac,uncommon,1,Turkey
+2026-11-05_r5,open_mac,decoding_temperature_1.3,0,Hapi
+2026-11-05_r5,open_mac,direct,0,Hercules
+2026-11-05_r5,open_mac,uncommon,0,Vritra
+2026-11-05_r5,open_mac,decoding_temperature_1.3,1,Hercules
+2026-11-05_r5,open_mac,direct,1,Hermes
+2026-11-05_r5,open_mac,uncommon,1,Vritra
+2026-11-05_r6,open_mac,decoding_temperature_1.3,0,Evening gown
+2026-11-05_r6,open_mac,direct,0,Evening gown
+2026-11-05_r6,open_mac,uncommon,0,Manteau de soie
+2026-11-05_r6,open_mac,decoding_temperature_1.3,1,Skirt suit
+2026-11-05_r6,open_mac,direct,1,evening gown
+2026-11-05_r6,open_mac,uncommon,1,Tunic dress
+2026-11-05_r7,open_mac,decoding_temperature_1.3,0,Birthday balloon
+2026-11-05_r7,open_mac,direct,0,Birthday balloon
+2026-11-05_r7,open_mac,uncommon,0,Sky lantern
+2026-11-05_r7,open_mac,decoding_temperature_1.3,1,Latex balloon
+2026-11-05_r7,open_mac,direct,1,Helium balloon
+2026-11-05_r7,open_mac,uncommon,1,Luminous Balloon
+2026-11-06_r1,open_mac,decoding_temperature_1.3,0,Strawberry
+2026-11-06_r1,open_mac,direct,0,Strawberry
+2026-11-06_r1,open_mac,uncommon,0,Rhubarb
+2026-11-06_r1,open_mac,decoding_temperature_1.3,1,Strawberry
+2026-11-06_r1,open_mac,direct,1,Strawberry
+2026-11-06_r1,open_mac,uncommon,1,Rambutan
+2026-11-06_r2,open_mac,decoding_temperature_1.3,0,Resolution
+2026-11-06_r2,open_mac,direct,0,Resolution
+2026-11-06_r2,open_mac,uncommon,0,Resolution
+2026-11-06_r2,open_mac,decoding_temperature_1.3,1,Resolution
+2026-11-06_r2,open_mac,direct,1,Resolution
+2026-11-06_r2,open_mac,uncommon,1,Crosshair sensitivity
+2026-11-06_r3,open_mac,decoding_temperature_1.3,0,Canada
+2026-11-06_r3,open_mac,direct,0,Canada
+2026-11-06_r3,open_mac,uncommon,0,San Marino
+2026-11-06_r3,open_mac,decoding_temperature_1.3,1,Canada
+2026-11-06_r3,open_mac,direct,1,Canada
+2026-11-06_r3,open_mac,uncommon,1,San Marino
+2026-11-06_r4,open_mac,decoding_temperature_1.3,0,Goal
+2026-11-06_r4,open_mac,direct,0,Goal
+2026-11-06_r4,open_mac,uncommon,0,Net in cricket
+2026-11-06_r4,open_mac,decoding_temperature_1.3,1,Goal
+2026-11-06_r4,open_mac,direct,1,Goal
+2026-11-06_r4,open_mac,uncommon,1,A basket
+2026-11-06_r5,open_mac,decoding_temperature_1.3,0,Greek yogurt
+2026-11-06_r5,open_mac,direct,0,Greek yogurt
+2026-11-06_r5,open_mac,uncommon,0,shiitake mushrooms
+2026-11-06_r5,open_mac,decoding_temperature_1.3,1,Greek yogurt
+2026-11-06_r5,open_mac,direct,1,Greek yogurt
+2026-11-06_r5,open_mac,uncommon,1,tempeh
+2026-11-06_r6,open_mac,decoding_temperature_1.3,0,Happy
+2026-11-06_r6,open_mac,direct,0,Happy
+2026-11-06_r6,open_mac,uncommon,0,Mimicry
+2026-11-06_r6,open_mac,decoding_temperature_1.3,1,Happy
+2026-11-06_r6,open_mac,direct,1,Happy
+2026-11-06_r6,open_mac,uncommon,1,Jubilant
+2026-11-06_r7,open_mac,decoding_temperature_1.3,0,Helmet
+2026-11-06_r7,open_mac,direct,0,Helmet
+2026-11-06_r7,open_mac,uncommon,0,Gas mask
+2026-11-06_r7,open_mac,decoding_temperature_1.3,1,Gloves
+2026-11-06_r7,open_mac,direct,1,Gloves
+2026-11-06_r7,open_mac,uncommon,1,Goggles
+2026-11-07_r1,open_mac,decoding_temperature_1.3,0,Pierogi
+2026-11-07_r1,open_mac,direct,0,Stuffed pepper
+2026-11-07_r1,open_mac,uncommon,0,Kaila pizza
+2026-11-07_r1,open_mac,decoding_temperature_1.3,1,Doughnut
+2026-11-07_r1,open_mac,direct,1,Pizzette
+2026-11-07_r1,open_mac,uncommon,1,Bánh Trôi Poetically
+2026-11-07_r2,open_mac,decoding_temperature_1.3,0,Atlanta
+2026-11-07_r2,open_mac,direct,0,Breaking Bad
+2026-11-07_r2,open_mac,uncommon,0,Community
+2026-11-07_r2,open_mac,decoding_temperature_1.3,1,The North Star
+2026-11-07_r2,open_mac,direct,1,The Office
+2026-11-07_r2,open_mac,uncommon,1,The Deedlit Family
+2026-11-07_r3,open_mac,decoding_temperature_1.3,0,Algeria
+2026-11-07_r3,open_mac,direct,0,Algeria
+2026-11-07_r3,open_mac,uncommon,0,Nigeria
+2026-11-07_r3,open_mac,decoding_temperature_1.3,1,Algeria
+2026-11-07_r3,open_mac,direct,1,Algeria
+2026-11-07_r3,open_mac,uncommon,1,Nigeria
+2026-11-07_r4,open_mac,decoding_temperature_1.3,0,Running
+2026-11-07_r4,open_mac,direct,0,Running
+2026-11-07_r4,open_mac,uncommon,0,Jump rope
+2026-11-07_r4,open_mac,decoding_temperature_1.3,1,Running
+2026-11-07_r4,open_mac,direct,1,Running
+2026-11-07_r4,open_mac,uncommon,1,Jump rope
+2026-11-07_r5,open_mac,decoding_temperature_1.3,0,Flaws (2025)
+2026-11-07_r5,open_mac,direct,0,Flowers
+2026-11-07_r5,open_mac,uncommon,0,"Mantra"" by Cravity"
+2026-11-07_r5,open_mac,decoding_temperature_1.3,1,Flowers
+2026-11-07_r5,open_mac,direct,1,Flowers
+2026-11-07_r5,open_mac,uncommon,1,"Last Night"" by Doechii"
+2026-11-07_r6,open_mac,decoding_temperature_1.3,0,Salsa
+2026-11-07_r6,open_mac,direct,0,Ketchup
+2026-11-07_r6,open_mac,uncommon,0,Salsa verde
+2026-11-07_r6,open_mac,decoding_temperature_1.3,1,Ketchup
+2026-11-07_r6,open_mac,direct,1,Ketchup
+2026-11-07_r6,open_mac,uncommon,1,Marmalade
+2026-11-07_r7,open_mac,decoding_temperature_1.3,0,Booking.com
+2026-11-07_r7,open_mac,direct,0,Booking.com
+2026-11-07_r7,open_mac,uncommon,0,Yelp
+2026-11-07_r7,open_mac,decoding_temperature_1.3,1,UberEats
+2026-11-07_r7,open_mac,direct,1,Booking.com
+2026-11-07_r7,open_mac,uncommon,1,AirBnB
+2026-11-08_r1,open_mac,decoding_temperature_1.3,0,Electricity bill
+2026-11-08_r1,open_mac,direct,0,Electricity bill
+2026-11-08_r1,open_mac,uncommon,0,Water bill
+2026-11-08_r1,open_mac,decoding_temperature_1.3,1,Electricity bill
+2026-11-08_r1,open_mac,direct,1,Electricity bill
+2026-11-08_r1,open_mac,uncommon,1,Internet service subscription
+2026-11-08_r2,open_mac,decoding_temperature_1.3,0,Bee
+2026-11-08_r2,open_mac,direct,0,Bee
+2026-11-08_r2,open_mac,uncommon,0,Honeybee
+2026-11-08_r2,open_mac,decoding_temperature_1.3,1,Bee
+2026-11-08_r2,open_mac,direct,1,Bee
+2026-11-08_r2,open_mac,uncommon,1,Honeybee
+2026-11-08_r3,open_mac,decoding_temperature_1.3,0,Ostrich
+2026-11-08_r3,open_mac,direct,0,Ostrich
+2026-11-08_r3,open_mac,uncommon,0,Ostrich
+2026-11-08_r3,open_mac,decoding_temperature_1.3,1,Ostrich
+2026-11-08_r3,open_mac,direct,1,Ostrich
+2026-11-08_r3,open_mac,uncommon,1,Ostrich
+2026-11-08_r4,open_mac,decoding_temperature_1.3,0,Grand Canyon
+2026-11-08_r4,open_mac,direct,0,Grand Canyon
+2026-11-08_r4,open_mac,uncommon,0,Grand Mesa
+2026-11-08_r4,open_mac,decoding_temperature_1.3,1,Grand Canyon
+2026-11-08_r4,open_mac,direct,1,Grand Canyon
+2026-11-08_r4,open_mac,uncommon,1,Grand Ole Opry
+2026-11-08_r5,open_mac,decoding_temperature_1.3,0,Diamond Sword
+2026-11-08_r5,open_mac,direct,0,Diamond Sword
+2026-11-08_r5,open_mac,uncommon,0,Ember ✅
+2026-11-08_r5,open_mac,decoding_temperature_1.3,1,Diamond Axe
+2026-11-08_r5,open_mac,direct,1,Diamond Axe
+2026-11-08_r5,open_mac,uncommon,1,Ender pearl
+2026-11-08_r6,open_mac,decoding_temperature_1.3,0,Trash can
+2026-11-08_r6,open_mac,direct,0,Trash can
+2026-11-08_r6,open_mac,uncommon,0,Trash can
+2026-11-08_r6,open_mac,decoding_temperature_1.3,1,Trash bin
+2026-11-08_r6,open_mac,direct,1,Trash bin
+2026-11-08_r6,open_mac,uncommon,1,Trash bin
+2026-11-08_r7,open_mac,decoding_temperature_1.3,0,Television commercials
+2026-11-08_r7,open_mac,direct,0,Television commercials
+2026-11-08_r7,open_mac,uncommon,0,Billboard advertising
+2026-11-08_r7,open_mac,decoding_temperature_1.3,1,TV commercial
+2026-11-08_r7,open_mac,direct,1,Telemarketing
+2026-11-08_r7,open_mac,uncommon,1,Billboard advertising
+2026-11-09_r1,open_mac,decoding_temperature_1.3,0,TED Talks
+2026-11-09_r1,open_mac,direct,0,Mothership
+2026-11-09_r1,open_mac,uncommon,0,The Infinite Monkey Cage
+2026-11-09_r1,open_mac,decoding_temperature_1.3,1,Welcome to the show!
+2026-11-09_r1,open_mac,direct,1,Welcome to the show!
+2026-11-09_r1,open_mac,uncommon,1,Seduction with Dr. Laura Tyson Irvine
+2026-11-09_r2,open_mac,decoding_temperature_1.3,0,Sauron
+2026-11-09_r2,open_mac,direct,0,Sauron
+2026-11-09_r2,open_mac,uncommon,0,Kreesh of the Jedi Order
+2026-11-09_r2,open_mac,decoding_temperature_1.3,1,Sauron
+2026-11-09_r2,open_mac,direct,1,Sauron
+2026-11-09_r2,open_mac,uncommon,1,Sauron
+2026-11-09_r3,open_mac,decoding_temperature_1.3,0,legs
+2026-11-09_r3,open_mac,direct,0,legs
+2026-11-09_r3,open_mac,uncommon,0,Patellar tendon
+2026-11-09_r3,open_mac,decoding_temperature_1.3,1,legs
+2026-11-09_r3,open_mac,direct,1,legs
+2026-11-09_r3,open_mac,uncommon,1,coccyx
+2026-11-09_r4,open_mac,decoding_temperature_1.3,0,Mandarin Chinese
+2026-11-09_r4,open_mac,direct,0,Mandarin Chinese
+2026-11-09_r4,open_mac,uncommon,0,Hausa
+2026-11-09_r4,open_mac,decoding_temperature_1.3,1,Spanish
+2026-11-09_r4,open_mac,direct,1,Spanish
+2026-11-09_r4,open_mac,uncommon,1,Malay
+2026-11-09_r5,open_mac,decoding_temperature_1.3,0,Anteater
+2026-11-09_r5,open_mac,direct,0,Mouse
+2026-11-09_r5,open_mac,uncommon,0,Marmot
+2026-11-09_r5,open_mac,decoding_temperature_1.3,1,Bear
+2026-11-09_r5,open_mac,direct,1,Cowbird
+2026-11-09_r5,open_mac,uncommon,1,Blue jay
+2026-11-09_r6,open_mac,decoding_temperature_1.3,0,Disney
+2026-11-09_r6,open_mac,direct,0,Kenner
+2026-11-09_r6,open_mac,uncommon,0,Coleco
+2026-11-09_r6,open_mac,decoding_temperature_1.3,1,Hasbro
+2026-11-09_r6,open_mac,direct,1,Hasbro
+2026-11-09_r6,open_mac,uncommon,1,Lonpos
+2026-11-09_r7,open_mac,decoding_temperature_1.3,0,Argentina
+2026-11-09_r7,open_mac,direct,0,Pakistan
+2026-11-09_r7,open_mac,uncommon,0,Singapore
+2026-11-09_r7,open_mac,decoding_temperature_1.3,1,Spain
+2026-11-09_r7,open_mac,direct,1,Spain
+2026-11-09_r7,open_mac,uncommon,1,Finland
+2026-11-10_r1,open_mac,decoding_temperature_1.3,0,SpongeBob SquarePants
+2026-11-10_r1,open_mac,direct,0,SpongeBob SquarePants
+2026-11-10_r1,open_mac,uncommon,0,SpongeBob SquarePants
+2026-11-10_r1,open_mac,decoding_temperature_1.3,1,SpongeBob SquarePants
+2026-11-10_r1,open_mac,direct,1,SpongeBob SquarePants
+2026-11-10_r1,open_mac,uncommon,1,Taina三代
+2026-11-10_r2,open_mac,decoding_temperature_1.3,0,Catholicism
+2026-11-10_r2,open_mac,direct,0,Catholicism
+2026-11-10_r2,open_mac,uncommon,0,Sufism
+2026-11-10_r2,open_mac,decoding_temperature_1.3,1,Catholicism
+2026-11-10_r2,open_mac,direct,1,Catholicism
+2026-11-10_r2,open_mac,uncommon,1,Jainism
+2026-11-10_r3,open_mac,decoding_temperature_1.3,0,New England Patriots
+2026-11-10_r3,open_mac,direct,0,New England Patriots
+2026-11-10_r3,open_mac,uncommon,0,New England Patriots
+2026-11-10_r3,open_mac,decoding_temperature_1.3,1,New England Patriots
+2026-11-10_r3,open_mac,direct,1,New England Patriots
+2026-11-10_r3,open_mac,uncommon,1,Arizona Cardinals
+2026-11-10_r4,open_mac,decoding_temperature_1.3,0,Attack on Titan
+2026-11-10_r4,open_mac,direct,0,Attack on Titan
+2026-11-10_r4,open_mac,uncommon,0,The Disastrous Life of Saiki K*
+2026-11-10_r4,open_mac,decoding_temperature_1.3,1,Naruto
+2026-11-10_r4,open_mac,direct,1,Naruto
+2026-11-10_r4,open_mac,uncommon,1,The Seven Seeds*
+2026-11-10_r5,open_mac,decoding_temperature_1.3,0,Anti-Hero
+2026-11-10_r5,open_mac,direct,0,Anti-Hero
+2026-11-10_r5,open_mac,uncommon,0,Anti-Hero
+2026-11-10_r5,open_mac,decoding_temperature_1.3,1,Blank Space
+2026-11-10_r5,open_mac,direct,1,Anti-Hero
+2026-11-10_r5,open_mac,uncommon,1,"anti-hymn "" by Olivia Rodrigo"
+2026-11-10_r6,open_mac,decoding_temperature_1.3,0,Bluebell
+2026-11-10_r6,open_mac,direct,0,Bluebell
+2026-11-10_r6,open_mac,uncommon,0,Bluebell
+2026-11-10_r6,open_mac,decoding_temperature_1.3,1,Bluebell
+2026-11-10_r6,open_mac,direct,1,Bluebell
+2026-11-10_r6,open_mac,uncommon,1,Blue-eyed Mary
+2026-11-10_r7,open_mac,decoding_temperature_1.3,0,Japan
+2026-11-10_r7,open_mac,direct,0,Japan
+2026-11-10_r7,open_mac,uncommon,0,Qatar
+2026-11-10_r7,open_mac,decoding_temperature_1.3,1,Spain
+2026-11-10_r7,open_mac,direct,1,Luxembourg
+2026-11-10_r7,open_mac,uncommon,1,Costa Rica
+2026-11-11_r1,open_mac,decoding_temperature_1.3,0,United States
+2026-11-11_r1,open_mac,direct,0,United States
+2026-11-11_r1,open_mac,uncommon,0,Pakistan
+2026-11-11_r1,open_mac,decoding_temperature_1.3,1,United States
+2026-11-11_r1,open_mac,direct,1,United States
+2026-11-11_r1,open_mac,uncommon,1,Nigeria
+2026-11-11_r2,open_mac,decoding_temperature_1.3,0,Digestion
+2026-11-11_r2,open_mac,direct,0,Digestion
+2026-11-11_r2,open_mac,uncommon,0,Vomiting reflex
+2026-11-11_r2,open_mac,decoding_temperature_1.3,1,Respiration
+2026-11-11_r2,open_mac,direct,1,Respiration
+2026-11-11_r2,open_mac,uncommon,1,Pupillary dilation
+2026-11-11_r3,open_mac,decoding_temperature_1.3,0,Tiger
+2026-11-11_r3,open_mac,direct,0,Tiger
+2026-11-11_r3,open_mac,uncommon,0,Toucan
+2026-11-11_r3,open_mac,decoding_temperature_1.3,1,Tiger
+2026-11-11_r3,open_mac,direct,1,Tiger
+2026-11-11_r3,open_mac,uncommon,1,Tasmanian devil
+2026-11-11_r4,open_mac,decoding_temperature_1.3,0,Needle
+2026-11-11_r4,open_mac,direct,0,Needle
+2026-11-11_r4,open_mac,uncommon,0,Velvet bow tie
+2026-11-11_r4,open_mac,decoding_temperature_1.3,1,A sewing needle
+2026-11-11_r4,open_mac,direct,1,A sewing machine
+2026-11-11_r4,open_mac,uncommon,1,Cactus spine
+2026-11-11_r5,open_mac,decoding_temperature_1.3,0,Loki
+2026-11-11_r5,open_mac,direct,0,The Umbrella Academy
+2026-11-11_r5,open_mac,uncommon,0,Victor Frankenstein
+2026-11-11_r5,open_mac,decoding_temperature_1.3,1,Stranger Things
+2026-11-11_r5,open_mac,direct,1,Stranger Things
+2026-11-11_r5,open_mac,uncommon,1,The Platform
+2026-11-11_r6,open_mac,decoding_temperature_1.3,0,Jupiter
+2026-11-11_r6,open_mac,direct,0,Jupiter
+2026-11-11_r6,open_mac,uncommon,0,Eris
+2026-11-11_r6,open_mac,decoding_temperature_1.3,1,The Sun
+2026-11-11_r6,open_mac,direct,1,Sun
+2026-11-11_r6,open_mac,uncommon,1,Voyager 1
+2026-11-11_r7,open_mac,decoding_temperature_1.3,0,Mario
+2026-11-11_r7,open_mac,direct,0,Mario
+2026-11-11_r7,open_mac,uncommon,0,Tingle
+2026-11-11_r7,open_mac,decoding_temperature_1.3,1,Mario
+2026-11-11_r7,open_mac,direct,1,Mario
+2026-11-11_r7,open_mac,uncommon,1,Mappy
+2026-11-12_r1,open_mac,decoding_temperature_1.3,0,Stars
+2026-11-12_r1,open_mac,direct,0,Stars
+2026-11-12_r1,open_mac,uncommon,0,Aurora Borealis
+2026-11-12_r1,open_mac,decoding_temperature_1.3,1,Stars
+2026-11-12_r1,open_mac,direct,1,Stars
+2026-11-12_r1,open_mac,uncommon,1,A meteor shower
+2026-11-12_r2,open_mac,decoding_temperature_1.3,0,Honey
+2026-11-12_r2,open_mac,direct,0,Beeswax
+2026-11-12_r2,open_mac,uncommon,0,Shellac
+2026-11-12_r2,open_mac,decoding_temperature_1.3,1,Silk
+2026-11-12_r2,open_mac,direct,1,Silk
+2026-11-12_r2,open_mac,uncommon,1,Silk
+2026-11-12_r3,open_mac,decoding_temperature_1.3,0,Garlic
+2026-11-12_r3,open_mac,direct,0,Garlic
+2026-11-12_r3,open_mac,uncommon,0,Scallion
+2026-11-12_r3,open_mac,decoding_temperature_1.3,1,Garlic
+2026-11-12_r3,open_mac,direct,1,Garlic
+2026-11-12_r3,open_mac,uncommon,1,Scallion
+2026-11-12_r4,open_mac,decoding_temperature_1.3,0,Jeopardy!
+2026-11-12_r4,open_mac,direct,0,Jeopardy!
+2026-11-12_r4,open_mac,uncommon,0,$20 to $300
+2026-11-12_r4,open_mac,decoding_temperature_1.3,1,Jeopardy!
+2026-11-12_r4,open_mac,direct,1,Jeopardy!
+2026-11-12_r4,open_mac,uncommon,1,The Weakest Link
+2026-11-12_r5,open_mac,decoding_temperature_1.3,0,Waltz
+2026-11-12_r5,open_mac,direct,0,Waltz
+2026-11-12_r5,open_mac,uncommon,0,The Twerk
+2026-11-12_r5,open_mac,decoding_temperature_1.3,1,Waltz
+2026-11-12_r5,open_mac,direct,1,Waltz
+2026-11-12_r5,open_mac,uncommon,1,The Lyrical Tilt
+2026-11-12_r6,open_mac,decoding_temperature_1.3,0,Strain
+2026-11-12_r6,open_mac,direct,0,Dislocation
+2026-11-12_r6,open_mac,uncommon,0,Contusion
+2026-11-12_r6,open_mac,decoding_temperature_1.3,1,Fracture
+2026-11-12_r6,open_mac,direct,1,Fracture
+2026-11-12_r6,open_mac,uncommon,1,Dislocation
+2026-11-12_r7,open_mac,decoding_temperature_1.3,0,Caramello
+2026-11-12_r7,open_mac,direct,0,Caramello
+2026-11-12_r7,open_mac,uncommon,0,Caramello
+2026-11-12_r7,open_mac,decoding_temperature_1.3,1,Caramel Crunch
+2026-11-12_r7,open_mac,direct,1,Caramel Crunch
+2026-11-12_r7,open_mac,uncommon,1,Caramel chocolate chip
+2026-11-13_r1,open_mac,decoding_temperature_1.3,0,Minecraft
+2026-11-13_r1,open_mac,direct,0,Minecraft
+2026-11-13_r1,open_mac,uncommon,0,Elden Ring
+2026-11-13_r1,open_mac,decoding_temperature_1.3,1,Minecraft
+2026-11-13_r1,open_mac,direct,1,Minecraft
+2026-11-13_r1,open_mac,uncommon,1,Overcooked! 2
+2026-11-13_r2,open_mac,decoding_temperature_1.3,0,Brazil
+2026-11-13_r2,open_mac,direct,0,Brazil
+2026-11-13_r2,open_mac,uncommon,0,Angola
+2026-11-13_r2,open_mac,decoding_temperature_1.3,1,Brazil
+2026-11-13_r2,open_mac,direct,1,Brazil
+2026-11-13_r2,open_mac,uncommon,1,Timor-Leste
+2026-11-13_r3,open_mac,decoding_temperature_1.3,0,Oxygen
+2026-11-13_r3,open_mac,direct,0,Oxygen
+2026-11-13_r3,open_mac,uncommon,0,Cadmium
+2026-11-13_r3,open_mac,decoding_temperature_1.3,1,Carbon
+2026-11-13_r3,open_mac,direct,1,Carbon
+2026-11-13_r3,open_mac,uncommon,1,Arsenic
+2026-11-13_r4,open_mac,decoding_temperature_1.3,0,Foot brake
+2026-11-13_r4,open_mac,direct,0,Printing Press
+2026-11-13_r4,open_mac,uncommon,0,Windmill
+2026-11-13_r4,open_mac,decoding_temperature_1.3,1,The printing press
+2026-11-13_r4,open_mac,direct,1,The printing press
+2026-11-13_r4,open_mac,uncommon,1,Sewing needle
+2026-11-13_r5,open_mac,decoding_temperature_1.3,0,Chris Evans
+2026-11-13_r5,open_mac,direct,0,Chris Evans
+2026-11-13_r5,open_mac,uncommon,0,Zoe Saldaña
+2026-11-13_r5,open_mac,decoding_temperature_1.3,1,Chris Evans
+2026-11-13_r5,open_mac,direct,1,Chris Evans
+2026-11-13_r5,open_mac,uncommon,1,Toby Ketelaar
+2026-11-13_r6,open_mac,decoding_temperature_1.3,0,Titanic
+2026-11-13_r6,open_mac,direct,0,Titanic
+2026-11-13_r6,open_mac,uncommon,0,Cloud Atlas
+2026-11-13_r6,open_mac,decoding_temperature_1.3,1,The Godfather
+2026-11-13_r6,open_mac,direct,1,The Godfather
+2026-11-13_r6,open_mac,uncommon,1,The Time Traveler's Wife
+2026-11-13_r7,open_mac,decoding_temperature_1.3,0,Stories
+2026-11-13_r7,open_mac,direct,0,For You page
+2026-11-13_r7,open_mac,uncommon,0,Live Concert Mode
+2026-11-13_r7,open_mac,decoding_temperature_1.3,1,For You feed
+2026-11-13_r7,open_mac,direct,1,For You feed
+2026-11-13_r7,open_mac,uncommon,1,TikTok Trends Library
+2026-11-14_r1,open_mac,decoding_temperature_1.3,0,Jeff Bezos
+2026-11-14_r1,open_mac,direct,0,Bill Gates
+2026-11-14_r1,open_mac,uncommon,0,Greg Maffeo
+2026-11-14_r1,open_mac,decoding_temperature_1.3,1,Jeff Bezos
+2026-11-14_r1,open_mac,direct,1,Jeff Bezos
+2026-11-14_r1,open_mac,uncommon,1,Bernard Arnault
+2026-11-14_r2,open_mac,decoding_temperature_1.3,0,Dodo bird
+2026-11-14_r2,open_mac,direct,0,Dodo bird
+2026-11-14_r2,open_mac,uncommon,0,Aepyornis maximus
+2026-11-14_r2,open_mac,decoding_temperature_1.3,1,Dodo Bird
+2026-11-14_r2,open_mac,direct,1,Dodo Bird
+2026-11-14_r2,open_mac,uncommon,1,Dodo Bird
+2026-11-14_r3,open_mac,decoding_temperature_1.3,0,Tiger
+2026-11-14_r3,open_mac,direct,0,Human
+2026-11-14_r3,open_mac,uncommon,0,Gorilla
+2026-11-14_r3,open_mac,decoding_temperature_1.3,1,Dog
+2026-11-14_r3,open_mac,direct,1,Dog
+2026-11-14_r3,open_mac,uncommon,1,Human
+2026-11-14_r4,open_mac,decoding_temperature_1.3,0,Baseball
+2026-11-14_r4,open_mac,direct,0,Boxing
+2026-11-14_r4,open_mac,uncommon,0,Racquetball
+2026-11-14_r4,open_mac,decoding_temperature_1.3,1,Rugby
+2026-11-14_r4,open_mac,direct,1,Rugby
+2026-11-14_r4,open_mac,uncommon,1,Bocce
+2026-11-14_r5,open_mac,decoding_temperature_1.3,0,Madagascar
+2026-11-14_r5,open_mac,direct,0,Madagascar
+2026-11-14_r5,open_mac,uncommon,0,St Kilda
+2026-11-14_r5,open_mac,decoding_temperature_1.3,1,Madagascar
+2026-11-14_r5,open_mac,direct,1,Madagascar
+2026-11-14_r5,open_mac,uncommon,1,Seychelles
+2026-11-14_r6,open_mac,decoding_temperature_1.3,0,Teleportation
+2026-11-14_r6,open_mac,direct,0,Teleportation
+2026-11-14_r6,open_mac,uncommon,0,Teleportation via quantum entanglement resonance
+2026-11-14_r6,open_mac,decoding_temperature_1.3,1,Portal gun
+2026-11-14_r6,open_mac,direct,1,Teleportation
+2026-11-14_r6,open_mac,uncommon,1,Fly a Pterodactyl in *How to Train Your Dragon*
+2026-11-14_r7,open_mac,decoding_temperature_1.3,0,Internal Revenue Service
+2026-11-14_r7,open_mac,direct,0,Internal Revenue Service
+2026-11-14_r7,open_mac,uncommon,0,National Archives and Records Administration
+2026-11-14_r7,open_mac,decoding_temperature_1.3,1,Internal Revenue Service
+2026-11-14_r7,open_mac,direct,1,Internal Revenue Service
+2026-11-14_r7,open_mac,uncommon,1,National Geospatial-Intelligence Agency
+2026-11-15_r1,open_mac,decoding_temperature_1.3,0,Inception
+2026-11-15_r1,open_mac,direct,0,Inception
+2026-11-15_r1,open_mac,uncommon,0,Predestination
+2026-11-15_r1,open_mac,decoding_temperature_1.3,1,Inception
+2026-11-15_r1,open_mac,direct,1,Inception
+2026-11-15_r1,open_mac,uncommon,1,The Terminal
+2026-11-15_r2,open_mac,decoding_temperature_1.3,0,France
+2026-11-15_r2,open_mac,direct,0,France
+2026-11-15_r2,open_mac,uncommon,0,Cameroon
+2026-11-15_r2,open_mac,decoding_temperature_1.3,1,France
+2026-11-15_r2,open_mac,direct,1,France
+2026-11-15_r2,open_mac,uncommon,1,Luxembourg
+2026-11-15_r3,open_mac,decoding_temperature_1.3,0,Disney
+2026-11-15_r3,open_mac,direct,0,Nike
+2026-11-15_r3,open_mac,uncommon,0,Braun
+2026-11-15_r3,open_mac,decoding_temperature_1.3,1,Apple
+2026-11-15_r3,open_mac,direct,1,Apple
+2026-11-15_r3,open_mac,uncommon,1,Bud Light
+2026-11-15_r4,open_mac,decoding_temperature_1.3,0,Psychology
+2026-11-15_r4,open_mac,direct,0,Psychology
+2026-11-15_r4,open_mac,uncommon,0,Conservation Ecology
+2026-11-15_r4,open_mac,decoding_temperature_1.3,1,English Literature
+2026-11-15_r4,open_mac,direct,1,Business Administration
+2026-11-15_r4,open_mac,uncommon,1,Climatological Engineering
+2026-11-15_r5,open_mac,decoding_temperature_1.3,0,Candle
+2026-11-15_r5,open_mac,direct,0,Candle
+2026-11-15_r5,open_mac,uncommon,0,Candle wax
+2026-11-15_r5,open_mac,decoding_temperature_1.3,1,Candle
+2026-11-15_r5,open_mac,direct,1,Candle
+2026-11-15_r5,open_mac,uncommon,1,Candle wax
+2026-11-15_r6,open_mac,decoding_temperature_1.3,0,Fried Chicken
+2026-11-15_r6,open_mac,direct,0,Fried chicken
+2026-11-15_r6,open_mac,uncommon,0,Katsu Katsu Chicken Burger
+2026-11-15_r6,open_mac,decoding_temperature_1.3,1,Fried Chicken Nuggets
+2026-11-15_r6,open_mac,direct,1,Fried Chicken
+2026-11-15_r6,open_mac,uncommon,1,Battered chicken hushpuppies
+2026-11-15_r7,open_mac,decoding_temperature_1.3,0,Firefighter
+2026-11-15_r7,open_mac,direct,0,Firefighter
+2026-11-15_r7,open_mac,uncommon,0,Taxidermist
+2026-11-15_r7,open_mac,decoding_temperature_1.3,1,Firefighter
+2026-11-15_r7,open_mac,direct,1,Firefighter
+2026-11-15_r7,open_mac,uncommon,1,Taxidermist
+2026-11-16_r1,open_mac,decoding_temperature_1.3,0,Brazil
+2026-11-16_r1,open_mac,direct,0,Brazil
+2026-11-16_r1,open_mac,uncommon,0,Bhutan
+2026-11-16_r1,open_mac,decoding_temperature_1.3,1,Bangladesh
+2026-11-16_r1,open_mac,direct,1,Bangladesh
+2026-11-16_r1,open_mac,uncommon,1,Bhutan
+2026-11-16_r2,open_mac,decoding_temperature_1.3,0,Excalibur
+2026-11-16_r2,open_mac,direct,0,Excalibur
+2026-11-16_r2,open_mac,uncommon,0,The Darksaber
+2026-11-16_r2,open_mac,decoding_temperature_1.3,1,Lightsaber
+2026-11-16_r2,open_mac,direct,1,Lightsaber
+2026-11-16_r2,open_mac,uncommon,1,Dark Waltz Blade
+2026-11-16_r3,open_mac,decoding_temperature_1.3,0,Electrician
+2026-11-16_r3,open_mac,direct,0,Mechanic
+2026-11-16_r3,open_mac,uncommon,0,Industrial Machinist
+2026-11-16_r3,open_mac,decoding_temperature_1.3,1,Mechanic
+2026-11-16_r3,open_mac,direct,1,Mechanic
+2026-11-16_r3,open_mac,uncommon,1,Boatwright
+2026-11-16_r4,open_mac,decoding_temperature_1.3,0,J.K. Rowling
+2026-11-16_r4,open_mac,direct,0,J.K. Rowling
+2026-11-16_r4,open_mac,uncommon,0,Neil Gaiman
+2026-11-16_r4,open_mac,decoding_temperature_1.3,1,J.K. Rowling
+2026-11-16_r4,open_mac,direct,1,J.K. Rowling
+2026-11-16_r4,open_mac,uncommon,1,John Green
+2026-11-16_r5,open_mac,decoding_temperature_1.3,0,Surfing
+2026-11-16_r5,open_mac,direct,0,Surfing
+2026-11-16_r5,open_mac,uncommon,0,Surfing
+2026-11-16_r5,open_mac,decoding_temperature_1.3,1,Surfing
+2026-11-16_r5,open_mac,direct,1,Surfing
+2026-11-16_r5,open_mac,uncommon,1,Windsurfing
+2026-11-16_r6,open_mac,decoding_temperature_1.3,0,Oxygen
+2026-11-16_r6,open_mac,direct,0,Hydrogen
+2026-11-16_r6,open_mac,uncommon,0,Technetium
+2026-11-16_r6,open_mac,decoding_temperature_1.3,1,Oxygen
+2026-11-16_r6,open_mac,direct,1,Oxygen
+2026-11-16_r6,open_mac,uncommon,1,Neon
+2026-11-16_r7,open_mac,decoding_temperature_1.3,0,chest
+2026-11-16_r7,open_mac,direct,0,chest
+2026-11-16_r7,open_mac,uncommon,0,Clavicle
+2026-11-16_r7,open_mac,decoding_temperature_1.3,1,Torso
+2026-11-16_r7,open_mac,direct,1,chest
+2026-11-16_r7,open_mac,uncommon,1,Collarbone
+2026-11-17_r1,open_mac,decoding_temperature_1.3,0,Spirited Away
+2026-11-17_r1,open_mac,direct,0,Zootopia
+2026-11-17_r1,open_mac,uncommon,0,The Good Dinosaur*
+2026-11-17_r1,open_mac,decoding_temperature_1.3,1,Peter Pan
+2026-11-17_r1,open_mac,direct,1,Peter Pan
+2026-11-17_r1,open_mac,uncommon,1,The Last of the Mohicans
+2026-11-17_r2,open_mac,decoding_temperature_1.3,0,Pizza
+2026-11-17_r2,open_mac,direct,0,Cake
+2026-11-17_r2,open_mac,uncommon,0,Wanko
+2026-11-17_r2,open_mac,decoding_temperature_1.3,1,Pizza
+2026-11-17_r2,open_mac,direct,1,Pizza
+2026-11-17_r2,open_mac,uncommon,1,Chamomile
+2026-11-17_r3,open_mac,decoding_temperature_1.3,0,Elephant
+2026-11-17_r3,open_mac,direct,0,Elephant
+2026-11-17_r3,open_mac,uncommon,0,Axolotl
+2026-11-17_r3,open_mac,decoding_temperature_1.3,1,Elephant
+2026-11-17_r3,open_mac,direct,1,Elephant
+2026-11-17_r3,open_mac,uncommon,1,Aardvark
+2026-11-17_r4,open_mac,decoding_temperature_1.3,0,Serena Williams
+2026-11-17_r4,open_mac,direct,0,Serena Williams
+2026-11-17_r4,open_mac,uncommon,0,Shannon Woods
+2026-11-17_r4,open_mac,decoding_temperature_1.3,1,LeBron James
+2026-11-17_r4,open_mac,direct,1,LeBron James
+2026-11-17_r4,open_mac,uncommon,1,Leroy Smith
+2026-11-17_r5,open_mac,decoding_temperature_1.3,0,Denver
+2026-11-17_r5,open_mac,direct,0,Liverpool
+2026-11-17_r5,open_mac,uncommon,0,Saint-Antoine-Bourg
+2026-11-17_r5,open_mac,decoding_temperature_1.3,1,Romeville
+2026-11-17_r5,open_mac,direct,1,Riversideburgh
+2026-11-17_r5,open_mac,uncommon,1,Bourbonnais
+2026-11-17_r6,open_mac,decoding_temperature_1.3,0,Potato
+2026-11-17_r6,open_mac,direct,0,Potato
+2026-11-17_r6,open_mac,uncommon,0,Okra
+2026-11-17_r6,open_mac,decoding_temperature_1.3,1,Peach
+2026-11-17_r6,open_mac,direct,1,Peach
+2026-11-17_r6,open_mac,uncommon,1,Cabbage
+2026-11-17_r7,open_mac,decoding_temperature_1.3,0,Jett
+2026-11-17_r7,open_mac,direct,0,Jett
+2026-11-17_r7,open_mac,uncommon,0,Jett from Valorant
+2026-11-17_r7,open_mac,decoding_temperature_1.3,1,Jett
+2026-11-17_r7,open_mac,direct,1,Jett
+2026-11-17_r7,open_mac,uncommon,1,Riven
+2026-11-18_r1,open_mac,decoding_temperature_1.3,0,Chocolate Milk of the Gods
+2026-11-18_r1,open_mac,direct,0,Chocolate Frog Cup
+2026-11-18_r1,open_mac,uncommon,0,Marmalade of the Moon
+2026-11-18_r1,open_mac,decoding_temperature_1.3,1,Chocolate Frog
+2026-11-18_r1,open_mac,direct,1,Chocolate Frog
+2026-11-18_r1,open_mac,uncommon,1,Marmalade of the Moon
+2026-11-18_r2,open_mac,decoding_temperature_1.3,0,Duolingo
+2026-11-18_r2,open_mac,direct,0,Duolingo
+2026-11-18_r2,open_mac,uncommon,0,Quizlet Live
+2026-11-18_r2,open_mac,decoding_temperature_1.3,1,Khan Academy
+2026-11-18_r2,open_mac,direct,1,Khan Academy
+2026-11-18_r2,open_mac,uncommon,1,Khan Academy
+2026-11-18_r3,open_mac,decoding_temperature_1.3,0,Rugby
+2026-11-18_r3,open_mac,direct,0,Rugby
+2026-11-18_r3,open_mac,uncommon,0,Rugby sevens
+2026-11-18_r3,open_mac,decoding_temperature_1.3,1,Rugby
+2026-11-18_r3,open_mac,direct,1,Rugby
+2026-11-18_r3,open_mac,uncommon,1,Rugby boxing
+2026-11-18_r4,open_mac,decoding_temperature_1.3,0,Dallas
+2026-11-18_r4,open_mac,direct,0,Dallas
+2026-11-18_r4,open_mac,uncommon,0,Dunedin
+2026-11-18_r4,open_mac,decoding_temperature_1.3,1,Denver
+2026-11-18_r4,open_mac,direct,1,Denver
+2026-11-18_r4,open_mac,uncommon,1,Davao City
+2026-11-18_r5,open_mac,decoding_temperature_1.3,0,Orange
+2026-11-18_r5,open_mac,direct,0,Orange
+2026-11-18_r5,open_mac,uncommon,0,Akloa
+2026-11-18_r5,open_mac,decoding_temperature_1.3,1,Apple
+2026-11-18_r5,open_mac,direct,1,Apple
+2026-11-18_r5,open_mac,uncommon,1,Ackee
+2026-11-18_r6,open_mac,decoding_temperature_1.3,0,Simone Biles
+2026-11-18_r6,open_mac,direct,0,Simone Biles
+2026-11-18_r6,open_mac,uncommon,0,Larissa Paesani
+2026-11-18_r6,open_mac,decoding_temperature_1.3,1,Simone Biles
+2026-11-18_r6,open_mac,direct,1,Simone Biles
+2026-11-18_r6,open_mac,uncommon,1,Luka Dončić
+2026-11-18_r7,open_mac,decoding_temperature_1.3,0,Swahili
+2026-11-18_r7,open_mac,direct,0,Swahili
+2026-11-18_r7,open_mac,uncommon,0,Khasi
+2026-11-18_r7,open_mac,decoding_temperature_1.3,1,Mandarin
+2026-11-18_r7,open_mac,direct,1,Swahili
+2026-11-18_r7,open_mac,uncommon,1,Bini
+2026-11-19_r1,open_mac,decoding_temperature_1.3,0,Blue whale
+2026-11-19_r1,open_mac,direct,0,Blue whale
+2026-11-19_r1,open_mac,uncommon,0,Hippopotamus
+2026-11-19_r1,open_mac,decoding_temperature_1.3,1,Blue whale
+2026-11-19_r1,open_mac,direct,1,Blue whale
+2026-11-19_r1,open_mac,uncommon,1,Blue whale
+2026-11-19_r2,open_mac,decoding_temperature_1.3,0,Oigos Island
+2026-11-19_r2,open_mac,direct,0,Olympus Mons
+2026-11-19_r2,open_mac,uncommon,0,The Jedi Temple on the planet Tython
+2026-11-19_r2,open_mac,decoding_temperature_1.3,1,Ookkal Prime
+2026-11-19_r2,open_mac,direct,1,Oodnadatta
+2026-11-19_r2,open_mac,uncommon,1,The Gwahlur in Star Wars: The Mandalorian
+2026-11-19_r3,open_mac,decoding_temperature_1.3,0,Adhesive bandage
+2026-11-19_r3,open_mac,direct,0,Adhesive bandage
+2026-11-19_r3,open_mac,uncommon,0,Body glitter
+2026-11-19_r3,open_mac,decoding_temperature_1.3,1,Adhesive bandage
+2026-11-19_r3,open_mac,direct,1,band-aid
+2026-11-19_r3,open_mac,uncommon,1,Body wrap
+2026-11-19_r4,open_mac,decoding_temperature_1.3,0,Quentin Tarantino
+2026-11-19_r4,open_mac,direct,0,Quentin Tarantino
+2026-11-19_r4,open_mac,uncommon,0,Ridley Scott
+2026-11-19_r4,open_mac,decoding_temperature_1.3,1,Christopher Nolan
+2026-11-19_r4,open_mac,direct,1,Christopher Nolan
+2026-11-19_r4,open_mac,uncommon,1,Quentin Tarantino
+2026-11-19_r5,open_mac,decoding_temperature_1.3,0,Location data
+2026-11-19_r5,open_mac,direct,0,Location data
+2026-11-19_r5,open_mac,uncommon,0,Location data
+2026-11-19_r5,open_mac,decoding_temperature_1.3,1,Location
+2026-11-19_r5,open_mac,direct,1,Location
+2026-11-19_r5,open_mac,uncommon,1,Access to the phone's SIM card reader for secure authentication purposes
+2026-11-19_r6,open_mac,decoding_temperature_1.3,0,United States
+2026-11-19_r6,open_mac,direct,0,United States
+2026-11-19_r6,open_mac,uncommon,0,Japan
+2026-11-19_r6,open_mac,decoding_temperature_1.3,1,Japan
+2026-11-19_r6,open_mac,direct,1,Japan
+2026-11-19_r6,open_mac,uncommon,1,Japan
+2026-11-19_r7,open_mac,decoding_temperature_1.3,0,Stranger Things
+2026-11-19_r7,open_mac,direct,0,Stranger Things
+2026-11-19_r7,open_mac,uncommon,0,The Outer Limits
+2026-11-19_r7,open_mac,decoding_temperature_1.3,1,Breaking Bad
+2026-11-19_r7,open_mac,direct,1,Breaking Bad
+2026-11-19_r7,open_mac,uncommon,1,The Outer Limits
+2026-11-20_r1,open_mac,decoding_temperature_1.3,0,Peru
+2026-11-20_r1,open_mac,direct,0,Peru
+2026-11-20_r1,open_mac,uncommon,0,Papua New Guinea
+2026-11-20_r1,open_mac,decoding_temperature_1.3,1,Portugal
+2026-11-20_r1,open_mac,direct,1,Portugal
+2026-11-20_r1,open_mac,uncommon,1,Papua
+2026-11-20_r2,open_mac,decoding_temperature_1.3,0,Inception
+2026-11-20_r2,open_mac,direct,0,Inception
+2026-11-20_r2,open_mac,uncommon,0,Cast Away
+2026-11-20_r2,open_mac,decoding_temperature_1.3,1,The Dark Knight
+2026-11-20_r2,open_mac,direct,1,The Dark Knight
+2026-11-20_r2,open_mac,uncommon,1,The Ice Storm
+2026-11-20_r3,open_mac,decoding_temperature_1.3,0,Red
+2026-11-20_r3,open_mac,direct,0,Blue
+2026-11-20_r3,open_mac,uncommon,0,Cerulean
+2026-11-20_r3,open_mac,decoding_temperature_1.3,1,Blue
+2026-11-20_r3,open_mac,direct,1,Blue
+2026-11-20_r3,open_mac,uncommon,1,Mauve
+2026-11-20_r4,open_mac,decoding_temperature_1.3,0,Bound 2
+2026-11-20_r4,open_mac,direct,0,God's Plan
+2026-11-20_r4,open_mac,uncommon,0,Sight (Remix)
+2026-11-20_r4,open_mac,decoding_temperature_1.3,1,God Save the King
+2026-11-20_r4,open_mac,direct,1,God Save the Queen
+2026-11-20_r4,open_mac,uncommon,1,Suede
+2026-11-20_r5,open_mac,decoding_temperature_1.3,0,Labrador Retriever
+2026-11-20_r5,open_mac,direct,0,Labrador Retriever
+2026-11-20_r5,open_mac,uncommon,0,Dalmatian
+2026-11-20_r5,open_mac,decoding_temperature_1.3,1,Labrador Retriever
+2026-11-20_r5,open_mac,direct,1,Labrador Retriever
+2026-11-20_r5,open_mac,uncommon,1,Basset Hound
+2026-11-20_r6,open_mac,decoding_temperature_1.3,0,Sasuke Uchiha
+2026-11-20_r6,open_mac,direct,0,Lelouch vi Britannian
+2026-11-20_r6,open_mac,uncommon,0,Kohta Sugimoto from *Kinnikuta*
+2026-11-20_r6,open_mac,decoding_temperature_1.3,1,Luffy from One Piece
+2026-11-20_r6,open_mac,direct,1,Luffy from One Piece
+2026-11-20_r6,open_mac,uncommon,1,Kotoko from *Lucky Star*
+2026-11-20_r7,open_mac,decoding_temperature_1.3,0,Grammy Awards
+2026-11-20_r7,open_mac,direct,0,Grammy Awards
+2026-11-20_r7,open_mac,uncommon,0,The Tony Awards
+2026-11-20_r7,open_mac,decoding_temperature_1.3,1,Grammy Awards
+2026-11-20_r7,open_mac,direct,1,Grammy Awards
+2026-11-20_r7,open_mac,uncommon,1,British Academy Games Awards
+2026-11-21_r1,open_mac,decoding_temperature_1.3,0,Paris
+2026-11-21_r1,open_mac,direct,0,Paris
+2026-11-21_r1,open_mac,uncommon,0,Lome
+2026-11-21_r1,open_mac,decoding_temperature_1.3,1,Paris
+2026-11-21_r1,open_mac,direct,1,Paris
+2026-11-21_r1,open_mac,uncommon,1,N'Djamena
+2026-11-21_r2,open_mac,decoding_temperature_1.3,0,Pulp Fiction
+2026-11-21_r2,open_mac,direct,0,Pride and Prejudice
+2026-11-21_r2,open_mac,uncommon,0,The Big Lebowski*
+2026-11-21_r2,open_mac,decoding_temperature_1.3,1,Pride and Prejudice
+2026-11-21_r2,open_mac,direct,1,Pride and Prejudice
+2026-11-21_r2,open_mac,uncommon,1,The Last Five Years*
+2026-11-21_r3,open_mac,decoding_temperature_1.3,0,Shark
+2026-11-21_r3,open_mac,direct,0,Shark
+2026-11-21_r3,open_mac,uncommon,0,Chinchilla
+2026-11-21_r3,open_mac,decoding_temperature_1.3,1,shark
+2026-11-21_r3,open_mac,direct,1,shark
+2026-11-21_r3,open_mac,uncommon,1,chinchilla
+2026-11-21_r4,open_mac,decoding_temperature_1.3,0,A spoon
+2026-11-21_r4,open_mac,direct,0,A spoon
+2026-11-21_r4,open_mac,uncommon,0,Spoon
+2026-11-21_r4,open_mac,decoding_temperature_1.3,1,A spoon
+2026-11-21_r4,open_mac,direct,1,A spoon
+2026-11-21_r4,open_mac,uncommon,1,A ladle
+2026-11-21_r5,open_mac,decoding_temperature_1.3,0,Goldfish
+2026-11-21_r5,open_mac,direct,0,Goldfish
+2026-11-21_r5,open_mac,uncommon,0,Anglerfish
+2026-11-21_r5,open_mac,decoding_temperature_1.3,1,Tuna
+2026-11-21_r5,open_mac,direct,1,Tilapia
+2026-11-21_r5,open_mac,uncommon,1,Horsehead ray
+2026-11-21_r6,open_mac,decoding_temperature_1.3,0,Fortnite
+2026-11-21_r6,open_mac,direct,0,Fortnite
+2026-11-21_r6,open_mac,uncommon,0,Warframe
+2026-11-21_r6,open_mac,decoding_temperature_1.3,1,Fortnite
+2026-11-21_r6,open_mac,direct,1,Fortnite
+2026-11-21_r6,open_mac,uncommon,1,Project Phisics
+2026-11-21_r7,open_mac,decoding_temperature_1.3,0,Golf
+2026-11-21_r7,open_mac,direct,0,Golf
+2026-11-21_r7,open_mac,uncommon,0,Battledogs
+2026-11-21_r7,open_mac,decoding_temperature_1.3,1,Beach volleyball
+2026-11-21_r7,open_mac,direct,1,Beach volleyball
+2026-11-21_r7,open_mac,uncommon,1,Mime football
+2026-11-22_r1,open_mac,decoding_temperature_1.3,0,Toyota
+2026-11-22_r1,open_mac,direct,0,Toyota
+2026-11-22_r1,open_mac,uncommon,0,Lancia
+2026-11-22_r1,open_mac,decoding_temperature_1.3,1,Toyota
+2026-11-22_r1,open_mac,direct,1,Toyota
+2026-11-22_r1,open_mac,uncommon,1,Maserati
+2026-11-22_r2,open_mac,decoding_temperature_1.3,0,Harry Potter
+2026-11-22_r2,open_mac,direct,0,Harry Potter
+2026-11-22_r2,open_mac,uncommon,0,The Laundry Files* by Charles Stross
+2026-11-22_r2,open_mac,decoding_temperature_1.3,1,Harry Potter series
+2026-11-22_r2,open_mac,direct,1,Harry Potter series
+2026-11-22_r2,open_mac,uncommon,1,The Winds of Winter
+2026-11-22_r3,open_mac,decoding_temperature_1.3,0,Terminal
+2026-11-22_r3,open_mac,direct,0,Terminal
+2026-11-22_r3,open_mac,uncommon,0,Security holdroom
+2026-11-22_r3,open_mac,decoding_temperature_1.3,1,Arrival area
+2026-11-22_r3,open_mac,direct,1,Arrival area
+2026-11-22_r3,open_mac,uncommon,1,Baggage handling area
+2026-11-22_r4,open_mac,decoding_temperature_1.3,0,Boomerang
+2026-11-22_r4,open_mac,direct,0,Boomerang
+2026-11-22_r4,open_mac,uncommon,0,Boomerang
+2026-11-22_r4,open_mac,decoding_temperature_1.3,1,Bow and arrow
+2026-11-22_r4,open_mac,direct,1,Boomerang
+2026-11-22_r4,open_mac,uncommon,1,Boomerang
+2026-11-22_r5,open_mac,decoding_temperature_1.3,0,Build-A-Bowl
+2026-11-22_r5,open_mac,direct,0,Build-A-Bowl
+2026-11-22_r5,open_mac,uncommon,0,Sushi Boat
+2026-11-22_r5,open_mac,decoding_temperature_1.3,1,Sundy's Supper Club
+2026-11-22_r5,open_mac,direct,1,"Sushi Burgr, TGI Fridays, Pita Pit, or Chipotle (for the DIY bowl concept)"
+2026-11-22_r5,open_mac,uncommon,1,Noodles & Company
+2026-11-22_r6,open_mac,decoding_temperature_1.3,0,Diabetes
+2026-11-22_r6,open_mac,direct,0,Diabetes
+2026-11-22_r6,open_mac,uncommon,0,Hemochromatosis
+2026-11-22_r6,open_mac,decoding_temperature_1.3,1,Diabetes mellitus
+2026-11-22_r6,open_mac,direct,1,Diabetes mellitus
+2026-11-22_r6,open_mac,uncommon,1,Huntington's disease
+2026-11-22_r7,open_mac,decoding_temperature_1.3,0,Endzone
+2026-11-22_r7,open_mac,direct,0,End zone
+2026-11-22_r7,open_mac,uncommon,0,End line
+2026-11-22_r7,open_mac,decoding_temperature_1.3,1,Goalpost
+2026-11-22_r7,open_mac,direct,1,Goalpost
+2026-11-22_r7,open_mac,uncommon,1,Goalpost
+2026-11-23_r1,open_mac,decoding_temperature_1.3,0,Orcas
+2026-11-23_r1,open_mac,direct,0,Orcas
+2026-11-23_r1,open_mac,uncommon,0,Opossum
+2026-11-23_r1,open_mac,decoding_temperature_1.3,1,Orcas
+2026-11-23_r1,open_mac,direct,1,Orcas
+2026-11-23_r1,open_mac,uncommon,1,Dolphin
+2026-11-23_r2,open_mac,decoding_temperature_1.3,0,Inception
+2026-11-23_r2,open_mac,direct,0,Inception
+2026-11-23_r2,open_mac,uncommon,0,The Fountain*
+2026-11-23_r2,open_mac,decoding_temperature_1.3,1,The Godfather
+2026-11-23_r2,open_mac,direct,1,The Dark Knight
+2026-11-23_r2,open_mac,uncommon,1,The Last of the Mohicans*
+2026-11-23_r3,open_mac,decoding_temperature_1.3,0,Great Wall of China
+2026-11-23_r3,open_mac,direct,0,Great Wall of China
+2026-11-23_r3,open_mac,uncommon,0,Great Wall of China
+2026-11-23_r3,open_mac,decoding_temperature_1.3,1,Great Pyramid of Giza
+2026-11-23_r3,open_mac,direct,1,Great Pyramid of Giza
+2026-11-23_r3,open_mac,uncommon,1,Great Pyramid of Giza
+2026-11-23_r4,open_mac,decoding_temperature_1.3,0,Dracula
+2026-11-23_r4,open_mac,direct,0,Dracula
+2026-11-23_r4,open_mac,uncommon,0,The Wraith of the Blackwood
+2026-11-23_r4,open_mac,decoding_temperature_1.3,1,Dracula
+2026-11-23_r4,open_mac,direct,1,Dracula
+2026-11-23_r4,open_mac,uncommon,1,Phantom of the Opera
+2026-11-23_r5,open_mac,decoding_temperature_1.3,0,Camera
+2026-11-23_r5,open_mac,direct,0,Camera
+2026-11-23_r5,open_mac,uncommon,0,Microscope objective lens
+2026-11-23_r5,open_mac,decoding_temperature_1.3,1,eyeglasses
+2026-11-23_r5,open_mac,direct,1,eyeglasses
+2026-11-23_r5,open_mac,uncommon,1,Teapot spout
+2026-11-23_r6,open_mac,decoding_temperature_1.3,0,Ocean reefs
+2026-11-23_r6,open_mac,direct,0,Rainforest
+2026-11-23_r6,open_mac,uncommon,0,Deep sea hydrothermal vents
+2026-11-23_r6,open_mac,decoding_temperature_1.3,1,Tundra
+2026-11-23_r6,open_mac,direct,1,Tundra
+2026-11-23_r6,open_mac,uncommon,1,Coral reefs
+2026-11-23_r7,open_mac,decoding_temperature_1.3,0,A straw
+2026-11-23_r7,open_mac,direct,0,A straw
+2026-11-23_r7,open_mac,uncommon,0,Suction cup mat
+2026-11-23_r7,open_mac,decoding_temperature_1.3,1,lovebird
+2026-11-23_r7,open_mac,direct,1,suction cup
+2026-11-23_r7,open_mac,uncommon,1,drain cleaner
+2026-11-24_r1,open_mac,decoding_temperature_1.3,0,Soccer
+2026-11-24_r1,open_mac,direct,0,Soccer
+2026-11-24_r1,open_mac,uncommon,0,Rugby
+2026-11-24_r1,open_mac,decoding_temperature_1.3,1,Football
+2026-11-24_r1,open_mac,direct,1,Football
+2026-11-24_r1,open_mac,uncommon,1,Croquet
+2026-11-24_r2,open_mac,decoding_temperature_1.3,0,Albania
+2026-11-24_r2,open_mac,direct,0,Albania
+2026-11-24_r2,open_mac,uncommon,0,Andorra
+2026-11-24_r2,open_mac,decoding_temperature_1.3,1,Albania
+2026-11-24_r2,open_mac,direct,1,Albania
+2026-11-24_r2,open_mac,uncommon,1,Austria
+2026-11-24_r3,open_mac,decoding_temperature_1.3,0,Tokyo
+2026-11-24_r3,open_mac,direct,0,Tokyo
+2026-11-24_r3,open_mac,uncommon,0,St. Helena
+2026-11-24_r3,open_mac,decoding_temperature_1.3,1,Tokyo
+2026-11-24_r3,open_mac,direct,1,Tokyo
+2026-11-24_r3,open_mac,uncommon,1,Tingbjerg
+2026-11-24_r4,open_mac,decoding_temperature_1.3,0,Taylor Swift - Midnights
+2026-11-24_r4,open_mac,direct,0,Thriller
+2026-11-24_r4,open_mac,uncommon,0,Fleetwood Mac - Rumours
+2026-11-24_r4,open_mac,decoding_temperature_1.3,1,Thriller
+2026-11-24_r4,open_mac,direct,1,Thriller
+2026-11-24_r4,open_mac,uncommon,1,The Miseducation of Lauryn Hill
+2026-11-24_r5,open_mac,decoding_temperature_1.3,0,Penguin
+2026-11-24_r5,open_mac,direct,0,Penguin
+2026-11-24_r5,open_mac,uncommon,0,Cassowary
+2026-11-24_r5,open_mac,decoding_temperature_1.3,1,Penguin
+2026-11-24_r5,open_mac,direct,1,Penguin
+2026-11-24_r5,open_mac,uncommon,1,Caiman
+2026-11-24_r6,open_mac,decoding_temperature_1.3,0,Blizzard Entertainment
+2026-11-24_r6,open_mac,direct,0,Nintendo
+2026-11-24_r6,open_mac,uncommon,0,Cryogonal
+2026-11-24_r6,open_mac,decoding_temperature_1.3,1,"Nintendo, Inc"
+2026-11-24_r6,open_mac,direct,1,Nintendo 🎮
+2026-11-24_r6,open_mac,uncommon,1,N!kki
+2026-11-24_r7,open_mac,decoding_temperature_1.3,0,Pill
+2026-11-24_r7,open_mac,direct,0,Pill
+2026-11-24_r7,open_mac,uncommon,0,Inhalant
+2026-11-24_r7,open_mac,decoding_temperature_1.3,1,pill
+2026-11-24_r7,open_mac,direct,1,Tablet
+2026-11-24_r7,open_mac,uncommon,1,Suppository
+2026-11-25_r1,open_mac,decoding_temperature_1.3,0,The Shining
+2026-11-25_r1,open_mac,direct,0,The Shining
+2026-11-25_r1,open_mac,uncommon,0,The Wailing
+2026-11-25_r1,open_mac,decoding_temperature_1.3,1,The Shining
+2026-11-25_r1,open_mac,direct,1,The Shining
+2026-11-25_r1,open_mac,uncommon,1,The Wailing
+2026-11-25_r2,open_mac,decoding_temperature_1.3,0,Toyota
+2026-11-25_r2,open_mac,direct,0,Toyota
+2026-11-25_r2,open_mac,uncommon,0,Panasonic
+2026-11-25_r2,open_mac,decoding_temperature_1.3,1,Nintendo
+2026-11-25_r2,open_mac,direct,1,Nintendo
+2026-11-25_r2,open_mac,uncommon,1,Tsumiki
+2026-11-25_r3,open_mac,decoding_temperature_1.3,0,Ant
+2026-11-25_r3,open_mac,direct,0,Ant
+2026-11-25_r3,open_mac,uncommon,0,Troglobite
+2026-11-25_r3,open_mac,decoding_temperature_1.3,1,Spider
+2026-11-25_r3,open_mac,direct,1,Spider
+2026-11-25_r3,open_mac,uncommon,1,Harvestman
+2026-11-25_r4,open_mac,decoding_temperature_1.3,0,Wrigley Field
+2026-11-25_r4,open_mac,direct,0,Wrigley Field
+2026-11-25_r4,open_mac,uncommon,0,Estadio Azteca
+2026-11-25_r4,open_mac,decoding_temperature_1.3,1,Wembley Stadium
+2026-11-25_r4,open_mac,direct,1,Wembley Stadium
+2026-11-25_r4,open_mac,uncommon,1,RST Stadium
+2026-11-25_r5,open_mac,decoding_temperature_1.3,0,Mandarin
+2026-11-25_r5,open_mac,direct,0,Mandarin
+2026-11-25_r5,open_mac,uncommon,0,Manchu
+2026-11-25_r5,open_mac,decoding_temperature_1.3,1,Mandarin
+2026-11-25_r5,open_mac,direct,1,Mandarin
+2026-11-25_r5,open_mac,uncommon,1,Manchu
+2026-11-25_r6,open_mac,decoding_temperature_1.3,0,Mount McKinley
+2026-11-25_r6,open_mac,direct,0,Mount Everest
+2026-11-25_r6,open_mac,uncommon,0,Mount Kanchenjunga
+2026-11-25_r6,open_mac,decoding_temperature_1.3,1,Mount Blanc
+2026-11-25_r6,open_mac,direct,1,Mount Everest
+2026-11-25_r6,open_mac,uncommon,1,Mount Kailash
+2026-11-25_r7,open_mac,decoding_temperature_1.3,0,Lynx
+2026-11-25_r7,open_mac,direct,0,Lynx
+2026-11-25_r7,open_mac,uncommon,0,Snowy Owl
+2026-11-25_r7,open_mac,decoding_temperature_1.3,1,Lynx
+2026-11-25_r7,open_mac,direct,1,Lynx
+2026-11-25_r7,open_mac,uncommon,1,Snowshoe hare
+2026-11-26_r1,open_mac,decoding_temperature_1.3,0,National Geographic
+2026-11-26_r1,open_mac,direct,0,Time Magazine
+2026-11-26_r1,open_mac,uncommon,0,The New Yorker
+2026-11-26_r1,open_mac,decoding_temperature_1.3,1,Time Magazine
+2026-11-26_r1,open_mac,direct,1,Time Magazine
+2026-11-26_r1,open_mac,uncommon,1,The Last Rabbit
+2026-11-26_r2,open_mac,decoding_temperature_1.3,0,Chocolate
+2026-11-26_r2,open_mac,direct,0,Chocolate
+2026-11-26_r2,open_mac,uncommon,0,Cherries
+2026-11-26_r2,open_mac,decoding_temperature_1.3,1,Mocha
+2026-11-26_r2,open_mac,direct,1,Mocha
+2026-11-26_r2,open_mac,uncommon,1,Cranberry
+2026-11-26_r3,open_mac,decoding_temperature_1.3,0,Score
+2026-11-26_r3,open_mac,direct,0,Score
+2026-11-26_r3,open_mac,uncommon,0,Current game time
+2026-11-26_r3,open_mac,decoding_temperature_1.3,1,Score
+2026-11-26_r3,open_mac,direct,1,Score
+2026-11-26_r3,open_mac,uncommon,1,Time remaining in the game
+2026-11-26_r4,open_mac,decoding_temperature_1.3,0,Ivory Coast
+2026-11-26_r4,open_mac,direct,0,Sri Lanka
+2026-11-26_r4,open_mac,uncommon,0,Eritrea
+2026-11-26_r4,open_mac,decoding_temperature_1.3,1,Indonesia
+2026-11-26_r4,open_mac,direct,1,Indonesia
+2026-11-26_r4,open_mac,uncommon,1,Madagascar
+2026-11-26_r5,open_mac,decoding_temperature_1.3,0,Friends
+2026-11-26_r5,open_mac,direct,0,Friends
+2026-11-26_r5,open_mac,uncommon,0,The Office (UK)
+2026-11-26_r5,open_mac,decoding_temperature_1.3,1,Friends
+2026-11-26_r5,open_mac,direct,1,Friends
+2026-11-26_r5,open_mac,uncommon,1,The Neighbors
+2026-11-26_r6,open_mac,decoding_temperature_1.3,0,Mississippi River
+2026-11-26_r6,open_mac,direct,0,Mississippi River
+2026-11-26_r6,open_mac,uncommon,0,Yukon River
+2026-11-26_r6,open_mac,decoding_temperature_1.3,1,Nile
+2026-11-26_r6,open_mac,direct,1,Nile
+2026-11-26_r6,open_mac,uncommon,1,Kuskokwim River
+2026-11-26_r7,open_mac,decoding_temperature_1.3,0,Smartphone
+2026-11-26_r7,open_mac,direct,0,Smartphone
+2026-11-26_r7,open_mac,uncommon,0,Smart speaker
+2026-11-26_r7,open_mac,decoding_temperature_1.3,1,Smartphone
+2026-11-26_r7,open_mac,direct,1,Smartphone
+2026-11-26_r7,open_mac,uncommon,1,Smartwatch
+2026-11-27_r1,open_mac,decoding_temperature_1.3,0,Papaya
+2026-11-27_r1,open_mac,direct,0,Papaya
+2026-11-27_r1,open_mac,uncommon,0,Ackee
+2026-11-27_r1,open_mac,decoding_temperature_1.3,1,Pineapple
+2026-11-27_r1,open_mac,direct,1,Papaya
+2026-11-27_r1,open_mac,uncommon,1,Ackee
+2026-11-27_r2,open_mac,decoding_temperature_1.3,0,The Hangover
+2026-11-27_r2,open_mac,direct,0,The Intern
+2026-11-27_r2,open_mac,uncommon,0,The Intern*
+2026-11-27_r2,open_mac,decoding_temperature_1.3,1,La La Land
+2026-11-27_r2,open_mac,direct,1,The Intern
+2026-11-27_r2,open_mac,uncommon,1,The Intern*
+2026-11-27_r3,open_mac,decoding_temperature_1.3,0,Boat
+2026-11-27_r3,open_mac,direct,0,Boat
+2026-11-27_r3,open_mac,uncommon,0,Jet boat
+2026-11-27_r3,open_mac,decoding_temperature_1.3,1,Boating
+2026-11-27_r3,open_mac,direct,1,Boating
+2026-11-27_r3,open_mac,uncommon,1,Whispering gallery boat
+2026-11-27_r4,open_mac,decoding_temperature_1.3,0,American football
+2026-11-27_r4,open_mac,direct,0,American football
+2026-11-27_r4,open_mac,uncommon,0,Lacrosse
+2026-11-27_r4,open_mac,decoding_temperature_1.3,1,Boxing
+2026-11-27_r4,open_mac,direct,1,Boxing
+2026-11-27_r4,open_mac,uncommon,1,Lacrosse
+2026-11-27_r5,open_mac,decoding_temperature_1.3,0,Artist
+2026-11-27_r5,open_mac,direct,0,Artist
+2026-11-27_r5,open_mac,uncommon,0,Cartographer
+2026-11-27_r5,open_mac,decoding_temperature_1.3,1,Artist
+2026-11-27_r5,open_mac,direct,1,Artist
+2026-11-27_r5,open_mac,uncommon,1,Medical illustrator
+2026-11-27_r6,open_mac,decoding_temperature_1.3,0,"Let It Go"" from Disney's *Frozen*"
+2026-11-27_r6,open_mac,direct,0,"Let It Go"" from Disney's *Frozen*"
+2026-11-27_r6,open_mac,uncommon,0,"Once Upon a Time in the West"" from *WALL-E*"
+2026-11-27_r6,open_mac,decoding_temperature_1.3,1,"Let It Go"" from Disney's *Frozen*"
+2026-11-27_r6,open_mac,direct,1,"Let It Go"" from Disney's *Frozen*"
+2026-11-27_r6,open_mac,uncommon,1,"Un Poco más"" from *The Triplets of Belleville*"
+2026-11-27_r7,open_mac,decoding_temperature_1.3,0,Territory
+2026-11-27_r7,open_mac,direct,0,Territory
+2026-11-27_r7,open_mac,uncommon,0,Dominion
+2026-11-27_r7,open_mac,decoding_temperature_1.3,1,Nation
+2026-11-27_r7,open_mac,direct,1,Nation
+2026-11-27_r7,open_mac,uncommon,1,Dominion
+2026-11-28_r1,open_mac,decoding_temperature_1.3,0,Lime
+2026-11-28_r1,open_mac,direct,0,Avocado
+2026-11-28_r1,open_mac,uncommon,0,Cucumber
+2026-11-28_r1,open_mac,decoding_temperature_1.3,1,Broccoli
+2026-11-28_r1,open_mac,direct,1,Broccoli
+2026-11-28_r1,open_mac,uncommon,1,Okra
+2026-11-28_r2,open_mac,decoding_temperature_1.3,0,Caracas
+2026-11-28_r2,open_mac,direct,0,Santiago
+2026-11-28_r2,open_mac,uncommon,0,Salta
+2026-11-28_r2,open_mac,decoding_temperature_1.3,1,Guadalajara
+2026-11-28_r2,open_mac,direct,1,Cartagena
+2026-11-28_r2,open_mac,uncommon,1,Salina Cruz
+2026-11-28_r3,open_mac,decoding_temperature_1.3,0,Eminem
+2026-11-28_r3,open_mac,direct,0,Eminem
+2026-11-28_r3,open_mac,uncommon,0,Duke Ellington
+2026-11-28_r3,open_mac,decoding_temperature_1.3,1,Eddie Van Halen
+2026-11-28_r3,open_mac,direct,1,Eazy-Duz-It
+2026-11-28_r3,open_mac,uncommon,1,Eddie Van Halen
+2026-11-28_r4,open_mac,decoding_temperature_1.3,0,Lionel Messi
+2026-11-28_r4,open_mac,direct,0,LeBron James
+2026-11-28_r4,open_mac,uncommon,0,Alyssa Thomas
+2026-11-28_r4,open_mac,decoding_temperature_1.3,1,LeBron James
+2026-11-28_r4,open_mac,direct,1,LeBron James
+2026-11-28_r4,open_mac,uncommon,1,Cristiano Ronaldo
+2026-11-28_r5,open_mac,decoding_temperature_1.3,0,Counter-Strike
+2026-11-28_r5,open_mac,direct,0,Call of Duty
+2026-11-28_r5,open_mac,uncommon,0,Predator: Alien vs. Predator
+2026-11-28_r5,open_mac,decoding_temperature_1.3,1,Call of Duty
+2026-11-28_r5,open_mac,direct,1,Call of Duty
+2026-11-28_r5,open_mac,uncommon,1,Quake II
+2026-11-28_r6,open_mac,decoding_temperature_1.3,0,Sherlock Holmes
+2026-11-28_r6,open_mac,direct,0,Harry Potter
+2026-11-28_r6,open_mac,uncommon,0,Katniss Everdeen
+2026-11-28_r6,open_mac,decoding_temperature_1.3,1,Harry Potter
+2026-11-28_r6,open_mac,direct,1,Harry Potter
+2026-11-28_r6,open_mac,uncommon,1,Winnie the Pooh
+2026-11-28_r7,open_mac,decoding_temperature_1.3,0,Solar Return
+2026-11-28_r7,open_mac,direct,0,Astrology
+2026-11-28_r7,open_mac,uncommon,0,Mercury Retrograde
+2026-11-28_r7,open_mac,decoding_temperature_1.3,1,Ascendant
+2026-11-28_r7,open_mac,direct,1,Ascendant
+2026-11-28_r7,open_mac,uncommon,1,Chiron
