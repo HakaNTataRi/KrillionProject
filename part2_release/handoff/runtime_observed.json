@@ -1,0 +1,35 @@
+{
+  "export_kind": "runtime projection; local paths omitted",
+  "models": {
+    "open_mac": {
+      "backend": "mlx",
+      "is_mock": false,
+      "model_id": "open_mac",
+      "model": "Qwen/Qwen3-8B-MLX-4bit",
+      "requested_revision": "383413e909f3bc5303ce195ebbdf0339c5a1a2a3",
+      "resolved_revision": "383413e909f3bc5303ce195ebbdf0339c5a1a2a3",
+      "resolved_model_path": "<local-path-omitted>",
+      "local_assets_metadata_fingerprint": null,
+      "local_assets_fingerprint_is_weight_hash": false,
+      "versions": {
+        "mlx": "0.32.5",
+        "mlx-lm": "0.32.2",
+        "huggingface-hub": "1.33.0",
+        "transformers": "5.24.1"
+      },
+      "platform": "Darwin",
+      "architecture": "arm64",
+      "device": "Device(gpu, 0)",
+      "quantization": {
+        "group_size": 128,
+        "bits": 4
+      },
+      "chat_template_kwargs": {
+        "enable_thinking": false
+      },
+      "sampler_implementation": "mlx_lm.sample_utils.make_sampler",
+      "sampler_order": "mlx_lm: top_p -> min_p -> top_k -> temperature categorical sampling",
+      "cross_backend_sampling_equivalence": "not assumed"
+    }
+  }
+}

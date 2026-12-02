@@ -1,0 +1,5 @@
+# Use native Apple silicon Python 3.11 or 3.12; mlx-lm 0.32.2 requires Python >=3.11.
+# Linux interface tests do not validate native execution.
+mlx-lm==0.32.2
+huggingface-hub>=0.30,<2
+matplotlib>=3.8,<4

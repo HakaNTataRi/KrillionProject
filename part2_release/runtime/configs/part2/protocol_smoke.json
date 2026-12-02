@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "name": "part2_interface_smoke",
+  "benchmark_version": "v2",
+  "repeats": 1,
+  "seed": 0,
+  "max_tokens": 64,
+  "decoding_grid": [
+    {
+      "temperature": 1.0,
+      "top_p": 1.0,
+      "min_p": 0.0,
+      "max_new_tokens": 64,
+      "do_sample": true,
+      "top_k": 0,
+      "repetition_penalty": 1.0,
+      "config_id": "temperature_1",
+      "family": "temperature"
+    }
+  ],
+  "reference": {
+    "temperature": 1.0,
+    "top_p": 1.0,
+    "min_p": 0.0,
+    "max_new_tokens": 64,
+    "do_sample": true,
+    "top_k": 0,
+    "repetition_penalty": 1.0,
+    "config_id": "temperature_1",
+    "family": "temperature"
+  },
+  "notes": [
+    "A benchmark v2 and original score.py are authoritative for score compatibility.",
+    "RoleB runs direct/uncommon and supported decoding sweeps. RoleC owns VS/verification.",
+    "Only dev chooses settings; fixed test executed once.",
+    "All valid-completion answers pass exactlyA run_opus.clean; failedtruncatedempty; retainraw.",
+    "No guaranteed model training cutoff or contamination-free assertion."
+  ]
+}

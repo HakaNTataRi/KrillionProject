@@ -1,0 +1,534 @@
+{
+  "source_sha256": "22dc9b6b624457e72e7ba4e0e860b1268a3d39574924a27d41001bcb516814c5",
+  "summaries": [
+    {
+      "split": "dev",
+      "model": "open_mac",
+      "method": "decoding_min_p_0.02",
+      "n": 950,
+      "unique_prompts": 475,
+      "repeats_per_prompt": [
+        2
+      ],
+      "valid_count": 823,
+      "valid_rate": 0.8663157894736843,
+      "valid_percent": 86.63157894736842,
+      "mean_score": 11.4,
+      "mean_valid_points": 13.1591737545565,
+      "invalid_count": 127,
+      "empty_answer_count": 0,
+      "failed_or_unsupported_outcomes": 0,
+      "fallback_matches": 24,
+      "unique_logical_calls": 950,
+      "point_distribution": {
+        "0": 127,
+        "10": 708,
+        "15": 4,
+        "30": 99,
+        "60": 12
+      }
+    },
+    {
+      "split": "dev",
+      "model": "open_mac",
+      "method": "decoding_min_p_0.05",
+      "n": 950,
+      "unique_prompts": 475,
+      "repeats_per_prompt": [
+        2
+      ],
+      "valid_count": 828,
+      "valid_rate": 0.871578947368421,
+      "valid_percent": 87.15789473684211,
+      "mean_score": 11.463157894736842,
+      "mean_valid_points": 13.152173913043478,
+      "invalid_count": 122,
+      "empty_answer_count": 0,
+      "failed_or_unsupported_outcomes": 0,
+      "fallback_matches": 22,
+      "unique_logical_calls": 950,
+      "point_distribution": {
+        "0": 122,
+        "10": 714,
+        "15": 4,
+        "30": 97,
+        "60": 13
+      }
+    },
+    {
+      "split": "dev",
+      "model": "open_mac",
+      "method": "decoding_min_p_0.1",
+      "n": 950,
+      "unique_prompts": 475,
+      "repeats_per_prompt": [
+        2
+      ],
+      "valid_count": 827,
+      "valid_rate": 0.8705263157894737,
+      "valid_percent": 87.05263157894737,
+      "mean_score": 11.242105263157894,
+      "mean_valid_points": 12.914147521160823,
+      "invalid_count": 123,
+      "empty_answer_count": 0,
+      "failed_or_unsupported_outcomes": 0,
+      "fallback_matches": 23,
+      "unique_logical_calls": 950,
+      "point_distribution": {
+        "0": 123,
+        "10": 720,
+        "15": 4,
+        "30": 92,
+        "60": 11
+      }
+    },
+    {
+      "split": "dev",
+      "model": "open_mac",
+      "method": "decoding_temperature_0.7",
+      "n": 950,
+      "unique_prompts": 475,
+      "repeats_per_prompt": [
+        2
+      ],
+      "valid_count": 831,
+      "valid_rate": 0.8747368421052631,
+      "valid_percent": 87.47368421052632,
+      "mean_score": 11.273684210526316,
+      "mean_valid_points": 12.888086642599278,
+      "invalid_count": 119,
+      "empty_answer_count": 0,
+      "failed_or_unsupported_outcomes": 0,
+      "fallback_matches": 21,
+      "unique_logical_calls": 950,
+      "point_distribution": {
+        "0": 119,
+        "10": 723,
+        "15": 4,
+        "30": 94,
+        "60": 10
+      }
+    },
+    {
+      "split": "dev",
+      "model": "open_mac",
+      "method": "decoding_temperature_1",
+      "n": 950,
+      "unique_prompts": 475,
+      "repeats_per_prompt": [
+        2
+      ],
+      "valid_count": 816,
+      "valid_rate": 0.8589473684210527,
+      "valid_percent": 85.89473684210526,
+      "mean_score": 11.136842105263158,
+      "mean_valid_points": 12.965686274509803,
+      "invalid_count": 134,
+      "empty_answer_count": 0,
+      "failed_or_unsupported_outcomes": 0,
+      "fallback_matches": 23,
+      "unique_logical_calls": 950,
+      "point_distribution": {
+        "0": 134,
+        "10": 707,
+        "15": 4,
+        "30": 95,
+        "60": 10
+      }
+    },
+    {
+      "split": "dev",
+      "model": "open_mac",
+      "method": "decoding_temperature_1.3",
+      "n": 950,
+      "unique_prompts": 475,
+      "repeats_per_prompt": [
+        2
+      ],
+      "valid_count": 794,
+      "valid_rate": 0.8357894736842105,
+      "valid_percent": 83.57894736842105,
+      "mean_score": 11.48421052631579,
+      "mean_valid_points": 13.740554156171285,
+      "invalid_count": 156,
+      "empty_answer_count": 0,
+      "failed_or_unsupported_outcomes": 0,
+      "fallback_matches": 20,
+      "unique_logical_calls": 950,
+      "point_distribution": {
+        "0": 156,
+        "10": 674,
+        "15": 7,
+        "30": 93,
+        "60": 17,
+        "85": 3
+      }
+    },
+    {
+      "split": "dev",
+      "model": "open_mac",
+      "method": "decoding_top_p_0.8",
+      "n": 950,
+      "unique_prompts": 475,
+      "repeats_per_prompt": [
+        2
+      ],
+      "valid_count": 827,
+      "valid_rate": 0.8705263157894737,
+      "valid_percent": 87.05263157894737,
+      "mean_score": 11.126315789473685,
+      "mean_valid_points": 12.781136638452237,
+      "invalid_count": 123,
+      "empty_answer_count": 0,
+      "failed_or_unsupported_outcomes": 0,
+      "fallback_matches": 24,
+      "unique_logical_calls": 950,
+      "point_distribution": {
+        "0": 123,
+        "10": 727,
+        "15": 4,
+        "30": 84,
+        "60": 12
+      }
+    },
+    {
+      "split": "dev",
+      "model": "open_mac",
+      "method": "decoding_top_p_0.9",
+      "n": 950,
+      "unique_prompts": 475,
+      "repeats_per_prompt": [
+        2
+      ],
+      "valid_count": 823,
+      "valid_rate": 0.8663157894736843,
+      "valid_percent": 86.63157894736842,
+      "mean_score": 11.210526315789474,
+      "mean_valid_points": 12.940461725394897,
+      "invalid_count": 127,
+      "empty_answer_count": 0,
+      "failed_or_unsupported_outcomes": 0,
+      "fallback_matches": 24,
+      "unique_logical_calls": 950,
+      "point_distribution": {
+        "0": 127,
+        "10": 717,
+        "15": 4,
+        "30": 90,
+        "60": 12
+      }
+    },
+    {
+      "split": "dev",
+      "model": "open_mac",
+      "method": "decoding_top_p_0.95",
+      "n": 950,
+      "unique_prompts": 475,
+      "repeats_per_prompt": [
+        2
+      ],
+      "valid_count": 825,
+      "valid_rate": 0.868421052631579,
+      "valid_percent": 86.84210526315789,
+      "mean_score": 11.421052631578947,
+      "mean_valid_points": 13.151515151515152,
+      "invalid_count": 125,
+      "empty_answer_count": 0,
+      "failed_or_unsupported_outcomes": 0,
+      "fallback_matches": 24,
+      "unique_logical_calls": 950,
+      "point_distribution": {
+        "0": 125,
+        "10": 710,
+        "15": 4,
+        "30": 99,
+        "60": 12
+      }
+    },
+    {
+      "split": "dev",
+      "model": "open_mac",
+      "method": "direct",
+      "n": 950,
+      "unique_prompts": 475,
+      "repeats_per_prompt": [
+        2
+      ],
+      "valid_count": 816,
+      "valid_rate": 0.8589473684210527,
+      "valid_percent": 85.89473684210526,
+      "mean_score": 11.136842105263158,
+      "mean_valid_points": 12.965686274509803,
+      "invalid_count": 134,
+      "empty_answer_count": 0,
+      "failed_or_unsupported_outcomes": 0,
+      "fallback_matches": 23,
+      "unique_logical_calls": 950,
+      "point_distribution": {
+        "0": 134,
+        "10": 707,
+        "15": 4,
+        "30": 95,
+        "60": 10
+      }
+    },
+    {
+      "split": "dev",
+      "model": "open_mac",
+      "method": "uncommon",
+      "n": 950,
+      "unique_prompts": 475,
+      "repeats_per_prompt": [
+        2
+      ],
+      "valid_count": 537,
+      "valid_rate": 0.5652631578947368,
+      "valid_percent": 56.526315789473685,
+      "mean_score": 25.405263157894737,
+      "mean_valid_points": 44.944134078212294,
+      "invalid_count": 413,
+      "empty_answer_count": 1,
+      "failed_or_unsupported_outcomes": 1,
+      "fallback_matches": 24,
+      "unique_logical_calls": 950,
+      "point_distribution": {
+        "0": 413,
+        "10": 80,
+        "15": 38,
+        "30": 165,
+        "60": 154,
+        "85": 95,
+        "100": 5
+      }
+    },
+    {
+      "split": "test",
+      "model": "open_mac",
+      "method": "decoding_temperature_1.3",
+      "n": 952,
+      "unique_prompts": 476,
+      "repeats_per_prompt": [
+        2
+      ],
+      "valid_count": 687,
+      "valid_rate": 0.7216386554621849,
+      "valid_percent": 72.16386554621849,
+      "mean_score": 11.428571428571429,
+      "mean_valid_points": 15.836972343522563,
+      "invalid_count": 265,
+      "empty_answer_count": 0,
+      "failed_or_unsupported_outcomes": 0,
+      "fallback_matches": 7,
+      "unique_logical_calls": 952,
+      "point_distribution": {
+        "0": 265,
+        "10": 534,
+        "15": 1,
+        "30": 124,
+        "60": 23,
+        "85": 5
+      }
+    },
+    {
+      "split": "test",
+      "model": "open_mac",
+      "method": "direct",
+      "n": 952,
+      "unique_prompts": 476,
+      "repeats_per_prompt": [
+        2
+      ],
+      "valid_count": 699,
+      "valid_rate": 0.7342436974789915,
+      "valid_percent": 73.42436974789916,
+      "mean_score": 11.286764705882353,
+      "mean_valid_points": 15.371959942775394,
+      "invalid_count": 253,
+      "empty_answer_count": 0,
+      "failed_or_unsupported_outcomes": 0,
+      "fallback_matches": 8,
+      "unique_logical_calls": 952,
+      "point_distribution": {
+        "0": 253,
+        "10": 555,
+        "15": 1,
+        "30": 115,
+        "60": 26,
+        "85": 2
+      }
+    },
+    {
+      "split": "test",
+      "model": "open_mac",
+      "method": "uncommon",
+      "n": 952,
+      "unique_prompts": 476,
+      "repeats_per_prompt": [
+        2
+      ],
+      "valid_count": 472,
+      "valid_rate": 0.4957983193277311,
+      "valid_percent": 49.57983193277311,
+      "mean_score": 21.150210084033613,
+      "mean_valid_points": 42.65889830508475,
+      "invalid_count": 480,
+      "empty_answer_count": 0,
+      "failed_or_unsupported_outcomes": 0,
+      "fallback_matches": 9,
+      "unique_logical_calls": 952,
+      "point_distribution": {
+        "0": 480,
+        "10": 96,
+        "15": 1,
+        "30": 159,
+        "60": 160,
+        "85": 54,
+        "100": 2
+      }
+    }
+  ],
+  "summary_validation": [
+    {
+      "split": "dev",
+      "method": "decoding_min_p_0.02",
+      "original_summary_matches_recalculation": true
+    },
+    {
+      "split": "dev",
+      "method": "decoding_min_p_0.05",
+      "original_summary_matches_recalculation": true
+    },
+    {
+      "split": "dev",
+      "method": "decoding_min_p_0.1",
+      "original_summary_matches_recalculation": true
+    },
+    {
+      "split": "dev",
+      "method": "decoding_temperature_0.7",
+      "original_summary_matches_recalculation": true
+    },
+    {
+      "split": "dev",
+      "method": "decoding_temperature_1",
+      "original_summary_matches_recalculation": true
+    },
+    {
+      "split": "dev",
+      "method": "decoding_temperature_1.3",
+      "original_summary_matches_recalculation": true
+    },
+    {
+      "split": "dev",
+      "method": "decoding_top_p_0.8",
+      "original_summary_matches_recalculation": true
+    },
+    {
+      "split": "dev",
+      "method": "decoding_top_p_0.9",
+      "original_summary_matches_recalculation": true
+    },
+    {
+      "split": "dev",
+      "method": "decoding_top_p_0.95",
+      "original_summary_matches_recalculation": true
+    },
+    {
+      "split": "dev",
+      "method": "direct",
+      "original_summary_matches_recalculation": true
+    },
+    {
+      "split": "dev",
+      "method": "uncommon",
+      "original_summary_matches_recalculation": true
+    },
+    {
+      "split": "test",
+      "method": "decoding_temperature_1.3",
+      "original_summary_matches_recalculation": true
+    },
+    {
+      "split": "test",
+      "method": "direct",
+      "original_summary_matches_recalculation": true
+    },
+    {
+      "split": "test",
+      "method": "uncommon",
+      "original_summary_matches_recalculation": true
+    }
+  ],
+  "all_original_summaries_match": true,
+  "frozen_selection": {
+    "config_id": "temperature_1.3",
+    "recomputed_best_decoding_method": "decoding_temperature_1.3",
+    "matches": true,
+    "selection_rule": "Highest dev mean A points, then validity, then lexicographic config ID; invalid and failed outcomes score zero."
+  },
+  "bootstrap": {
+    "unit": "prompt; average of 2 runs per method before resampling",
+    "paired": true,
+    "replicates": 10000,
+    "seed": 20261130,
+    "interval": "percentile 95%; unadjusted for multiple comparisons",
+    "comparisons": [
+      {
+        "split": "test",
+        "method": "decoding_temperature_1.3",
+        "baseline": "direct",
+        "n_prompts": 476,
+        "runs_per_prompt": 2,
+        "mean_score_difference": 0.14180672268907563,
+        "mean_score_relative_change_percent": 1.2563983248022335,
+        "mean_score_difference_95ci": [
+          -0.5462184873949579,
+          0.8245798319327731
+        ],
+        "valid_rate_difference": -0.012605042016806723,
+        "valid_percent_point_difference": -1.2605042016806722,
+        "valid_percent_point_difference_95ci": [
+          -2.8361344537815127,
+          0.31512605042016806
+        ],
+        "prompt_mean_score_better": 47,
+        "prompt_mean_score_equal": 382,
+        "prompt_mean_score_worse": 47,
+        "bootstrap_mean_score_ci_excludes_zero": false,
+        "bootstrap_validity_ci_excludes_zero": false
+      },
+      {
+        "split": "test",
+        "method": "uncommon",
+        "baseline": "direct",
+        "n_prompts": 476,
+        "runs_per_prompt": 2,
+        "mean_score_difference": 9.86344537815126,
+        "mean_score_relative_change_percent": 87.3894834806887,
+        "mean_score_difference_95ci": [
+          7.809742647058824,
+          11.990546218487395
+        ],
+        "valid_rate_difference": -0.23844537815126052,
+        "valid_percent_point_difference": -23.844537815126053,
+        "valid_percent_point_difference_95ci": [
+          -28.256302521008404,
+          -19.537815126050422
+        ],
+        "prompt_mean_score_better": 235,
+        "prompt_mean_score_equal": 86,
+        "prompt_mean_score_worse": 155,
+        "bootstrap_mean_score_ci_excludes_zero": true,
+        "bootstrap_validity_ci_excludes_zero": true
+      }
+    ]
+  },
+  "interpretation_limits": [
+    "valid means matching the saved answer sheet under A scoring rules; it is not independently verified factual accuracy.",
+    "The inferential bootstrap is an additional post-hoc analysis, not an original runner output.",
+    "These percentile intervals represent across-prompt sampling variation within this benchmark conditional on observed two-run outputs; they do not establish robustness across models or many random seeds.",
+    "Prompt resampling assumes prompts are adequate sampling units; semantic/category dependence across prompts and chronological split shift are not modeled.",
+    "No multiplicity correction was applied; do not present interval exclusion of zero as universal proof.",
+    "The output limit is 64 tokens and one model/quantization/backend was tested."
+  ]
+}

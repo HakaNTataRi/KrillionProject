@@ -1,0 +1,104 @@
+{
+  "schema_version": 1,
+  "name": "part2_dev_supplement_v1",
+  "benchmark_version": "v2",
+  "supplement_dev_only": true,
+  "repeats": 5,
+  "seed": 20261130,
+  "max_tokens": 64,
+  "decoding_grid": [
+    {
+      "config_id": "prior_t1_3",
+      "family": "supplement",
+      "temperature": 1.3,
+      "top_p": 1.0,
+      "min_p": 0.0,
+      "top_k": 0,
+      "max_new_tokens": 64,
+      "do_sample": true,
+      "repetition_penalty": 1.0
+    },
+    {
+      "config_id": "official_non_thinking",
+      "family": "supplement",
+      "temperature": 0.7,
+      "top_p": 0.8,
+      "min_p": 0.0,
+      "top_k": 20,
+      "max_new_tokens": 64,
+      "do_sample": true,
+      "repetition_penalty": 1.0
+    },
+    {
+      "config_id": "minp_005_t1",
+      "family": "supplement",
+      "temperature": 1.0,
+      "top_p": 1.0,
+      "min_p": 0.05,
+      "top_k": 0,
+      "max_new_tokens": 64,
+      "do_sample": true,
+      "repetition_penalty": 1.0
+    },
+    {
+      "config_id": "minp_005_t1_1",
+      "family": "supplement",
+      "temperature": 1.1,
+      "top_p": 1.0,
+      "min_p": 0.05,
+      "top_k": 0,
+      "max_new_tokens": 64,
+      "do_sample": true,
+      "repetition_penalty": 1.0
+    },
+    {
+      "config_id": "minp_002_t1_3",
+      "family": "supplement",
+      "temperature": 1.3,
+      "top_p": 1.0,
+      "min_p": 0.02,
+      "top_k": 0,
+      "max_new_tokens": 64,
+      "do_sample": true,
+      "repetition_penalty": 1.0
+    },
+    {
+      "config_id": "minp_005_t1_3",
+      "family": "supplement",
+      "temperature": 1.3,
+      "top_p": 1.0,
+      "min_p": 0.05,
+      "top_k": 0,
+      "max_new_tokens": 64,
+      "do_sample": true,
+      "repetition_penalty": 1.0
+    },
+    {
+      "config_id": "topp_095_t1_3",
+      "family": "supplement",
+      "temperature": 1.3,
+      "top_p": 0.95,
+      "min_p": 0.0,
+      "top_k": 0,
+      "max_new_tokens": 64,
+      "do_sample": true,
+      "repetition_penalty": 1.0
+    }
+  ],
+  "reference": {
+    "config_id": "direct_t1",
+    "family": "supplement",
+    "temperature": 1.0,
+    "top_p": 1.0,
+    "min_p": 0.0,
+    "top_k": 0,
+    "max_new_tokens": 64,
+    "do_sample": true,
+    "repetition_penalty": 1.0
+  },
+  "notes": [
+    "Exploratory dev-only supplement after the original full experiment; not a new confirmatory test.",
+    "Exact original benchmark v2 and scoring code retained. No uncommon prompt and no test/freeze route.",
+    "New matched seeds across methods; original full_mac results/cache are not imported."
+  ]
+}
