@@ -1,0 +1,50 @@
+{
+  "schema_version": 1,
+  "benchmark_version": "v2",
+  "benchmark_fingerprint": "a284e51f128ed7d9f71e5f3e47999416925b9c419ccdef36e714284992c41c14",
+  "dev_prompts": 475,
+  "test_prompts": 476,
+  "dev_groups": 474,
+  "test_groups": 476,
+  "split_file": "runtime/data/processed/split_v2.csv",
+  "prompts_file": "runtime/data/processed/prompts_v2.csv",
+  "benchmark_metadata": "runtime/data/processed/benchmark_v2.json",
+  "scorer": "runtime/scripts/score.py",
+  "normalizer": "runtime/scripts/common.py",
+  "scorer_sha256": "e56e83d50955f0cb83727daef63c3bf71e53a00b6388fcc108223494df202e47",
+  "required_columns": [
+    "prompt_id",
+    "model",
+    "method",
+    "run",
+    "answer"
+  ],
+  "validity_definition": "match to the captured answer sheet, not independently verified factual accuracy",
+  "primary_metric": "mean points over all outcomes, including invalid and failed outcomes as zero",
+  "allowed_points": [
+    0,
+    10,
+    15,
+    30,
+    60,
+    85,
+    100
+  ],
+  "model_id_mapping": {
+    "open_mac": "Qwen/Qwen3-8B-MLX-4bit; see runtime_observed.json"
+  },
+  "main_test_methods": [
+    "direct",
+    "decoding_temperature_1.3",
+    "uncommon"
+  ],
+  "main_repeats": 2,
+  "supplement_repeats": 5,
+  "supplement_seed": 20261130,
+  "test_already_observed": true,
+  "supplement_scope": "post-test exploratory dev only",
+  "part3_status": "backend and baseline handoff provided; VS/verifier methods have not been implemented or evaluated by this package",
+  "empty_answer_rule": "generation failure, truncated output, or unparseable final answer -> empty answer, zero points; preserve failure metadata",
+  "candidate_pool_warning": "baseline_dev.csv and baseline_test.csv contain final single answers, not VS candidate sets",
+  "data_notice": "runtime/data/raw/DATA-NOTICE.md"
+}

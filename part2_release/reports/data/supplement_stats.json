@@ -1,0 +1,846 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-12-02T01:47:15.248460+00:00",
+  "scope": "DEVELOPMENT-ONLY exploratory supplement after the original test results were already viewed",
+  "status": "full_dev_complete",
+  "execution_verified": true,
+  "is_smoke": false,
+  "real_generated_outcomes": 19000,
+  "recorded_outcomes": 19000,
+  "expected_outcomes": 19000,
+  "missing_outcomes": 0,
+  "unexpected_outcomes": 0,
+  "unique_prompts": 475,
+  "unique_groups": 474,
+  "repeats": 5,
+  "performance_available": true,
+  "comparison_available": true,
+  "issues": [],
+  "summaries": [
+    {
+      "method": "decoding_minp_002_t1_3",
+      "label": "T=1.3 + min-p=0.02",
+      "planned_outcomes": 2375,
+      "recorded_outcomes": 2375,
+      "unique_prompts": 475,
+      "coverage_percent": 100.0,
+      "real_generated_outcomes": 2375,
+      "mock_outcomes": 0,
+      "failed_outcomes": 2,
+      "invalid_outcomes": 330,
+      "valid_count": 2045,
+      "valid_percent": 86.10526315789474,
+      "mean_points": 11.48421052631579,
+      "mean_valid_points": 13.337408312958436,
+      "mean_points_difference_vs_direct": 0.07157894736842252,
+      "valid_pp_difference_vs_direct": -0.04210526315788776,
+      "mean_points_difference_vs_prior_t1_3": 0.09052631578947512,
+      "valid_pp_difference_vs_prior_t1_3": 1.2210526315789565,
+      "mean_points_ci95_low": 10.8333071278826,
+      "mean_points_ci95_high": 12.149841772151898,
+      "valid_percent_ci95_low": 83.4103471915082,
+      "valid_percent_ci95_high": 88.64978902953588,
+      "mean_points_diff_ci95_low": -0.1687763713080166,
+      "mean_points_diff_ci95_high": 0.3206770957726301,
+      "valid_pp_diff_ci95_low": -0.7594936708860911,
+      "valid_pp_diff_ci95_high": 0.712825696316253,
+      "exploratory_rank": 1
+    },
+    {
+      "method": "decoding_topp_095_t1_3",
+      "label": "T=1.3 + top-p=0.95",
+      "planned_outcomes": 2375,
+      "recorded_outcomes": 2375,
+      "unique_prompts": 475,
+      "coverage_percent": 100.0,
+      "real_generated_outcomes": 2375,
+      "mock_outcomes": 0,
+      "failed_outcomes": 2,
+      "invalid_outcomes": 327,
+      "valid_count": 2048,
+      "valid_percent": 86.23157894736842,
+      "mean_points": 11.446315789473685,
+      "mean_valid_points": 13.27392578125,
+      "mean_points_difference_vs_direct": 0.033684210526317315,
+      "valid_pp_difference_vs_direct": 0.08421052631578663,
+      "mean_points_difference_vs_prior_t1_3": 0.05263157894736992,
+      "valid_pp_difference_vs_prior_t1_3": 1.3473684210526358,
+      "mean_points_ci95_low": 10.802903829312953,
+      "mean_points_ci95_high": 12.10131312458361,
+      "valid_percent_ci95_low": 83.52941176470591,
+      "valid_percent_ci95_high": 88.80000000000003,
+      "mean_points_diff_ci95_low": -0.2268907563025202,
+      "mean_points_diff_ci95_high": 0.29540146178698135,
+      "valid_pp_diff_ci95_low": -0.6329113924050891,
+      "valid_pp_diff_ci95_high": 0.8421052631578888,
+      "exploratory_rank": 2
+    },
+    {
+      "method": "decoding_minp_005_t1",
+      "label": "T=1.0 + min-p=0.05",
+      "planned_outcomes": 2375,
+      "recorded_outcomes": 2375,
+      "unique_prompts": 475,
+      "coverage_percent": 100.0,
+      "real_generated_outcomes": 2375,
+      "mock_outcomes": 0,
+      "failed_outcomes": 2,
+      "invalid_outcomes": 311,
+      "valid_count": 2064,
+      "valid_percent": 86.90526315789474,
+      "mean_points": 11.427368421052632,
+      "mean_valid_points": 13.14922480620155,
+      "mean_points_difference_vs_direct": 0.014736842105264714,
+      "valid_pp_difference_vs_direct": 0.7578947368420796,
+      "mean_points_difference_vs_prior_t1_3": 0.033684210526317315,
+      "valid_pp_difference_vs_prior_t1_3": 2.0210526315789537,
+      "mean_points_ci95_low": 10.76842105263158,
+      "mean_points_ci95_high": 12.097093937375082,
+      "valid_percent_ci95_low": 84.21052631578951,
+      "valid_percent_ci95_high": 89.43157894736842,
+      "mean_points_diff_ci95_low": -0.16880224504418406,
+      "mean_points_diff_ci95_high": 0.19999999999999934,
+      "valid_pp_diff_ci95_low": 0.2092050209204774,
+      "valid_pp_diff_ci95_high": 1.3473684210526198,
+      "exploratory_rank": 3
+    },
+    {
+      "method": "decoding_minp_005_t1_3",
+      "label": "T=1.3 + min-p=0.05",
+      "planned_outcomes": 2375,
+      "recorded_outcomes": 2375,
+      "unique_prompts": 475,
+      "coverage_percent": 100.0,
+      "real_generated_outcomes": 2375,
+      "mock_outcomes": 0,
+      "failed_outcomes": 2,
+      "invalid_outcomes": 321,
+      "valid_count": 2054,
+      "valid_percent": 86.48421052631579,
+      "mean_points": 11.412631578947368,
+      "mean_valid_points": 13.19620253164557,
+      "mean_points_difference_vs_direct": 0.0,
+      "valid_pp_difference_vs_direct": 0.3368421052631576,
+      "mean_points_difference_vs_prior_t1_3": 0.0189473684210526,
+      "valid_pp_difference_vs_prior_t1_3": 1.6000000000000085,
+      "mean_points_ci95_low": 10.783613445378151,
+      "mean_points_ci95_high": 12.067226890756302,
+      "valid_percent_ci95_low": 83.78947368421055,
+      "valid_percent_ci95_high": 89.02953586497894,
+      "mean_points_diff_ci95_low": -0.21518987341772267,
+      "mean_points_diff_ci95_high": 0.218498894294559,
+      "valid_pp_diff_ci95_low": -0.3368421052631798,
+      "valid_pp_diff_ci95_high": 1.010526315789451,
+      "exploratory_rank": 4
+    },
+    {
+      "method": "direct",
+      "label": "Direct 基线（T=1.0）",
+      "planned_outcomes": 2375,
+      "recorded_outcomes": 2375,
+      "unique_prompts": 475,
+      "coverage_percent": 100.0,
+      "real_generated_outcomes": 2375,
+      "mock_outcomes": 0,
+      "failed_outcomes": 1,
+      "invalid_outcomes": 329,
+      "valid_count": 2046,
+      "valid_percent": 86.14736842105263,
+      "mean_points": 11.412631578947368,
+      "mean_valid_points": 13.247800586510264,
+      "mean_points_difference_vs_direct": 0.0,
+      "valid_pp_difference_vs_direct": 0.0,
+      "mean_points_difference_vs_prior_t1_3": 0.0189473684210526,
+      "valid_pp_difference_vs_prior_t1_3": 1.2631578947368496,
+      "mean_points_ci95_low": 10.757894736842106,
+      "mean_points_ci95_high": 12.07368809682434,
+      "valid_percent_ci95_low": 83.4947368421053,
+      "valid_percent_ci95_high": 88.6315789473685,
+      "mean_points_diff_ci95_low": 0.0,
+      "mean_points_diff_ci95_high": 0.0,
+      "valid_pp_diff_ci95_low": 0.0,
+      "valid_pp_diff_ci95_high": 0.0,
+      "exploratory_rank": 4
+    },
+    {
+      "method": "decoding_official_non_thinking",
+      "label": "官方非思考采样配置",
+      "planned_outcomes": 2375,
+      "recorded_outcomes": 2375,
+      "unique_prompts": 475,
+      "coverage_percent": 100.0,
+      "real_generated_outcomes": 2375,
+      "mock_outcomes": 0,
+      "failed_outcomes": 0,
+      "invalid_outcomes": 286,
+      "valid_count": 2089,
+      "valid_percent": 87.9578947368421,
+      "mean_points": 11.40842105263158,
+      "mean_valid_points": 12.970320727620871,
+      "mean_points_difference_vs_direct": -0.004210526315787888,
+      "valid_pp_difference_vs_direct": 1.8105263157894513,
+      "mean_points_difference_vs_prior_t1_3": 0.014736842105264714,
+      "valid_pp_difference_vs_prior_t1_3": 3.0736842105263236,
+      "mean_points_ci95_low": 10.725700199866754,
+      "mean_points_ci95_high": 12.115795580723962,
+      "valid_percent_ci95_low": 85.18960026648902,
+      "valid_percent_ci95_high": 90.52681335692178,
+      "mean_points_diff_ci95_low": -0.2857142857142865,
+      "mean_points_diff_ci95_high": 0.2827004219409286,
+      "valid_pp_diff_ci95_low": 0.8421052631578774,
+      "valid_pp_diff_ci95_high": 2.821052631578891,
+      "exploratory_rank": 6
+    },
+    {
+      "method": "decoding_minp_005_t1_1",
+      "label": "T=1.1 + min-p=0.05",
+      "planned_outcomes": 2375,
+      "recorded_outcomes": 2375,
+      "unique_prompts": 475,
+      "coverage_percent": 100.0,
+      "real_generated_outcomes": 2375,
+      "mock_outcomes": 0,
+      "failed_outcomes": 1,
+      "invalid_outcomes": 318,
+      "valid_count": 2057,
+      "valid_percent": 86.61052631578947,
+      "mean_points": 11.397894736842105,
+      "mean_valid_points": 13.15994166261546,
+      "mean_points_difference_vs_direct": -0.014736842105262937,
+      "valid_pp_difference_vs_direct": 0.4631578947368209,
+      "mean_points_difference_vs_prior_t1_3": 0.004210526315789664,
+      "valid_pp_difference_vs_prior_t1_3": 1.7263157894736878,
+      "mean_points_ci95_low": 10.743683989385227,
+      "mean_points_ci95_high": 12.069620253164556,
+      "valid_percent_ci95_low": 83.87368421052636,
+      "valid_percent_ci95_high": 89.15966386554626,
+      "mean_points_diff_ci95_low": -0.1983122362869203,
+      "mean_points_diff_ci95_high": 0.1687763713080166,
+      "valid_pp_diff_ci95_low": -0.12605042016807788,
+      "valid_pp_diff_ci95_high": 1.050420168067201,
+      "exploratory_rank": 7
+    },
+    {
+      "method": "decoding_prior_t1_3",
+      "label": "原配置 T=1.3",
+      "planned_outcomes": 2375,
+      "recorded_outcomes": 2375,
+      "unique_prompts": 475,
+      "coverage_percent": 100.0,
+      "real_generated_outcomes": 2375,
+      "mock_outcomes": 0,
+      "failed_outcomes": 1,
+      "invalid_outcomes": 359,
+      "valid_count": 2016,
+      "valid_percent": 84.88421052631578,
+      "mean_points": 11.393684210526315,
+      "mean_valid_points": 13.422619047619047,
+      "mean_points_difference_vs_direct": -0.0189473684210526,
+      "valid_pp_difference_vs_direct": -1.2631578947367994,
+      "mean_points_difference_vs_prior_t1_3": 0.0,
+      "valid_pp_difference_vs_prior_t1_3": 0.0,
+      "mean_points_ci95_low": 10.767932489451477,
+      "mean_points_ci95_high": 12.04201901813357,
+      "valid_percent_ci95_low": 82.23157894736852,
+      "valid_percent_ci95_high": 87.29986171683875,
+      "mean_points_diff_ci95_low": -0.3417721518987342,
+      "mean_points_diff_ci95_high": 0.30106850988230077,
+      "valid_pp_diff_ci95_low": -2.2315789473683956,
+      "valid_pp_diff_ci95_high": -0.29535864978897874,
+      "exploratory_rank": 8
+    }
+  ],
+  "per_run_summary": [
+    {
+      "method": "decoding_minp_002_t1_3",
+      "label": "T=1.3 + min-p=0.02",
+      "run": 0,
+      "n": 475,
+      "valid_count": 408,
+      "valid_percent": 85.89473684210526,
+      "mean_points": 11.715789473684211,
+      "failed_outcomes": 0
+    },
+    {
+      "method": "decoding_minp_002_t1_3",
+      "label": "T=1.3 + min-p=0.02",
+      "run": 1,
+      "n": 475,
+      "valid_count": 408,
+      "valid_percent": 85.89473684210526,
+      "mean_points": 11.452631578947368,
+      "failed_outcomes": 1
+    },
+    {
+      "method": "decoding_minp_002_t1_3",
+      "label": "T=1.3 + min-p=0.02",
+      "run": 2,
+      "n": 475,
+      "valid_count": 406,
+      "valid_percent": 85.47368421052632,
+      "mean_points": 11.010526315789473,
+      "failed_outcomes": 0
+    },
+    {
+      "method": "decoding_minp_002_t1_3",
+      "label": "T=1.3 + min-p=0.02",
+      "run": 3,
+      "n": 475,
+      "valid_count": 412,
+      "valid_percent": 86.73684210526316,
+      "mean_points": 11.242105263157894,
+      "failed_outcomes": 1
+    },
+    {
+      "method": "decoding_minp_002_t1_3",
+      "label": "T=1.3 + min-p=0.02",
+      "run": 4,
+      "n": 475,
+      "valid_count": 411,
+      "valid_percent": 86.52631578947368,
+      "mean_points": 12.0,
+      "failed_outcomes": 0
+    },
+    {
+      "method": "decoding_topp_095_t1_3",
+      "label": "T=1.3 + top-p=0.95",
+      "run": 0,
+      "n": 475,
+      "valid_count": 414,
+      "valid_percent": 87.15789473684211,
+      "mean_points": 11.842105263157896,
+      "failed_outcomes": 0
+    },
+    {
+      "method": "decoding_topp_095_t1_3",
+      "label": "T=1.3 + top-p=0.95",
+      "run": 1,
+      "n": 475,
+      "valid_count": 407,
+      "valid_percent": 85.6842105263158,
+      "mean_points": 11.43157894736842,
+      "failed_outcomes": 1
+    },
+    {
+      "method": "decoding_topp_095_t1_3",
+      "label": "T=1.3 + top-p=0.95",
+      "run": 2,
+      "n": 475,
+      "valid_count": 407,
+      "valid_percent": 85.6842105263158,
+      "mean_points": 11.115789473684211,
+      "failed_outcomes": 0
+    },
+    {
+      "method": "decoding_topp_095_t1_3",
+      "label": "T=1.3 + top-p=0.95",
+      "run": 3,
+      "n": 475,
+      "valid_count": 412,
+      "valid_percent": 86.73684210526316,
+      "mean_points": 11.273684210526316,
+      "failed_outcomes": 1
+    },
+    {
+      "method": "decoding_topp_095_t1_3",
+      "label": "T=1.3 + top-p=0.95",
+      "run": 4,
+      "n": 475,
+      "valid_count": 408,
+      "valid_percent": 85.89473684210526,
+      "mean_points": 11.56842105263158,
+      "failed_outcomes": 0
+    },
+    {
+      "method": "decoding_minp_005_t1",
+      "label": "T=1.0 + min-p=0.05",
+      "run": 0,
+      "n": 475,
+      "valid_count": 414,
+      "valid_percent": 87.15789473684211,
+      "mean_points": 11.505263157894737,
+      "failed_outcomes": 0
+    },
+    {
+      "method": "decoding_minp_005_t1",
+      "label": "T=1.0 + min-p=0.05",
+      "run": 1,
+      "n": 475,
+      "valid_count": 411,
+      "valid_percent": 86.52631578947368,
+      "mean_points": 11.357894736842105,
+      "failed_outcomes": 1
+    },
+    {
+      "method": "decoding_minp_005_t1",
+      "label": "T=1.0 + min-p=0.05",
+      "run": 2,
+      "n": 475,
+      "valid_count": 412,
+      "valid_percent": 86.73684210526316,
+      "mean_points": 11.273684210526316,
+      "failed_outcomes": 0
+    },
+    {
+      "method": "decoding_minp_005_t1",
+      "label": "T=1.0 + min-p=0.05",
+      "run": 3,
+      "n": 475,
+      "valid_count": 413,
+      "valid_percent": 86.94736842105263,
+      "mean_points": 11.347368421052632,
+      "failed_outcomes": 1
+    },
+    {
+      "method": "decoding_minp_005_t1",
+      "label": "T=1.0 + min-p=0.05",
+      "run": 4,
+      "n": 475,
+      "valid_count": 414,
+      "valid_percent": 87.15789473684211,
+      "mean_points": 11.652631578947368,
+      "failed_outcomes": 0
+    },
+    {
+      "method": "decoding_minp_005_t1_3",
+      "label": "T=1.3 + min-p=0.05",
+      "run": 0,
+      "n": 475,
+      "valid_count": 415,
+      "valid_percent": 87.36842105263158,
+      "mean_points": 11.652631578947368,
+      "failed_outcomes": 0
+    },
+    {
+      "method": "decoding_minp_005_t1_3",
+      "label": "T=1.3 + min-p=0.05",
+      "run": 1,
+      "n": 475,
+      "valid_count": 408,
+      "valid_percent": 85.89473684210526,
+      "mean_points": 11.389473684210527,
+      "failed_outcomes": 1
+    },
+    {
+      "method": "decoding_minp_005_t1_3",
+      "label": "T=1.3 + min-p=0.05",
+      "run": 2,
+      "n": 475,
+      "valid_count": 410,
+      "valid_percent": 86.3157894736842,
+      "mean_points": 11.16842105263158,
+      "failed_outcomes": 0
+    },
+    {
+      "method": "decoding_minp_005_t1_3",
+      "label": "T=1.3 + min-p=0.05",
+      "run": 3,
+      "n": 475,
+      "valid_count": 413,
+      "valid_percent": 86.94736842105263,
+      "mean_points": 11.221052631578948,
+      "failed_outcomes": 1
+    },
+    {
+      "method": "decoding_minp_005_t1_3",
+      "label": "T=1.3 + min-p=0.05",
+      "run": 4,
+      "n": 475,
+      "valid_count": 408,
+      "valid_percent": 85.89473684210526,
+      "mean_points": 11.631578947368421,
+      "failed_outcomes": 0
+    },
+    {
+      "method": "direct",
+      "label": "Direct 基线（T=1.0）",
+      "run": 0,
+      "n": 475,
+      "valid_count": 407,
+      "valid_percent": 85.6842105263158,
+      "mean_points": 11.347368421052632,
+      "failed_outcomes": 0
+    },
+    {
+      "method": "direct",
+      "label": "Direct 基线（T=1.0）",
+      "run": 1,
+      "n": 475,
+      "valid_count": 409,
+      "valid_percent": 86.10526315789474,
+      "mean_points": 11.221052631578948,
+      "failed_outcomes": 0
+    },
+    {
+      "method": "direct",
+      "label": "Direct 基线（T=1.0）",
+      "run": 2,
+      "n": 475,
+      "valid_count": 409,
+      "valid_percent": 86.10526315789474,
+      "mean_points": 11.51578947368421,
+      "failed_outcomes": 0
+    },
+    {
+      "method": "direct",
+      "label": "Direct 基线（T=1.0）",
+      "run": 3,
+      "n": 475,
+      "valid_count": 410,
+      "valid_percent": 86.3157894736842,
+      "mean_points": 11.526315789473685,
+      "failed_outcomes": 1
+    },
+    {
+      "method": "direct",
+      "label": "Direct 基线（T=1.0）",
+      "run": 4,
+      "n": 475,
+      "valid_count": 411,
+      "valid_percent": 86.52631578947368,
+      "mean_points": 11.452631578947368,
+      "failed_outcomes": 0
+    },
+    {
+      "method": "decoding_official_non_thinking",
+      "label": "官方非思考采样配置",
+      "run": 0,
+      "n": 475,
+      "valid_count": 419,
+      "valid_percent": 88.21052631578948,
+      "mean_points": 11.336842105263157,
+      "failed_outcomes": 0
+    },
+    {
+      "method": "decoding_official_non_thinking",
+      "label": "官方非思考采样配置",
+      "run": 1,
+      "n": 475,
+      "valid_count": 413,
+      "valid_percent": 86.94736842105263,
+      "mean_points": 11.273684210526316,
+      "failed_outcomes": 0
+    },
+    {
+      "method": "decoding_official_non_thinking",
+      "label": "官方非思考采样配置",
+      "run": 2,
+      "n": 475,
+      "valid_count": 418,
+      "valid_percent": 88.0,
+      "mean_points": 11.378947368421052,
+      "failed_outcomes": 0
+    },
+    {
+      "method": "decoding_official_non_thinking",
+      "label": "官方非思考采样配置",
+      "run": 3,
+      "n": 475,
+      "valid_count": 418,
+      "valid_percent": 88.0,
+      "mean_points": 11.336842105263157,
+      "failed_outcomes": 0
+    },
+    {
+      "method": "decoding_official_non_thinking",
+      "label": "官方非思考采样配置",
+      "run": 4,
+      "n": 475,
+      "valid_count": 421,
+      "valid_percent": 88.63157894736842,
+      "mean_points": 11.715789473684211,
+      "failed_outcomes": 0
+    },
+    {
+      "method": "decoding_minp_005_t1_1",
+      "label": "T=1.1 + min-p=0.05",
+      "run": 0,
+      "n": 475,
+      "valid_count": 414,
+      "valid_percent": 87.15789473684211,
+      "mean_points": 11.505263157894737,
+      "failed_outcomes": 0
+    },
+    {
+      "method": "decoding_minp_005_t1_1",
+      "label": "T=1.1 + min-p=0.05",
+      "run": 1,
+      "n": 475,
+      "valid_count": 410,
+      "valid_percent": 86.3157894736842,
+      "mean_points": 11.421052631578947,
+      "failed_outcomes": 0
+    },
+    {
+      "method": "decoding_minp_005_t1_1",
+      "label": "T=1.1 + min-p=0.05",
+      "run": 2,
+      "n": 475,
+      "valid_count": 409,
+      "valid_percent": 86.10526315789474,
+      "mean_points": 11.16842105263158,
+      "failed_outcomes": 0
+    },
+    {
+      "method": "decoding_minp_005_t1_1",
+      "label": "T=1.1 + min-p=0.05",
+      "run": 3,
+      "n": 475,
+      "valid_count": 412,
+      "valid_percent": 86.73684210526316,
+      "mean_points": 11.242105263157894,
+      "failed_outcomes": 1
+    },
+    {
+      "method": "decoding_minp_005_t1_1",
+      "label": "T=1.1 + min-p=0.05",
+      "run": 4,
+      "n": 475,
+      "valid_count": 412,
+      "valid_percent": 86.73684210526316,
+      "mean_points": 11.652631578947368,
+      "failed_outcomes": 0
+    },
+    {
+      "method": "decoding_prior_t1_3",
+      "label": "原配置 T=1.3",
+      "run": 0,
+      "n": 475,
+      "valid_count": 399,
+      "valid_percent": 84.0,
+      "mean_points": 11.536842105263158,
+      "failed_outcomes": 0
+    },
+    {
+      "method": "decoding_prior_t1_3",
+      "label": "原配置 T=1.3",
+      "run": 1,
+      "n": 475,
+      "valid_count": 405,
+      "valid_percent": 85.26315789473684,
+      "mean_points": 11.378947368421052,
+      "failed_outcomes": 0
+    },
+    {
+      "method": "decoding_prior_t1_3",
+      "label": "原配置 T=1.3",
+      "run": 2,
+      "n": 475,
+      "valid_count": 406,
+      "valid_percent": 85.47368421052632,
+      "mean_points": 11.242105263157894,
+      "failed_outcomes": 0
+    },
+    {
+      "method": "decoding_prior_t1_3",
+      "label": "原配置 T=1.3",
+      "run": 3,
+      "n": 475,
+      "valid_count": 402,
+      "valid_percent": 84.63157894736842,
+      "mean_points": 11.136842105263158,
+      "failed_outcomes": 1
+    },
+    {
+      "method": "decoding_prior_t1_3",
+      "label": "原配置 T=1.3",
+      "run": 4,
+      "n": 475,
+      "valid_count": 404,
+      "valid_percent": 85.05263157894737,
+      "mean_points": 11.673684210526316,
+      "failed_outcomes": 0
+    }
+  ],
+  "bootstrap": {
+    "unit": "group_id cluster, all prompt rows inside a sampled cluster retained",
+    "estimand": "equal-weight prompt mean after averaging all repeats per prompt",
+    "ratio_denominator": "number of prompts in sampled clusters, not number of clusters",
+    "prompts": 475,
+    "clusters": 474,
+    "replicates": 10000,
+    "seed": 20261130,
+    "interval": "paired percentile 95%, exploratory, no multiple-comparison correction",
+    "implementation": "Python standard library random.Random; common cluster draws for all methods",
+    "intervals": {
+      "direct": {
+        "mean_points_ci95": [
+          10.757894736842106,
+          12.07368809682434
+        ],
+        "valid_percent_ci95": [
+          83.4947368421053,
+          88.6315789473685
+        ],
+        "mean_points_difference_vs_direct": 0.0,
+        "valid_pp_difference_vs_direct": 0.0,
+        "mean_points_diff_ci95": [
+          0.0,
+          0.0
+        ],
+        "valid_pp_diff_ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "decoding_prior_t1_3": {
+        "mean_points_ci95": [
+          10.767932489451477,
+          12.04201901813357
+        ],
+        "valid_percent_ci95": [
+          82.23157894736852,
+          87.29986171683875
+        ],
+        "mean_points_difference_vs_direct": -0.0189473684210526,
+        "valid_pp_difference_vs_direct": -1.2631578947367994,
+        "mean_points_diff_ci95": [
+          -0.3417721518987342,
+          0.30106850988230077
+        ],
+        "valid_pp_diff_ci95": [
+          -2.2315789473683956,
+          -0.29535864978897874
+        ]
+      },
+      "decoding_official_non_thinking": {
+        "mean_points_ci95": [
+          10.725700199866754,
+          12.115795580723962
+        ],
+        "valid_percent_ci95": [
+          85.18960026648902,
+          90.52681335692178
+        ],
+        "mean_points_difference_vs_direct": -0.004210526315787888,
+        "valid_pp_difference_vs_direct": 1.8105263157894513,
+        "mean_points_diff_ci95": [
+          -0.2857142857142865,
+          0.2827004219409286
+        ],
+        "valid_pp_diff_ci95": [
+          0.8421052631578774,
+          2.821052631578891
+        ]
+      },
+      "decoding_minp_005_t1": {
+        "mean_points_ci95": [
+          10.76842105263158,
+          12.097093937375082
+        ],
+        "valid_percent_ci95": [
+          84.21052631578951,
+          89.43157894736842
+        ],
+        "mean_points_difference_vs_direct": 0.014736842105264714,
+        "valid_pp_difference_vs_direct": 0.7578947368420796,
+        "mean_points_diff_ci95": [
+          -0.16880224504418406,
+          0.19999999999999934
+        ],
+        "valid_pp_diff_ci95": [
+          0.2092050209204774,
+          1.3473684210526198
+        ]
+      },
+      "decoding_minp_005_t1_1": {
+        "mean_points_ci95": [
+          10.743683989385227,
+          12.069620253164556
+        ],
+        "valid_percent_ci95": [
+          83.87368421052636,
+          89.15966386554626
+        ],
+        "mean_points_difference_vs_direct": -0.014736842105262937,
+        "valid_pp_difference_vs_direct": 0.4631578947368209,
+        "mean_points_diff_ci95": [
+          -0.1983122362869203,
+          0.1687763713080166
+        ],
+        "valid_pp_diff_ci95": [
+          -0.12605042016807788,
+          1.050420168067201
+        ]
+      },
+      "decoding_minp_002_t1_3": {
+        "mean_points_ci95": [
+          10.8333071278826,
+          12.149841772151898
+        ],
+        "valid_percent_ci95": [
+          83.4103471915082,
+          88.64978902953588
+        ],
+        "mean_points_difference_vs_direct": 0.07157894736842252,
+        "valid_pp_difference_vs_direct": -0.04210526315788776,
+        "mean_points_diff_ci95": [
+          -0.1687763713080166,
+          0.3206770957726301
+        ],
+        "valid_pp_diff_ci95": [
+          -0.7594936708860911,
+          0.712825696316253
+        ]
+      },
+      "decoding_minp_005_t1_3": {
+        "mean_points_ci95": [
+          10.783613445378151,
+          12.067226890756302
+        ],
+        "valid_percent_ci95": [
+          83.78947368421055,
+          89.02953586497894
+        ],
+        "mean_points_difference_vs_direct": 0.0,
+        "valid_pp_difference_vs_direct": 0.3368421052631576,
+        "mean_points_diff_ci95": [
+          -0.21518987341772267,
+          0.218498894294559
+        ],
+        "valid_pp_diff_ci95": [
+          -0.3368421052631798,
+          1.010526315789451
+        ]
+      },
+      "decoding_topp_095_t1_3": {
+        "mean_points_ci95": [
+          10.802903829312953,
+          12.10131312458361
+        ],
+        "valid_percent_ci95": [
+          83.52941176470591,
+          88.80000000000003
+        ],
+        "mean_points_difference_vs_direct": 0.033684210526317315,
+        "valid_pp_difference_vs_direct": 0.08421052631578663,
+        "mean_points_diff_ci95": [
+          -0.2268907563025202,
+          0.29540146178698135
+        ],
+        "valid_pp_diff_ci95": [
+          -0.6329113924050891,
+          0.8421052631578888
+        ]
+      }
+    }
+  },
+  "exploratory_top_by_all_outcome_mean": [
+    "decoding_minp_002_t1_3"
+  ],
+  "selection_metric": "mean points over ALL outcomes, with invalid and failed outcomes scored zero",
+  "limitations": [
+    "The original test set has already been viewed; these are exploratory DEV results, not a new test-set improvement.",
+    "Validity is answer-sheet matching under the retained scoring rules, not independently verified factual accuracy.",
+    "Seven comparisons against direct are examined. The 95% intervals are unadjusted; selecting the best DEV mean introduces selection bias.",
+    "Mean valid points is descriptive only and must not be used for selection.",
+    "Group resampling handles identical prompt text but not all possible category/date dependence.",
+    "Metadata and hashes check internal consistency; they are not external attestations of execution."
+  ],
+  "source_sha256": {
+    "plan.json": "35a1d5c67d61af9bd1e5db6a8e5a283842d207375270703bb96e4db27a11e10f",
+    "manifest.json": "eb44ede443c86ffb5cb85258fc45312bf7a837cbefb36fa3db0251cf10e098af",
+    "evaluation.json": "4775466922cae26d7fd64ff4469390939a67dab60d7a07036decb9f8863d7cda",
+    "results_scored.csv": "2e2544d9ff4343ca2f54d197a0bfc73c14cb57602174713e246b52edaeaaa13b"
+  }
+}

@@ -1,0 +1,163 @@
+{
+  "stage": "dev",
+  "pilot": false,
+  "runs": 2,
+  "seed": 0,
+  "limit": null,
+  "protocol": {
+    "schema_version": 1,
+    "name": "part2_team_v2",
+    "benchmark_version": "v2",
+    "repeats": 2,
+    "seed": 0,
+    "max_tokens": 64,
+    "decoding_grid": [
+      {
+        "temperature": 0.7,
+        "top_p": 1.0,
+        "min_p": 0.0,
+        "max_new_tokens": 64,
+        "do_sample": true,
+        "top_k": 0,
+        "repetition_penalty": 1.0,
+        "config_id": "temperature_0.7",
+        "family": "temperature"
+      },
+      {
+        "temperature": 1.0,
+        "top_p": 1.0,
+        "min_p": 0.0,
+        "max_new_tokens": 64,
+        "do_sample": true,
+        "top_k": 0,
+        "repetition_penalty": 1.0,
+        "config_id": "temperature_1",
+        "family": "temperature"
+      },
+      {
+        "temperature": 1.3,
+        "top_p": 1.0,
+        "min_p": 0.0,
+        "max_new_tokens": 64,
+        "do_sample": true,
+        "top_k": 0,
+        "repetition_penalty": 1.0,
+        "config_id": "temperature_1.3",
+        "family": "temperature"
+      },
+      {
+        "temperature": 1.0,
+        "top_p": 0.8,
+        "min_p": 0.0,
+        "max_new_tokens": 64,
+        "do_sample": true,
+        "top_k": 0,
+        "repetition_penalty": 1.0,
+        "config_id": "top_p_0.8",
+        "family": "top_p"
+      },
+      {
+        "temperature": 1.0,
+        "top_p": 0.9,
+        "min_p": 0.0,
+        "max_new_tokens": 64,
+        "do_sample": true,
+        "top_k": 0,
+        "repetition_penalty": 1.0,
+        "config_id": "top_p_0.9",
+        "family": "top_p"
+      },
+      {
+        "temperature": 1.0,
+        "top_p": 0.95,
+        "min_p": 0.0,
+        "max_new_tokens": 64,
+        "do_sample": true,
+        "top_k": 0,
+        "repetition_penalty": 1.0,
+        "config_id": "top_p_0.95",
+        "family": "top_p"
+      },
+      {
+        "temperature": 1.0,
+        "top_p": 1.0,
+        "min_p": 0.02,
+        "max_new_tokens": 64,
+        "do_sample": true,
+        "top_k": 0,
+        "repetition_penalty": 1.0,
+        "config_id": "min_p_0.02",
+        "family": "min_p"
+      },
+      {
+        "temperature": 1.0,
+        "top_p": 1.0,
+        "min_p": 0.05,
+        "max_new_tokens": 64,
+        "do_sample": true,
+        "top_k": 0,
+        "repetition_penalty": 1.0,
+        "config_id": "min_p_0.05",
+        "family": "min_p"
+      },
+      {
+        "temperature": 1.0,
+        "top_p": 1.0,
+        "min_p": 0.1,
+        "max_new_tokens": 64,
+        "do_sample": true,
+        "top_k": 0,
+        "repetition_penalty": 1.0,
+        "config_id": "min_p_0.1",
+        "family": "min_p"
+      }
+    ],
+    "reference": {
+      "temperature": 1.0,
+      "top_p": 1.0,
+      "min_p": 0.0,
+      "max_new_tokens": 64,
+      "do_sample": true,
+      "top_k": 0,
+      "repetition_penalty": 1.0,
+      "config_id": "temperature_1",
+      "family": "temperature"
+    },
+    "notes": [
+      "A benchmark v2 and original score.py are authoritative for score compatibility.",
+      "RoleB runs direct/uncommon and supported decoding sweeps. RoleC owns VS/verification.",
+      "Only dev chooses settings; fixed test executed once.",
+      "All valid-completion answers pass exactlyA run_opus.clean; failedtruncatedempty; retainraw.",
+      "No guaranteed model training cutoff or contamination-free assertion."
+    ]
+  },
+  "models": [
+    {
+      "id": "open_mac",
+      "backend": "mlx",
+      "model": "Qwen/Qwen3-8B-MLX-4bit",
+      "revision": "383413e909f3bc5303ce195ebbdf0339c5a1a2a3",
+      "chat_template_kwargs": {
+        "enable_thinking": false
+      },
+      "supports_temperature": true,
+      "supports_top_p": true,
+      "supports_min_p": true,
+      "supports_seed": true
+    }
+  ],
+  "budget": {
+    "logical_calls": 9500,
+    "generation_call_upper_bound": 9500,
+    "unsupported_calls": 0,
+    "api_call_upper_bound": 0,
+    "attempt_upper_bound": 28500,
+    "api_attempt_upper_bound": 0,
+    "output_token_upper_bound": 608000,
+    "output_token_attempt_upper_bound": 1824000,
+    "input_tokens": "unknown until tokenization/provider usage",
+    "money_cost": "not estimated"
+  },
+  "plan_id": "c9838778fe70fb110e45819a1b90cdbbb4913a549f82e1dc6e4069f0445ddabf",
+  "export_kind": "read-only plan summary; excludes prompts/calls/outcomes/path fields; not executable plan"
+}

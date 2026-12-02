@@ -1,0 +1,76 @@
+{
+  "status": "verified",
+  "source_commit": "008cde307aa13288f48dc7b55408807d6768f72f",
+  "snapshot": "krillion-answers_20261128T084012Z_008cde3.csv.gz",
+  "snapshot_sha256": "1c6149c69405b9d27c37c1e51078305e0819722179a60dd406ff8084fb0f4e1f",
+  "compressed_bytes": 20397247,
+  "csv_columns": [
+    "mode",
+    "game_id",
+    "round",
+    "prompt",
+    "category",
+    "answer",
+    "tier",
+    "score"
+  ],
+  "total_answer_rows": 2703169,
+  "answer_rows_by_mode": {
+    "daily": 2700335,
+    "geography": 301,
+    "movies": 426,
+    "sports": 360,
+    "unlimited": 1747
+  },
+  "prompts_by_mode": {
+    "daily": 951,
+    "geography": 7,
+    "movies": 7,
+    "sports": 7,
+    "unlimited": 7
+  },
+  "games_by_mode": {
+    "daily": 136,
+    "geography": 1,
+    "movies": 1,
+    "sports": 1,
+    "unlimited": 1
+  },
+  "tier_scores": {
+    "krillion": [
+      100
+    ],
+    "deepcut": [
+      85
+    ],
+    "rare": [
+      60
+    ],
+    "schooler": [
+      30
+    ],
+    "tooclever": [
+      15
+    ],
+    "plankton": [
+      10
+    ]
+  },
+  "daily_date_range": [
+    "2026-07-16",
+    "2026-11-28"
+  ],
+  "benchmark_v2": {
+    "prompt_count": 951,
+    "split_counts": {
+      "dev": 475,
+      "test": 476
+    },
+    "groups": 950,
+    "cross_split_exact_text_groups": 0,
+    "prompt_text_and_category_rows_match": true,
+    "all_answer_and_tier_counts_match": true,
+    "snapshot_pin_matches": true
+  },
+  "data_notice_sha256": "3d3eb8117d40ee4ec1c215af619865fe0105be90d9fa454fe9db9c5b6060591d"
+}
